@@ -75,7 +75,8 @@ window.demonLevels.push({
             name: "Zoink",
             completion: "https://www.youtube.com/watch?v=u9VhabpSs44",
             attempts: unknown
-        }
+        },
+
 
     ]
 
