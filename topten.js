@@ -7,15 +7,15 @@ window.demonLevels.push({
 
     rank: 1,
 
-    name: "LEVEL NAME",
+    name: "GRIEF",
 
     creators: [
-        "CREATOR"
+        "Icedcave,GrenadeofTacos,TriplasH,Realvet,Doop,CDMusic,DrCuber,GhostVandalf,IRis,NineDice,rynoxious,MercuryDT,Greafer,Burgadahz,"
     ],
 
-    verifier: "VERIFIER",
+    verifier: "Doggie",
 
-    id: "LEVEL ID",
+    id: "149992717",
 
 
     // ================================
@@ -26,13 +26,13 @@ window.demonLevels.push({
 
     difficulty: "Extreme Demon",
 
-    length: "XL",
+    length: "2.45",
 
-    objects: 0,
+    objects: 189605,
 
-    music: "MUSIC NAME",
+    music: "KzX-Stalemate",
 
-    musicID: "",
+    musicID: "482872",
 
     minimumFPS: 240,
 
