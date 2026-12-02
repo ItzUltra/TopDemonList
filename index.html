@@ -24,7 +24,7 @@
         </div>
 
         <nav class="navigation">
-            <button id="statsButton">Stats Viewer</button>
+            <button id="PlayerRankingButton">Stats Viewer</button>
             <button id="infoButton">Info</button>
         </nav>
 
@@ -35,44 +35,27 @@
          STATS VIEWER
     ========================== -->
 
-    <section id="statsPanel" class="popup-panel hidden">
+  ```html
+<section id="playerRankingPanel" class="popup-panel hidden">
 
-        <div class="panel-content">
+    <div class="panel-content">
 
-            <button class="close-button" id="closeStats">
-                ×
-            </button>
+        <button class="close-button" id="closePlayerRanking">
+            ×
+        </button>
 
-            <h2>Stats Viewer</h2>
+        <h2>Player Ranking</h2>
 
-            <div class="stats-grid">
+        <div id="playerRankingList">
 
-                <div class="stat-box">
-                    <span class="stat-title">Total Demons</span>
-                    <span id="totalDemons">25</span>
-                </div>
-
-                <div class="stat-box">
-                    <span class="stat-title">Total Players</span>
-                    <span id="totalPlayers">0</span>
-                </div>
-
-                <div class="stat-box">
-                    <span class="stat-title">Total Completions</span>
-                    <span id="totalCompletions">0</span>
-                </div>
-
-                <div class="stat-box">
-                    <span class="stat-title">Total Points</span>
-                    <span id="totalPoints">0</span>
-                </div>
-
-            </div>
+            <!-- Players will be generated here -->
 
         </div>
 
-    </section>
+    </div>
 
+</section>
+```
 
     <!-- =========================
          INFO
