@@ -70,6 +70,11 @@ window.demonLevels.push({
             name: "wPopoff",
             completion: "https://www.youtube.com/watch?v=5SV7VnDdUTk",
             attempts: unknown
+        },
+        {
+            name: "Zoink",
+            completion: "https://www.youtube.com/watch?v=u9VhabpSs44",
+            attempts: unknown
         }
 
     ]
