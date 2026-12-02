@@ -1,1 +1,172 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Demon List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>Demon List</h1>
+            <p>Geometry Dash Demon Rankings</p>
+        </div>
+
+        <nav class="navigation">
+            <button id="statsButton">Stats Viewer</button>
+            <button id="infoButton">Info</button>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         STATS VIEWER
+    ========================== -->
+
+    <section id="statsPanel" class="popup-panel hidden">
+
+        <div class="panel-content">
+
+            <button class="close-button" id="closeStats">
+                ×
+            </button>
+
+            <h2>Stats Viewer</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-box">
+                    <span class="stat-title">Total Demons</span>
+                    <span id="totalDemons">25</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-title">Total Players</span>
+                    <span id="totalPlayers">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-title">Total Completions</span>
+                    <span id="totalCompletions">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-title">Total Points</span>
+                    <span id="totalPoints">0</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         INFO
+    ========================== -->
+
+    <section id="infoPanel" class="popup-panel hidden">
+
+        <div class="panel-content">
+
+            <button class="close-button" id="closeInfo">
+                ×
+            </button>
+
+            <h2>About the Demon List</h2>
+
+            <p>
+                Welcome to the Demon List.
+            </p>
+
+            <p>
+                This list ranks the hardest Geometry Dash levels
+                according to their difficulty and the points they award.
+            </p>
+
+            <h3>How it works</h3>
+
+            <p>
+                Levels are ranked from #1 to #25.
+                Players earn points by legitimately completing
+                levels on the list.
+            </p>
+
+            <h3>Player Leaderboard</h3>
+
+            <p>
+                Players are ranked according to the total amount
+                of points earned from completed Demon List levels.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+        <section class="list-header">
+
+            <h2>Top 25 Demons</h2>
+
+            <p>
+                The hardest levels on the list.
+            </p>
+
+        </section>
+
+
+        <!--
+            JavaScript will generate
+            the Demon List cards here.
+        -->
+
+        <section id="demonList" class="demon-list">
+
+            <!-- Demon levels will appear here -->
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            Demon List • Geometry Dash
+        </p>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
