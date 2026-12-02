@@ -1,195 +1,49 @@
-```javascript
-/* =========================================
-   DEMON LIST - MAIN SCRIPT
-   =========================================
-   
-   This file handles the general functionality
-   of the website.
+window.demonLevels = window.demonLevels || [];
 
-   Level data will NOT be stored here.
-   Each level will have its own JS file.
-========================================= */
+window.demonLevels.push({
 
+    rank: 1,
 
-/* =========================================
-   ELEMENTS
-========================================= */
+    name: "TOPTEN",
 
-const statsButton = document.getElementById("statsButton");
-const infoButton = document.getElementById("infoButton");
+    creators: [
+        "CREATOR"
+    ],
 
-const statsPanel = document.getElementById("statsPanel");
-const infoPanel = document.getElementById("infoPanel");
+    verifier: "VERIFIER",
 
-const closeStats = document.getElementById("closeStats");
-const closeInfo = document.getElementById("closeInfo");
+    id: "LEVEL ID",
 
+    points: 100,
 
-/* =========================================
-   OPEN STATS
-========================================= */
+    difficulty: "Extreme Demon",
 
-statsButton.addEventListener("click", () => {
+    length: "XL",
 
-    statsPanel.classList.remove("hidden");
+    objects: 0,
 
-});
+    music: "MUSIC NAME",
 
+    musicID: "",
 
-/* =========================================
-   CLOSE STATS
-========================================= */
+    minimumFPS: 240,
 
-closeStats.addEventListener("click", () => {
+    acceptance: 100,
 
-    statsPanel.classList.add("hidden");
+    verificationVideo: "",
 
-});
+    showcaseVideo: "",
 
+    image: "images/levels/topten.jpg",
 
-/* =========================================
-   OPEN INFO
-========================================= */
+    players: [
 
-infoButton.addEventListener("click", () => {
+        {
+            name: "PLAYER NAME",
+            completion: 100,
+            attempts: 0
+        }
 
-    infoPanel.classList.remove("hidden");
+    ]
 
 });
-
-
-/* =========================================
-   CLOSE INFO
-========================================= */
-
-closeInfo.addEventListener("click", () => {
-
-    infoPanel.classList.add("hidden");
-
-});
-
-
-/* =========================================
-   CLOSE POPUPS BY CLICKING OUTSIDE
-========================================= */
-
-statsPanel.addEventListener("click", (event) => {
-
-    if (event.target === statsPanel) {
-
-        statsPanel.classList.add("hidden");
-
-    }
-
-});
-
-
-infoPanel.addEventListener("click", (event) => {
-
-    if (event.target === infoPanel) {
-
-        infoPanel.classList.add("hidden");
-
-    }
-
-});
-
-
-/* =========================================
-   CLOSE POPUPS WITH ESCAPE
-========================================= */
-
-document.addEventListener("keydown", (event) => {
-
-    if (event.key === "Escape") {
-
-        statsPanel.classList.add("hidden");
-        infoPanel.classList.add("hidden");
-
-    }
-
-});
-
-
-/* =========================================
-   LEVEL SYSTEM
-========================================= */
-
-/*
-    Level data will be loaded separately.
-
-    Example future structure:
-
-    levels/
-        level1.js
-        level2.js
-        level3.js
-        ...
-
-    Those files will contain the actual
-    information about each Demon.
-
-    This script will later receive the data
-    from those files and generate the
-    level cards automatically.
-*/
-
-
-/* =========================================
-   DEMON LIST CONTAINER
-========================================= */
-
-const demonList = document.getElementById("demonList");
-
-
-/*
-    Future function:
-
-    renderDemonList(levels)
-
-    This will take the data from the
-    separate level files and create
-    the cards on the page.
-
-    It is intentionally not implemented
-    yet because the level data structure
-    has not been finalized.
-*/
-
-
-/* =========================================
-   PLAYER LEADERBOARD
-========================================= */
-
-/*
-    The Player Leaderboard will also be
-    handled here later.
-
-    Player data will remain separate from
-    the main script.
-
-    The system will calculate:
-
-        Total Points
-        Completed Demons
-        Player Rank
-
-    automatically.
-*/
-
-
-/* =========================================
-   INITIALIZATION
-========================================= */
-
-function initializeDemonList() {
-
-    console.log("Demon List initialized.");
-
-}
-
-
-/* Start the website */
-
-initializeDemonList();
-```
