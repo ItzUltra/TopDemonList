@@ -1,10 +1,7 @@
-```javascript
+window.demonLevels = window.demonLevels || [];
+
 window.demonLevels.push({
-
-    // ================================
-    // BASIC INFORMATION
-    // ================================
-
+    
     rank: 1,
 
     name: "GRIEF",
