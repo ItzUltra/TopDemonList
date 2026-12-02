@@ -26,7 +26,7 @@ window.demonLevels.push({
 
     difficulty: "Extreme Demon",
 
-    length: "2.45",
+    length: "2.45 min",
 
     objects: 189605,
 
@@ -41,16 +41,16 @@ window.demonLevels.push({
     // ACCEPTANCE
     // ================================
 
-    acceptance: 100,
+    acceptance: 70%,
 
 
     // ================================
     // VIDEOS
     // ================================
 
-    verificationVideo: "",
+    verificationVideo: "https://www.youtube.com/watch?v=gB8slBPlOjc",
 
-    showcaseVideo: "",
+    showcaseVideo: "https://www.youtube.com/watch?v=uB8wWl6MRNI&list=RDuB8wWl6MRNI&start_radio=1",
 
 
     // ================================
@@ -67,9 +67,9 @@ window.demonLevels.push({
     players: [
 
         {
-            name: "PLAYER NAME",
-            completion: 100,
-            attempts: 0
+            name: "wPopoff",
+            completion: "https://www.youtube.com/watch?v=5SV7VnDdUTk",
+            attempts: unknown
         }
 
     ]
