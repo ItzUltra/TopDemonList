@@ -37,6 +37,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New York"
+    },
+
+
+    {
+        name: "Zoink",
+        points: 1000,
+        hardest: "GRIEF",
+        mainList: [
+            "GRIEF"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Kansas"
     }
     
 ];
