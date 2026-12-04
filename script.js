@@ -2,7 +2,7 @@ const allLevels = [
     ...window.top10Levels,
 
 const allPlayers = [
-    ...window.germanPlayers,
+    ...window.usa1Players,
 
 
 const levelList = document.getElementById("levelList");
