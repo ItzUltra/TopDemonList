@@ -326,15 +326,18 @@ function renderInfo() {
 
 demonlistBtn.addEventListener("click", () => {
     closePopup();
+    levelList.style.display = "flex";
     setActiveButton(demonlistBtn);
 });
 
 leaderboardBtn.addEventListener("click", () => {
+    levelList.style.display = "none";
     setActiveButton(leaderboardBtn);
     renderLeaderboard();
 });
 
 infoBtn.addEventListener("click", () => {
+    levelList.style.display = "none";
     setActiveButton(infoBtn);
     renderInfo();
 });
