@@ -1,49 +1,344 @@
-window.demonLevels = window.demonLevels || [];
 
-window.demonLevels.push({
+const allLevels = [
+    ...window.top10Levels,
+    ...window.top20Levels,
+    ...window.top30Levels,
+    ...window.top40Levels,
+    ...window.top50Levels
+];
 
-    rank: 1,
+const allPlayers = [
+    ...window.germanPlayers,
+    ...window.usaPlayers
+];
 
-    name: "TOPTEN",
+const levelList = document.getElementById("levelList");
+const popup = document.getElementById("popup");
+const popupBody = document.getElementById("popupBody");
 
-    creators: [
-        "CREATOR"
-    ],
+const demonlistBtn = document.getElementById("demonlistBtn");
+const leaderboardBtn = document.getElementById("leaderboardBtn");
+const infoBtn = document.getElementById("infoBtn");
 
-    verifier: "VERIFIER",
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, character => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+    })[character]);
+}
 
-    id: "LEVEL ID",
+function openPopup(content) {
+    popupBody.innerHTML = content;
+    popup.classList.add("show");
+}
 
-    points: 100,
+function closePopup() {
+    popup.classList.remove("show");
+    popupBody.innerHTML = "";
+}
 
-    difficulty: "Extreme Demon",
+document.getElementById("closePopup").addEventListener("click", closePopup);
 
-    length: "XL",
+popup.addEventListener("click", event => {
+    if (event.target === popup) closePopup();
+});
 
-    objects: 0,
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closePopup();
+});
 
-    music: "MUSIC NAME",
+function setActiveButton(button) {
+    document.querySelectorAll(".nav-btn").forEach(btn => {
+        btn.classList.remove("active");
+    });
 
-    musicID: "",
+    button.classList.add("active");
+}
 
-    minimumFPS: 240,
+// DEMONLIST
 
-    acceptance: 100,
+function renderLevels() {
+    levelList.innerHTML = "";
 
-    verificationVideo: "",
+    if (allLevels.length === 0) {
+        levelList.innerHTML =
+            '<p class="empty-message">No levels added yet.</p>';
+        return;
+    }
 
-    showcaseVideo: "",
+    allLevels.forEach((level, index) => {
+        const position = index + 1;
 
-    image: "images/levels/topten.jpg",
+        const card = document.createElement("div");
+        card.className = "level-card";
 
-    players: [
+        const image = level.image
+            ? `<img src="${escapeHTML(level.image)}" alt="${escapeHTML(level.name)}">`
+            : `<div class="level-card-image"></div>`;
 
-        {
-            name: "PLAYER NAME",
-            completion: 100,
-            attempts: 0
+        card.innerHTML = `
+            ${image}
+            <div class="level-info">
+                <h2>${position}. ${escapeHTML(level.name)}</h2>
+                <p>by ${escapeHTML(level.creators)}</p>
+            </div>
+        `;
+
+        card.addEventListener("click", () => {
+            showLevelProfile(level, position);
+        });
+
+        levelList.appendChild(card);
+    });
+}
+
+function showLevelProfile(level, position) {
+    const rows = [
+        ["Name", level.name],
+        ["Creators", level.creators],
+        ["Position", position],
+        ["Points", level.points],
+        ["ID", level.id],
+        ["Length", level.length],
+        ["Objects", level.objects],
+        ["Song", level.song],
+        ["Minimum FPS", level.minimumFPS],
+        ["Verification", level.verification],
+        ["Showcase", level.showcase],
+        ["Minimum Acceptance", level.minimumAcceptance]
+    ];
+
+    let tableRows = rows.map(([label, value]) => {
+        let displayValue = escapeHTML(value);
+
+        if (
+            (label === "Verification" || label === "Showcase") &&
+            value
+        ) {
+            displayValue = `<a href="${escapeHTML(value)}" target="_blank" rel="noopener noreferrer">Watch video</a>`;
         }
 
-    ]
+        return `
+            <tr>
+                <td>${label}</td>
+                <td>${displayValue || "—"}</td>
+            </tr>
+        `;
+    }).join("");
 
+    let completions = "";
+
+    if (level.completions && level.completions.length > 0) {
+        completions = `
+            <h3 style="margin:25px 0 12px;">Completions</h3>
+            <table class="data-table">
+                <tr>
+                    <td>Player</td>
+                    <td>Completion</td>
+                    <td>Attempts</td>
+                </tr>
+                ${level.completions.map(record => `
+                    <tr>
+                        <td>${escapeHTML(record.player)}</td>
+                        <td>${escapeHTML(record.completion)}</td>
+                        <td>${escapeHTML(record.attempts)}</td>
+                    </tr>
+                `).join("")}
+            </table>
+        `;
+    }
+
+    const image = level.image
+        ? `<img class="level-popup-image" src="${escapeHTML(level.image)}" alt="${escapeHTML(level.name)}">`
+        : "";
+
+    openPopup(`
+        ${image}
+        <h2 class="popup-title">${escapeHTML(level.name)}</h2>
+        <table class="data-table">
+            ${tableRows}
+        </table>
+        ${completions}
+    `);
+}
+
+// LEADERBOARD
+
+function getSortedPlayers() {
+    return [...allPlayers].sort((a, b) => {
+        return Number(b.points || 0) - Number(a.points || 0);
+    });
+}
+
+function renderLeaderboard(searchText = "") {
+    const sortedPlayers = getSortedPlayers();
+
+    const filteredPlayers = sortedPlayers.filter(player =>
+        player.name.toLowerCase().includes(searchText.toLowerCase())
+    );
+
+    openPopup(`
+        <h2 class="popup-title">Leaderboard</h2>
+
+        <div class="leaderboard">
+            <div>
+                <input
+                    type="text"
+                    id="playerSearch"
+                    class="player-search"
+                    placeholder="Search for a player..."
+                    value="${escapeHTML(searchText)}"
+                >
+
+                <div class="player-list" id="playerList">
+                    ${
+                        filteredPlayers.length
+                        ? filteredPlayers.map(player => {
+                            const rank = sortedPlayers.indexOf(player) + 1;
+
+                            return `
+                                <div
+                                    class="player-item"
+                                    data-player="${escapeHTML(player.name)}"
+                                >
+                                    #${rank} ${escapeHTML(player.name)}
+                                    <span style="float:right;color:#aaa;">
+                                        ${escapeHTML(player.points)} pts
+                                    </span>
+                                </div>
+                            `;
+                        }).join("")
+                        : '<p class="empty-message">No players found.</p>'
+                    }
+                </div>
+            </div>
+
+            <div class="player-profile" id="playerProfile">
+                <p class="empty-message">
+                    Select a player to view their profile.
+                </p>
+            </div>
+        </div>
+    `);
+
+    const searchInput = document.getElementById("playerSearch");
+
+    searchInput.addEventListener("input", event => {
+        const currentSearch = event.target.value;
+        const selectedProfile = document.getElementById("playerProfile");
+
+        renderLeaderboard(currentSearch);
+
+        if (selectedProfile) {
+            selectedProfile.innerHTML = `
+                <p class="empty-message">
+                    Select a player to view their profile.
+                </p>
+            `;
+        }
+    });
+
+    document.querySelectorAll(".player-item").forEach(item => {
+        item.addEventListener("click", () => {
+            const player = sortedPlayers.find(
+                p => p.name === item.dataset.player
+            );
+
+            if (!player) return;
+
+            document.querySelectorAll(".player-item").forEach(element => {
+                element.classList.remove("selected");
+            });
+
+            item.classList.add("selected");
+            showPlayerProfile(player, sortedPlayers.indexOf(player) + 1);
+        });
+    });
+}
+
+function showPlayerProfile(player, rank) {
+    const profile = document.getElementById("playerProfile");
+
+    if (!profile) return;
+
+    const formatList = list => {
+        return list && list.length
+            ? list.map(escapeHTML).join(", ")
+            : "—";
+    };
+
+    profile.innerHTML = `
+        <h2>${escapeHTML(player.name)}</h2>
+
+        <p><strong>Rank:</strong> #${rank}</p>
+        <p><strong>Points:</strong> ${escapeHTML(player.points)}</p>
+        <p><strong>Hardest Level:</strong> ${escapeHTML(player.hardest)}</p>
+        <p><strong>Main List:</strong> ${formatList(player.mainList)}</p>
+        <p><strong>Extended List:</strong> ${formatList(player.extendedList)}</p>
+        <p><strong>Verified Levels:</strong> ${formatList(player.verifiedLevels)}</p>
+        <p><strong>Progress:</strong> ${formatList(player.progress)}</p>
+        <p><strong>Country:</strong> ${escapeHTML(player.country)}</p>
+    `;
+}
+
+// INFO
+
+const infoSections = [
+    {
+        title: "Submission",
+        text: "Write the submission rules here..."
+    },
+    {
+        title: "Level Acceptance",
+        text: "Write the level acceptance rules here..."
+    },
+    {
+        title: "Records",
+        text: "Write the record submission rules here..."
+    },
+    {
+        title: "Ranking System",
+        text: "Write the ranking system here..."
+    },
+    {
+        title: "Other Rules",
+        text: "Write other important rules here..."
+    }
+];
+
+function renderInfo() {
+    openPopup(`
+        <h2 class="popup-title">Information</h2>
+
+        ${infoSections.map(section => `
+            <div class="info-section">
+                <h2>• ${escapeHTML(section.title)}</h2>
+                <p>${escapeHTML(section.text)}</p>
+            </div>
+        `).join("")}
+    `);
+}
+
+// NAVIGATION
+
+demonlistBtn.addEventListener("click", () => {
+    closePopup();
+    setActiveButton(demonlistBtn);
 });
+
+leaderboardBtn.addEventListener("click", () => {
+    setActiveButton(leaderboardBtn);
+    renderLeaderboard();
+});
+
+infoBtn.addEventListener("click", () => {
+    setActiveButton(infoBtn);
+    renderInfo();
+});
+
+// INITIALIZATION
+
+renderLevels();
