@@ -100,6 +100,7 @@ function showLevelProfile(level, position) {
         ["Name", level.name],
         ["Creators", level.creators],
         ["Position", position],
+        ["Verifier", level.verifier],
         ["Points", level.points],
         ["ID", level.id],
         ["Length", level.length],
@@ -129,7 +130,7 @@ function showLevelProfile(level, position) {
         `;
     }).join("");
 
-    let completions = "";
+  let completions = "";
 
     if (level.completions && level.completions.length > 0) {
         completions = `
@@ -139,12 +140,19 @@ function showLevelProfile(level, position) {
                     <td>Player</td>
                     <td>Completion</td>
                     <td>Attempts</td>
+                    <td>Video</td>
                 </tr>
                 ${level.completions.map(record => `
                     <tr>
                         <td>${escapeHTML(record.player)}</td>
                         <td>${escapeHTML(record.completion)}</td>
                         <td>${escapeHTML(record.attempts)}</td>
+                        <td>
+                            ${record.video
+                                ? `<a href="${escapeHTML(record.video)}" target="_blank" rel="noopener noreferrer">Watch video</a>`
+                                : "—"
+                            }
+                        </td>
                     </tr>
                 `).join("")}
             </table>
