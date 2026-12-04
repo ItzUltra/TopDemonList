@@ -1,4 +1,3 @@
-
 window.top10Levels = [
     {
         name: "GRIEF",
