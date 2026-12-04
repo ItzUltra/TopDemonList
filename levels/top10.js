@@ -1,15 +1,16 @@
 
 window.top10Levels = [
     {
-        name: "Grief",
+        name: "GRIEF",
         image: "",
-        creators: "icedcave",
-        points: 2000,
-        id: "00000000",
-        length: "2m 10s",
-        objects: "N/A",
-        song: "N/A",
-        minimumFPS: "360",
+        creators: "icedcave,TriplasH, Realvet, Doop, CDMusic, DrCuber, GhostVandalf, GD Iris, NineDice, rynoxious, MercuryDT, Greafer, Burgadahz",
+        points: 1000,
+        verifier "Doggie",
+        id: "149992717",
+        length: "2m 45s",
+        objects: "189605",
+        song: "KzX-Stalemate",
+        minimumFPS: "240",
         verification: "https://www.youtube.com/",
         showcase: "https://www.youtube.com/",
         minimumAcceptance: "70%",
@@ -17,6 +18,7 @@ window.top10Levels = [
             {
                 player: "Zoink",
                 completion: "100%",
+                video: "",
                 attempts: "N/A"
             }
         ]
