@@ -1,4 +1,5 @@
 window.usa1Players = [
+    
     {
         name: "Doggie",
         points: 1000,
