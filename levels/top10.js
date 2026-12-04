@@ -37,6 +37,25 @@ window.top10Levels = [
                
             }
         ]
+    },
+
+
+    {
+        name: "Artemis 13",
+        image: "",
+        creators: "BABA,Mvngo,Hexy,suffixpoint,cerrunogmd,STARHACK",
+        points: 980,
+        verifier: "Zoink",
+        id: "148598469",
+        length: "1m 15s",
+        objects: "51879",
+        song: "NK-Headrush by Rukkus",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=FgjOM0ef1N8",
+        showcase: "https://www.youtube.com/watch?v=Dg0WZY90X7w",
+        minimumAcceptance: "60%",
+        completions: []
     }
+    
 ];
 
