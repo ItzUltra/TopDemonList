@@ -100,8 +100,8 @@ function showLevelProfile(level, position) {
         ["Name", level.name],
         ["Creators", level.creators],
         ["Position", position],
-        ["Verifier", level.verifier],
         ["Points", level.points],
+         ["Verifier", level.verifier]
         ["ID", level.id],
         ["Length", level.length],
         ["Objects", level.objects],
