@@ -5,7 +5,7 @@ window.top10Levels = [
         image: "",
         creators: "icedcave,TriplasH, Realvet, Doop, CDMusic, DrCuber, GhostVandalf, GD Iris, NineDice, rynoxious, MercuryDT, Greafer, Burgadahz",
         points: 1000,
-        verifier "Doggie",
+        verifier: "Doggie",
         id: "149992717",
         length: "2m 45s",
         objects: "189605",
@@ -27,7 +27,7 @@ window.top10Levels = [
                 player: "Zoink",
                 completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=u9VhabpSs44",
+                video: "https://www.youtube.com/watch?v=u9VhabpSs44"
             },
              {
                 player: "Slaylarius",
