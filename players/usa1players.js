@@ -60,7 +60,24 @@ window.usa1Players = [
     },
 
 
-    
+    {
+        name: "Slaylarius",
+        points: 710,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Grief 25-100%"
+        ],
+        country: "USA, Florida"
+    },
     
 ];
 
