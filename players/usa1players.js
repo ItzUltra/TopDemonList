@@ -1,4 +1,24 @@
 window.usa1Players = [
+
+    {
+        name: "Zoink",
+        points: 1980,
+        hardest: "GRIEF",
+        mainList: [
+            "GRIEF,Artemis 13"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Artemis 13"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Kansas"
+    },
+
     
     {
         name: "Doggie",
@@ -40,24 +60,7 @@ window.usa1Players = [
     },
 
 
-    {
-        name: "Zoink",
-        points: 1000,
-        hardest: "GRIEF",
-        mainList: [
-            "GRIEF"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Kansas"
-    }
+    
     
 ];
 
