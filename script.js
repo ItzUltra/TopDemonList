@@ -1,16 +1,10 @@
 
 const allLevels = [
     ...window.top10Levels,
-    ...window.top20Levels,
-    ...window.top30Levels,
-    ...window.top40Levels,
-    ...window.top50Levels
-];
 
 const allPlayers = [
     ...window.germanPlayers,
-    ...window.usaPlayers
-];
+
 
 const levelList = document.getElementById("levelList");
 const popup = document.getElementById("popup");
