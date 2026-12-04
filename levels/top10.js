@@ -18,8 +18,8 @@ window.top10Levels = [
             {
                 player: "Zoink",
                 completion: "100%",
+                attempts: "N/A",
                 video: "",
-                attempts: "N/A"
             }
         ]
     }
