@@ -1,4 +1,3 @@
-
 window.germanPlayers = [
     {
         name: "GermanPlayer",
