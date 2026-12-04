@@ -1,4 +1,3 @@
-
 const allLevels = [
     ...window.top10Levels,
 
