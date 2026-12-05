@@ -1,8 +1,6 @@
-const allLevels = [
-    ...window.top10Levels,
+const allLevels = [...(window.top10Levels || [])];
 
-const allPlayers = [
-    ...window.usa1Players,
+const allPlayers = [...(window.usa1Players || [])];
 
 
 const levelList = document.getElementById("levelList");
