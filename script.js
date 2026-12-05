@@ -296,8 +296,8 @@ const infoSections = [
         text: "Write the ranking system here..."
     },
     {
-        title: "Other Rules",
-        text: "Write other important rules here..."
+        title: "Others",
+        text: "Showcases by: Icedcave,Nexus"
     }
 ];
 
