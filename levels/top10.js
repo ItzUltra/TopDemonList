@@ -20,7 +20,7 @@ window.top10levels = [
                 player: "wPopoff",
                 completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5SV7VnDdUT"
+                video: "https://www.youtube.com/watch?v=5SV7VnDdUTk"
                
             },
             {
