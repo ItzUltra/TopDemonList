@@ -55,7 +55,40 @@ window.top10levels = [
         showcase: "https://www.youtube.com/watch?v=Dg0WZY90X7w",
         minimumAcceptance: "60%",
         completions: []
-    }
+    },
+
+
+     {
+        name: "Society",
+        image: "",
+        creators: "Neomarbilan,Tusol,Ex3r0,Ashirymafik,Null66,EXXXZOR,IL1ghtlyOne,SunFl0werBoy,UnderCookedWaffle",
+        points: 960,
+        verifier: "wPopoff",
+        id: "127323087",
+        length: "2m 12s",
+        objects: "167383",
+        song: "Pathetic-Society(Remix) by HellixScream",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=3CoEaH1CM7o",
+        showcase: "https://www.youtube.com/watch?v=omG1VuyA92w&list=RDomG1VuyA92w&start_radio=1",
+        minimumAcceptance: "50%",
+        completions: [
+
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "40K",
+                video: "https://www.youtube.com/watch?v=tb1LhBLrJks"
+               
+            },
+            {
+                player: "Chopblox",
+                completion: "71%",
+                attempts: "60K",
+                video: "https://www.youtube.com/watch?v=HHxAs-qzk34"
+            }
+        ]
+    },
     
 ];
 
