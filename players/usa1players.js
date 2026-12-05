@@ -22,6 +22,26 @@ window.usa1Players = [
 
     
     {
+        name: "wPopoff",
+        points: 1960,
+        hardest: "GRIEF",
+        mainList: [
+            "GRIEF,Society"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Society"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New York"
+    },
+
+    
+    {
         name: "Doggie",
         points: 1000,
         hardest: "GRIEF",
@@ -40,27 +60,7 @@ window.usa1Players = [
         country: "USA, New York"
     },
 
-
-     {
-        name: "wPopoff",
-        points: 1000,
-        hardest: "GRIEF",
-        mainList: [
-            "GRIEF"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, New York"
-    },
-
-
+    
     {
         name: "Slaylarius",
         points: 710,
