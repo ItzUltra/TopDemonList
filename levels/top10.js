@@ -148,6 +148,27 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=bZhqaahOp80"
                
             },
+            {
+                player: "Niwox",
+                completion: "83%",
+                attempts: "136K",
+                video: "https://www.youtube.com/watch?v=7i0jP31DeD8"
+               
+            },
+            {
+                player: "Kropka",
+                completion: "68%",
+                attempts: "29203",
+                video: "https://www.youtube.com/watch?v=ZHhEWqVBQAg"
+               
+            },
+             {
+                player: "Doggie",
+                completion: "29-100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=iVmZhKmXAyo"
+               
+            },
         ]
     },
 
