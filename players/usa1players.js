@@ -3,10 +3,10 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 3880,
+        points: 4800,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst"
         ],
         extendedList: [
             ""
@@ -23,16 +23,16 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 2900,
+        points: 3820,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Society, Thinking Space II"
+            "GRIEF, Society, Thinking Space II, Amethyst"
         ],
         extendedList: [
             ""
         ],
         verifiedLevels: [
-            "Society"
+            "Society, Amethyst"
         ],
         progress: [
             ""
