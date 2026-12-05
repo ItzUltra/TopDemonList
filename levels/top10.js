@@ -82,7 +82,7 @@ window.top10levels = [
                
             },
             {
-                player: "Chopblox",
+                player: "ChopBlox",
                 completion: "71%",
                 attempts: "60K",
                 video: "https://www.youtube.com/watch?v=HHxAs-qzk34"
