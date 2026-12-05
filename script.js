@@ -293,7 +293,7 @@ const infoSections = [
     },
     {
         title: "Ranking System",
-        text: "Write the ranking system here..."
+        text: "Levels are ranked by diffiuculty, Players are ranked by points"
     },
     {
         title: "Others",
