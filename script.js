@@ -92,7 +92,7 @@ function showLevelProfile(level, position) {
         ["Creators", level.creators],
         ["Position", position],
         ["Points", level.points],
-         ["Verifier", level.verifier]
+         ["Verifier", level.verifier],
         ["ID", level.id],
         ["Length", level.length],
         ["Objects", level.objects],
@@ -223,22 +223,15 @@ function renderLeaderboard(searchText = "") {
         </div>
     `);
 
-    const searchInput = document.getElementById("playerSearch");
+   const searchInput = document.getElementById("playerSearch");
 
-    searchInput.addEventListener("input", event => {
-        const currentSearch = event.target.value;
-        const selectedProfile = document.getElementById("playerProfile");
+searchInput.addEventListener("input", event => {
+    renderLeaderboard(event.target.value);
 
-        renderLeaderboard(currentSearch);
-
-        if (selectedProfile) {
-            selectedProfile.innerHTML = `
-                <p class="empty-message">
-                    Select a player to view their profile.
-                </p>
-            `;
-        }
-    });
+    const newInput = document.getElementById("playerSearch");
+    newInput.focus();
+    newInput.setSelectionRange(newInput.value.length, newInput.value.length);
+});
 
     document.querySelectorAll(".player-item").forEach(item => {
         item.addEventListener("click", () => {
