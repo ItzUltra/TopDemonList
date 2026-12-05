@@ -1,11 +1,11 @@
-window.russianplayers = [
+window.spanishplayers = [
 
     {
-        name: "A6",
-        points: 940,
-        hardest: "Thinking Space II",
+        name: "DeividG",
+        points: 695,
+        hardest: "",
         mainList: [
-            "Thinking Space II"
+            ""
         ],
         extendedList: [
             ""
@@ -14,9 +14,9 @@ window.russianplayers = [
             ""
         ],
         progress: [
-            ""
+            "Thinking Space II 74%"
         ],
-        country: "Russia"
+        country: "Spain, Cataluna"
     },
   
     
