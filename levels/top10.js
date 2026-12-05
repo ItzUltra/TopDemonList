@@ -126,7 +126,28 @@ window.top10levels = [
                 attempts: "144K",
                 video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
                
-            }
+            },
+             {
+                player: "Netermind",
+                completion: "89%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=uqHsCNJxqmY"
+               
+            },
+            {
+                player: "Dovvin",
+                completion: "89%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=HdYQFpXgsv0"
+               
+            },
+            {
+                player: "Craig0",
+                completion: "85%",
+                attempts: "250K",
+                video: "https://www.youtube.com/watch?v=bZhqaahOp80"
+               
+            },
         ]
     },
 
