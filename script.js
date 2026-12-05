@@ -281,7 +281,7 @@ function showPlayerProfile(player, rank) {
 const infoSections = [
     {
         title: "Submission",
-        text: "Write the submission rules here..."
+        text: "You don't have to submit your records here, if you submited your record on pointercrate,Global demon list or Unrated demon list it will be added here too"
     },
     {
         title: "Level Acceptance",
