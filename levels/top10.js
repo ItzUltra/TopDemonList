@@ -182,7 +182,41 @@ window.top10levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=iVmZhKmXAyo"
                
+            },
+
+
+             {
+        name: "Amethyst",
+        image: "",
+        creators: "Titoalper,Roselyne,GamerKnight750,IMINAY,Uriun112,IvashkaUA,iMist,NoobyPro27,BeClaNin0,ItsXEcho,3DADronX,SnomGMD",
+        points: 920,
+        verifier: "wPopoff",
+        id: "119550490",
+        length: "1m 42s",
+        objects: "147423",
+        song: "Waterflame-Ricochet Love",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=4lfkzz1VCbA",
+        showcase: "https://www.youtube.com/watch?v=OqGuNBi3_SU&list=RDOqGuNBi3_SU&start_radio=1",
+        minimumAcceptance: "51%",
+        completions: [
+
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=x3Sof3yGJ5Y"
+               
+            },
+            {
+                player: "Cross",
+                completion: "28-100%",
+                attempts: "626 614",
+                video: "https://www.youtube.com/watch?v=Od8PIPb9sQE"
             }
+        ]
+    },
+
         ]
     },
 
