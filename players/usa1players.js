@@ -1,4 +1,3 @@
-js
 
 window.usa1Players = [
 
