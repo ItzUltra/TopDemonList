@@ -1,4 +1,4 @@
-window.top10Levels = [
+window.top10levels = [
     
     {
         name: "GRIEF",
