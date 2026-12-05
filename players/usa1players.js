@@ -43,7 +43,7 @@ window.usa1Players = [
     
     {
         name: "Doggie",
-        points: 1000,
+        points: 1667,
         hardest: "GRIEF",
         mainList: [
             "GRIEF"
@@ -55,9 +55,69 @@ window.usa1Players = [
             "GRIEF"
         ],
         progress: [
-            ""
+            "Thinking Space II 29-100%"
         ],
         country: "USA, New York"
+    },
+
+
+     {
+        name: "Trick",
+        points: 940,
+        hardest: "Thinking Space II",
+        mainList: [
+            "Thinking Space II"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New Jersey"
+    },
+
+
+    {
+        name: "Netermind",
+        points: 836,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 89%"
+        ],
+        country: "USA, Louisiana"
+    },
+
+
+    {
+        name: "Craig0",
+        points: 799,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 85%"
+        ],
+        country: "USA, Arkansas"
     },
 
     
