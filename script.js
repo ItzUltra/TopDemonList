@@ -1,4 +1,4 @@
-const allLevels = [...(window.top10Levels || [])];
+const allLevels = [...(window.top10levels || [])];
 
 const allPlayers = [...(window.usa1Players || [])];
 
