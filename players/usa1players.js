@@ -75,7 +75,7 @@ window.usa1Players = [
             ""
         ],
         progress: [
-            "Grief 25-100%"
+            "Grief 29-100%"
         ],
         country: "USA, Florida"
     },
