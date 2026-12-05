@@ -155,6 +155,13 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=7i0jP31DeD8"
                
             },
+             {
+                player: "DeividG",
+                completion: "74%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=_YUBSubzGOU"
+               
+            },
             {
                 player: "Kropka",
                 completion: "68%",
@@ -168,7 +175,7 @@ window.top10levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=iVmZhKmXAyo"
                
-            },
+            }
         ]
     },
 
