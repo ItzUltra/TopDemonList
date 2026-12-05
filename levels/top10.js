@@ -156,6 +156,13 @@ window.top10levels = [
                
             },
              {
+                player: "Clubflocked",
+                completion: "81%",
+                attempts: "163K",
+                video: "https://www.youtube.com/watch?v=z7giQCVnJSM"
+               
+            },
+             {
                 player: "DeividG",
                 completion: "74%",
                 attempts: "N/A",
