@@ -289,7 +289,7 @@ const infoSections = [
     },
     {
         title: "Records",
-        text: "Write the record submission rules here..."
+        text: "We only accept records that are done without any hacks, You need click sounds and showing the last attempt before verification unlees it is done in the first attempt, We accept runs not from 0 too if they are more than the minimum percentage"
     },
     {
         title: "Ranking System",
