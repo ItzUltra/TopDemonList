@@ -3,7 +3,7 @@ const allLevels = [
 ];
 
 const allPlayers = [
-    ...(window.usa1Players || [])
+    ...(window.usa1Players || []),
     ...(window.germanplayers || [])
 ];
 
