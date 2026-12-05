@@ -285,7 +285,7 @@ const infoSections = [
     },
     {
         title: "Level Acceptance",
-        text: "Write the level acceptance rules here..."
+        text: "We are adding the top 50 hardest verified levels.,  The decoration quality have to be as good as a previously rated level, for example: Aquamarines's deco is as good as nine circles' so it will be accepted."
     },
     {
         title: "Records",
