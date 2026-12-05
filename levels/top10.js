@@ -1,6 +1,4 @@
-js
-
-window. top10Levels = [
+window.top10Levels = [
     
     {
         name: "GRIEF",
