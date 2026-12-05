@@ -3,10 +3,10 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 1980,
+        points: 2940,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF,Artemis 13"
+            "GRIEF, Artemis 13, Society"
         ],
         extendedList: [
             ""
@@ -26,7 +26,7 @@ window.usa1Players = [
         points: 1960,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF,Society"
+            "GRIEF, Society"
         ],
         extendedList: [
             ""
