@@ -1,6 +1,11 @@
-const allLevels = [...(window.top10levels || [])];
+const allLevels = [
+    ...(window.top10levels || [])
+];
 
-const allPlayers = [...(window.usa1Players || [])];
+const allPlayers = [
+    ...(window.usa1Players || [])
+ ...(window.germanPlayers || [])
+];
 
 
 const levelList = document.getElementById("levelList");
