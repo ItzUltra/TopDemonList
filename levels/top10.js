@@ -222,6 +222,5 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=Od8PIPb9sQE"
             }
         ]
-    },
-
+    }
 ];
