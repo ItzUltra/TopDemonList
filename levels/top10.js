@@ -272,6 +272,24 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=ZI1O-s1j-FY"
+            },
+             {
+                player: "Vsce",
+                completion: "98%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=zePry2Xxb8s"
+            },
+             {
+                player: "Bigthunder556",
+                completion: "81%",
+                attempts: "34K",
+                video: "https://www.youtube.com/watch?v=DMDhPuQOmEk"
+            },
+            {
+                player: "Laysah",
+                completion: "74%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=W2yLCl00LHk"
             }
         ]
     }
