@@ -229,37 +229,49 @@ window.top10levels = [
         name: "Flamewall",
         image: "",
         creators: "Rainstorm,RpgRaketti,GDonut,Vismuth,Technical,Varium,GrenadeofTacos,Kiba,Xanii,GiaMMix,Zenn,Astro,Zeronium,RicoLP,Molds,DoSh7t,Zeroxy,Skarro,Magmeta,Magilex,ArtsiBurn,waturn,OmegaAvex,Temp,Striked,D3ltex,Dorvict,Kaza,Bluestone413,Hexeract,Lieb,Cheyne,Eridani,Gokill,teraaa,Baeru,nicor77,LordVadercraft,BlasterRobotz,MiniShoey,vaen,Laysah,TheZinkYT",
-        points: 920,
-        verifier: "wPopoff",
-        id: "119550490",
-        length: "1m 42s",
-        objects: "147423",
-        song: "Waterflame-Ricochet Love",
-        minimumFPS: "240",
-        verification: "https://www.youtube.com/watch?v=4lfkzz1VCbA",
-        showcase: "https://www.youtube.com/watch?v=OqGuNBi3_SU&list=RDOqGuNBi3_SU&start_radio=1",
-        minimumAcceptance: "51%",
+        points: 900,
+        verifier: "Cuatrocientos",
+        id: "126242564",
+        length: "6m 39s",
+        objects: "413736",
+        song: "Camellia-Flamewall",
+        minimumFPS: "60",
+        verification: "https://www.youtube.com/watch?v=x4Io4zkWVRw",
+        showcase: "https://www.youtube.com/watch?v=gwNYGFmo_WY&list=RDgwNYGFmo_WY&start_radio=1",
+        minimumAcceptance: "70%",
         completions: [
 
              {
                 player: "Zoink",
                 completion: "100%",
-                attempts: "50K",
-                video: "https://www.youtube.com/watch?v=x3Sof3yGJ5Y"
+                attempts: "11 745",
+                video: "https://www.youtube.com/watch?v=x-0Ay06OQ8o"
                
             },
              {
-                player: "Seravax",
-                completion: "19-100%",
-                attempts: "100K",
-                video: "https://www.youtube.com/watch?v=4FfR3G7stYs"
+                player: "zLevii",
+                completion: "100%",
+                attempts: "26 385",
+                video: "https://www.youtube.com/watch?v=LCd1aljMPWs"
                
             },
             {
-                player: "Cross",
-                completion: "28-100%",
-                attempts: "626 614",
-                video: "https://www.youtube.com/watch?v=Od8PIPb9sQE"
+                player: "Werty",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ReVWAw9o7-A"
+            },
+            {
+                player: "Trick",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=wC5GWWZTEpE"
+            },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ZI1O-s1j-FY"
             }
         ]
     }
