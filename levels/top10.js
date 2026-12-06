@@ -222,5 +222,46 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=Od8PIPb9sQE"
             }
         ]
+    },
+
+
+         {
+        name: "Flamewall",
+        image: "",
+        creators: "Rainstorm,RpgRaketti,GDonut,Vismuth,Technical,Varium,GrenadeofTacos,Kiba,Xanii,GiaMMix,Zenn,Astro,Zeronium,RicoLP,Molds,DoSh7t,Zeroxy,Skarro,Magmeta,Magilex,ArtsiBurn,waturn,OmegaAvex,Temp,Striked,D3ltex,Dorvict,Kaza,Bluestone413,Hexeract,Lieb,Cheyne,Eridani,Gokill,teraaa,Baeru,nicor77,LordVadercraft,BlasterRobotz,MiniShoey,vaen,Laysah,TheZinkYT",
+        points: 920,
+        verifier: "wPopoff",
+        id: "119550490",
+        length: "1m 42s",
+        objects: "147423",
+        song: "Waterflame-Ricochet Love",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=4lfkzz1VCbA",
+        showcase: "https://www.youtube.com/watch?v=OqGuNBi3_SU&list=RDOqGuNBi3_SU&start_radio=1",
+        minimumAcceptance: "51%",
+        completions: [
+
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=x3Sof3yGJ5Y"
+               
+            },
+             {
+                player: "Seravax",
+                completion: "19-100%",
+                attempts: "100K",
+                video: "https://www.youtube.com/watch?v=4FfR3G7stYs"
+               
+            },
+            {
+                player: "Cross",
+                completion: "28-100%",
+                attempts: "626 614",
+                video: "https://www.youtube.com/watch?v=Od8PIPb9sQE"
+            }
+        ]
     }
+            
 ];
