@@ -9,7 +9,8 @@ const allPlayers = [
     ...(window.polishplayers || []),
     ...(window.frenchplayers || []),
     ...(window.spanishplayers || []),
-    ...(window.ukrainplayers || [])
+    ...(window.ukrainplayers || []),
+      ...(window.finishplayers || [])
     
 ];
 
