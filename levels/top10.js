@@ -208,6 +208,13 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=x3Sof3yGJ5Y"
                
             },
+             {
+                player: "Seravax",
+                completion: "19-100%",
+                attempts: "100K",
+                video: "https://www.youtube.com/watch?v=4FfR3G7stYs"
+               
+            },
             {
                 player: "Cross",
                 completion: "28-100%",
