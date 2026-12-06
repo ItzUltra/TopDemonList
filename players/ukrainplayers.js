@@ -34,7 +34,7 @@
             ""
         ],
         progress: [
-            "Amethyst 28-100%"
+            "Amethyst 19-100%"
         ],
         country: "Ukraine"
     },
