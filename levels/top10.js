@@ -184,7 +184,7 @@ window.top10levels = [
                
             },
 
-
+            
              {
         name: "Amethyst",
         image: "",
@@ -217,8 +217,6 @@ window.top10levels = [
         ]
     },
 
-        ]
-    },
 
 ];
 
