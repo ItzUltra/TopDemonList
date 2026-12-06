@@ -19,5 +19,24 @@
         country: "Ukraine, Kyiv"
     },
   
-    
+
+  {
+        name: "Servax",
+        points: 745,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Amethyst 28-100%"
+        ],
+        country: "Ukraine"
+    },
+  
 ];
