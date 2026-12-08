@@ -2,10 +2,10 @@ window.russianplayers = [
 
     {
         name: "A6",
-        points: 940,
+        points: 1800,
         hardest: "Thinking Space II",
         mainList: [
-            "Thinking Space II"
+            "Thinking Space II, Tidal Wave"
         ],
         extendedList: [
             ""
