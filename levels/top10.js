@@ -124,7 +124,7 @@ window.top10levels = [
                 player: "A6",
                 completion: "100%",
                 attempts: "144K",
-                video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
+                video: "https://www.youtube.com/watch?v=QvHlxBy2t1g"
                
             },
              {
@@ -182,8 +182,9 @@ window.top10levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=iVmZhKmXAyo"
                
-            },
-
+            }
+  ]
+    },
             
              {
         name: "Amethyst",
