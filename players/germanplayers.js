@@ -1,4 +1,4 @@
-window.germanPlayers = [
+window.germanplayers = [
 
     {
         name: "ChopBlox",
