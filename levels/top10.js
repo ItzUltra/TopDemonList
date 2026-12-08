@@ -339,5 +339,52 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=jnFTg-G-E5g"
             }
         ]
-    }
+    },
+
+
+      {
+        name: "Tidal Wave",
+        image: "",
+        creators: "OniLink",
+        points: 860,
+        verifier: "Zoink",
+        id: "86407629",
+        length: "2m 58s",
+        objects: "220116",
+        song: "Tidal Wave(Shiawase VIP Remix) by RunoNG",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=9fsZ014qB3s",
+        showcase: "https://www.youtube.com/watch?v=mgQL2xeviN8&list=RDmgQL2xeviN8&start_radio=1",
+        minimumAcceptance: "65%",
+        completions: [
+
+             {
+                player: "Trick",
+                completion: "100%",
+                attempts: "70K",
+                video: "https://www.youtube.com/watch?v=t0o4wsg36l0"
+               
+            },
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=mxR1JQmQyrc"
+               
+            },
+            {
+                player: "Taiago",
+                completion: "100%",
+                attempts: "130K",
+                video: "https://www.youtube.com/watch?v=wdK7JTw24l0"
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "47 900",
+                video: "https://www.youtube.com/watch?v=alp09R3eG_4"
+            }
+        ]
+    },
+    
 ];
