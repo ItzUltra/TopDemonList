@@ -39,5 +39,24 @@ window.russianplayers = [
         country: "Russia"
     },
 
-    
+
+    {
+        name: "Nickname",
+        points: 880,
+        hardest: "Green Bullet",
+        mainList: [
+            "Green Bullet"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Green Bullet"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
 ];
