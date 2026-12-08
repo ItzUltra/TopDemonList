@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 6580,
+        points: 7440,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave"
         ],
         extendedList: [
             ""
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II"
+            "Artemis 13, Thinking Space II, Tidal Wave"
         ],
         progress: [
             ""
@@ -23,10 +23,10 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 5600,
+        points: 6460,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet"
+            "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave"
         ],
         extendedList: [
             ""
@@ -43,10 +43,10 @@ window.usa1Players = [
 
     {
         name: "Trick",
-        points: 1840,
+        points: 2700,
         hardest: "Thinking Space II",
         mainList: [
-            "Thinking Space II, Flamewall"
+            "Thinking Space II, Flamewall, Tidal Wave"
         ],
         extendedList: [
             ""
@@ -58,6 +58,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New Jersey"
+    },
+
+    
+    {
+        name: "Netermind",
+        points: 1676,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 89%"
+        ],
+        country: "USA, Louisiana"
     },
 
     
@@ -78,26 +98,6 @@ window.usa1Players = [
             "Thinking Space II 29-100%"
         ],
         country: "USA, New York"
-    },
-
-
-    {
-        name: "Netermind",
-        points: 836,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 89%"
-        ],
-        country: "USA, Louisiana"
     },
 
 
