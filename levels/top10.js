@@ -94,7 +94,7 @@ window.top10levels = [
     {
         name: "Thinking Space II",
         image: "",
-        creators: "Kugelblitz, Jawis,Hyperbola, CairoX, Realvet,UFWM,Rin04,maxmur,DiamondSkull, eox,NineDice,RealNyanCat,GamerKnight750,ThunderDarkness,ErinaLaSacarina,Adrone,HaydenDom,cuber,kurewa,crowiley,Kevellium",
+        creators: "CairoX and more",
         points: 940,
         verifier: "Zoink",
         id: "119544028",
@@ -229,7 +229,7 @@ window.top10levels = [
          {
         name: "Flamewall",
         image: "",
-        creators: "Rainstorm,RpgRaketti,GDonut,Vismuth,Technical,Varium,GrenadeofTacos,Kiba,Xanii,GiaMMix,Zenn,Astro,Zeronium,RicoLP,Molds,DoSh7t,Zeroxy,Skarro,Magmeta,Magilex,ArtsiBurn,waturn,OmegaAvex,Temp,Striked,D3ltex,Dorvict,Kaza,Bluestone413,Hexeract,Lieb,Cheyne,Eridani,Gokill,teraaa,Baeru,nicor77,LordVadercraft,BlasterRobotz,MiniShoey,vaen,Laysah,TheZinkYT",
+        creators: "Narwall and more",
         points: 900,
         verifier: "Cuatrocientos",
         id: "126242564",
