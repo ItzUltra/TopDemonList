@@ -14,7 +14,8 @@ const allPlayers = [
       ...(window.ukplayers || []),
       ...(window.oceaniaplayers || []),
     ...(window.mexicanplayers || []),
-    ...(window.euplayers || [])
+    ...(window.euplayers || []),
+      ...(window.asianplayers || [])
     
 ];
 
