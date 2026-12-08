@@ -19,5 +19,25 @@ window.russianplayers = [
         country: "Russia"
     },
   
+
+    {
+        name: "Werty",
+        points: 900,
+        hardest: "Flamewall",
+        mainList: [
+            "Flamewall"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
 ];
