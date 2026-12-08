@@ -383,6 +383,12 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "47 900",
                 video: "https://www.youtube.com/watch?v=alp09R3eG_4"
+            },
+            {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=J6YzmDtc__M"
             }
         ]
     },
