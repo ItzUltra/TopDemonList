@@ -4,13 +4,16 @@ const allLevels = [
 
 const allPlayers = [
     ...(window.usa1Players || []),
-    ...(window.germanplayers || []),
+    ...(window.germanPlayers || []),
     ...(window.russianplayers || []),
     ...(window.polishplayers || []),
     ...(window.frenchplayers || []),
     ...(window.spanishplayers || []),
     ...(window.ukrainplayers || []),
-      ...(window.finishplayers || [])
+      ...(window.finishplayers || []),
+      ...(window.ukplayers || []),
+      ...(window.oceaniaplayers || []),
+    ...(window.mexicanplayers || [])
     
 ];
 
