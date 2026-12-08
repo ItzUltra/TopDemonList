@@ -1,6 +1,26 @@
 window.spanishplayers = [
 
     {
+        name: "Cuatrocientos",
+        points: 900,
+        hardest: "Flamewall",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Flamewall"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain, Cantabria"
+    },
+
+    
+    {
         name: "DeividG",
         points: 695,
         hardest: "",
