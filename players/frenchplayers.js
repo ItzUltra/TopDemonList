@@ -19,5 +19,24 @@ window.frenchplayers = [
         country: "France, Nouvelle-Aquitanie"
     },
   
+
+     {
+        name: "Cryostazz",
+        points: 756,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Green Bullet 86%"
+        ],
+        country: "France, Grand Est"
+    },
     
 ];
