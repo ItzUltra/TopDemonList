@@ -389,6 +389,36 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "50K",
                 video: "https://www.youtube.com/watch?v=J6YzmDtc__M"
+            },
+            {
+                player: "A6",
+                completion: "100%",
+                attempts: "70-80K?",
+                video: "https://www.youtube.com/watch?v=gmWPsZ_g_O4"
+            },
+            {
+                player: "Yunhr",
+                completion: "100%",
+                attempts: "162 231",
+                video: "https://www.youtube.com/watch?v=2ADxeZiaX3c"
+            },
+            {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "29-30K",
+                video: "https://www.youtube.com/watch?v=pJXWFuY_xSk"
+            },
+            {
+                player: "Paliermu",
+                completion: "100%",
+                attempts: "375K",
+                video: "https://www.youtube.com/watch?v=YpjpGexYG4M"
+            },
+            {
+                player: "Berth",
+                completion: "100%",
+                attempts: "217K",
+                video: "https://www.youtube.com/watch?v=nos98UnvC2o"
             }
         ]
     },
