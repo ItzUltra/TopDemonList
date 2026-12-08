@@ -3,10 +3,10 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 4800,
+        points: 5700,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall"
         ],
         extendedList: [
             ""
@@ -23,10 +23,10 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 3820,
+        points: 4720,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Society, Thinking Space II, Amethyst"
+            "GRIEF, Society, Thinking Space II, Amethyst, Flamewall"
         ],
         extendedList: [
             ""
@@ -38,6 +38,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New York"
+    },
+
+
+    {
+        name: "Trick",
+        points: 1840,
+        hardest: "Thinking Space II",
+        mainList: [
+            "Thinking Space II, Flamewall"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New Jersey"
     },
 
     
@@ -58,26 +78,6 @@ window.usa1Players = [
             "Thinking Space II 29-100%"
         ],
         country: "USA, New York"
-    },
-
-
-     {
-        name: "Trick",
-        points: 940,
-        hardest: "Thinking Space II",
-        mainList: [
-            "Thinking Space II"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, New Jersey"
     },
 
 
@@ -118,6 +118,26 @@ window.usa1Players = [
             "Thinking Space II 85%"
         ],
         country: "USA, Arkansas"
+    },
+
+
+    {
+        name: "Bigthunder556",
+        points: 729,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Flamewall 81%"
+        ],
+        country: "USA, Florida"
     },
 
     
