@@ -2,10 +2,10 @@
 
    {
         name: "Servax",
-        points: 1389,
-        hardest: "",
+        points: 2249,
+        hardest: "Tidal Wave",
         mainList: [
-            ""
+            "Tidal Wave"
         ],
         extendedList: [
             ""
