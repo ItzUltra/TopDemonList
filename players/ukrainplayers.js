@@ -1,5 +1,25 @@
  window.ukrainplayers = [
 
+   {
+        name: "Servax",
+        points: 1389,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Amethyst 19-100%, Green Bullet 71%"
+        ],
+        country: "Ukraine"
+    },
+
+  
     {
         name: "Clubflocked",
         points: 761,
@@ -19,24 +39,5 @@
         country: "Ukraine, Kyiv"
     },
   
-
-  {
-        name: "Servax",
-        points: 745,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Amethyst 19-100%"
-        ],
-        country: "Ukraine"
-    },
   
 ];
