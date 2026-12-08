@@ -293,6 +293,51 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=W2yLCl00LHk"
             }
         ]
-    }
+    },
 
+
+        {
+        name: "Green Bullet",
+        image: "",
+        creators: "AirSavage, Loolycat, IMINAY, RhymerGD, XenithIsTaken, Ego11, winchester94, Fawks, IlSultarGD, E9KH, Dom89, harent, Delisya",
+        points: 880,
+        verifier: "Nickname",
+        id: "142896409",
+        length: "2m 06s",
+        objects: "197825",
+        song: "Bossfight-Decimate",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=JG-qcvVkZFw",
+        showcase: "https://www.youtube.com/watch?v=zfTqKYeqhTo&list=RDzfTqKYeqhTo&start_radio=1",
+        minimumAcceptance: "61%",
+        completions: [
+
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=eEhbdLUbSJc"
+               
+            },
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=O3Y_iXT4ZWk"
+               
+            },
+            {
+                player: "Cryostazz",
+                completion: "86%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=mmadCtOHSNU"
+            },
+            {
+                player: "SerVax",
+                completion: "71%",
+                attempts: "14 200",
+                video: "https://www.youtube.com/watch?v=jnFTg-G-E5g"
+            }
+        ]
+    }
 ];
