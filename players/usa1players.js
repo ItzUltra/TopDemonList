@@ -219,6 +219,26 @@ window.usa1Players = [
         ],
         country: "USA, Minnesota"
     },
+
+
+     {
+        name: "Turtle",
+        points: 636,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 74%"
+        ],
+        country: "USA, Washington"
+    },
     
 ];
 
