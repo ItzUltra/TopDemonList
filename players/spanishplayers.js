@@ -59,5 +59,24 @@ window.spanishplayers = [
         country: "Spain, Cataluna"
     },
   
+
+    {
+        name: "XBelugaX",
+        points: 662,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 77%"
+        ],
+        country: "Spain, Andalucia"
+    },
     
 ];
