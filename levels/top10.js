@@ -473,6 +473,24 @@ window.top10levels = [
                 completion: "77%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=8-v-r8w-nqg"
+            },
+            {
+                player: "Turtle",
+                completion: "74%",
+                attempts: "415K",
+                video: "https://www.youtube.com/watch?v=Ib_b40lPxaU"
+            },
+            {
+                player: "zLevii",
+                completion: "74%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=VUw_k--XZP8"
+            },
+            {
+                player: "Mizukii",
+                completion: "22-100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=xbhqm771-QU"
             }
         ]
     },
