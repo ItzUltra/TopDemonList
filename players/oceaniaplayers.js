@@ -2,7 +2,7 @@ window.oceaniaplayers = [
 
     {
         name: "zLevii",
-        points: 900,
+        points: 1536,
         hardest: "Flamewall",
         mainList: [
             "Flamewall"
@@ -14,7 +14,7 @@ window.oceaniaplayers = [
             ""
         ],
         progress: [
-            ""
+            "Tidal Wave 74%"
         ],
         country: "New Zealand"
     },
