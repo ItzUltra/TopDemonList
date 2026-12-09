@@ -199,6 +199,26 @@ window.usa1Players = [
         ],
         country: "USA, Florida"
     },
+
+
+    {
+        name: "Fornax",
+        points: 662,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 77%"
+        ],
+        country: "USA, Minnesota"
+    },
     
 ];
 
