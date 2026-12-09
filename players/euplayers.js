@@ -38,5 +38,25 @@ window.euplayers = [
         ],
         country: "Italy, Lazio"
     },
+
+
+    {
+        name: "Waltty",
+        points: 840,
+        hardest: "It means everything",
+        mainList: [
+            "It means everything"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "It means everything"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Romania"
+    },
     
 ];
