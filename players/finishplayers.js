@@ -1,6 +1,26 @@
 window.finishplayers = [
 
     {
+        name: "GGonop",
+        points: 820,
+        hardest: "Labyrinth",
+        mainList: [
+            "Labyrinth"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Labyrinth"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland"
+    },
+
+    
+    {
         name: "Cross",
         points: 662,
         hardest: "",
