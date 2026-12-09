@@ -102,6 +102,46 @@ window.usa1Players = [
 
 
     {
+        name: "Icanplayz",
+        points: 860,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Georgia"
+    },
+
+
+    {
+        name: "Cookie",
+        points: 860,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Nevada"
+    },
+
+    
+    {
         name: "Craig0",
         points: 799,
         hardest: "",
