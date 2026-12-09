@@ -59,4 +59,24 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "Xalval",
+        points: 860,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+    
 ];
