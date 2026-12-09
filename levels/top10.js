@@ -443,6 +443,36 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=imZmsnT3Nks"
+            },
+            {
+                player: "Paltadash",
+                completion: "93%",
+                attempts: "80 744",
+                video: "https://www.youtube.com/watch?v=dw-sNxDzqQE"
+            },
+            {
+                player: "Vaskiat",
+                completion: "84%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=I4wNMwpFHf0"
+            },
+            {
+                player: "Karkito",
+                completion: "81%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=rbFMLh_Ferw"
+            },
+            {
+                player: "Fornax",
+                completion: "77%",
+                attempts: "54K",
+                video: "https://www.youtube.com/watch?v=RFhwzsreVG0"
+            },
+            {
+                player: "XBelugaX",
+                completion: "77%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=8-v-r8w-nqg"
             }
         ]
     },
