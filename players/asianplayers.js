@@ -38,5 +38,25 @@ window.asianplayers = [
         ],
         country: "Kazakhstan"
     },
-  
+
+
+    {
+        name: "Karkito",
+        points: 696,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 81%"
+        ],
+        country: "South Korea, ChungCheongnam-do"
+    },
+    
 ];
