@@ -19,5 +19,24 @@ window.germanplayers = [
         country: "Germany, Bayern"
     },
   
+
+    {
+        name: "Mizukii",
+        points: 670,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 22-100%"
+        ],
+        country: "Germany"
+    },
     
 ];
