@@ -5,7 +5,7 @@ window.spanishplayers = [
         points: 900,
         hardest: "Flamewall",
         mainList: [
-            ""
+            "Flamewall"
         ],
         extendedList: [
             ""
@@ -17,6 +17,26 @@ window.spanishplayers = [
             ""
         ],
         country: "Spain, Cantabria"
+    },
+
+
+    {
+        name: "Weyolll",
+        points: 860,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain, Comunidad de Madrid"
     },
 
     
