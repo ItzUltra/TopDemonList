@@ -317,7 +317,7 @@ const infoSections = [
     },
     {
         title: "Others",
-        text: "Showcases by: Icedcave,Nexus,Neiro"
+        text: "Showcases by: Icedcave,Nexus,Neiro,Zof"
     }
 ];
 
