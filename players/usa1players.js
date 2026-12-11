@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 7440,
+        points: 8240,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT"
         ],
         extendedList: [
             ""
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT"
         ],
         progress: [
             ""
@@ -140,6 +140,26 @@ window.usa1Players = [
         country: "USA, Nevada"
     },
 
+
+    {
+        name: "Thelifinof",
+        points: 800,
+        hardest: "ORBIT",
+        mainList: [
+            "ORBIT"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Virgina"
+    },
+
     
     {
         name: "Craig0",
@@ -221,6 +241,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "PlusrMinus",
+        points: 640,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "ORBIT 80%"
+        ],
+        country: "USA, Arizona"
+    },
+
+    
      {
         name: "Turtle",
         points: 636,
