@@ -2,10 +2,10 @@ window.polishplayers = [
 
     {
         name: "Dovvin",
-        points: 836,
-        hardest: "",
+        points: 1636,
+        hardest: "ORBIT",
         mainList: [
-            ""
+            "ORBIT"
         ],
         extendedList: [
             ""
