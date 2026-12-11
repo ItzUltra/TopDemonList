@@ -1,5 +1,7 @@
 const allLevels = [
-    ...(window.top10levels || [])
+    ...(window.top10levels || []),
+    ...(window.top20levels || []
+        
 ];
 
 const allPlayers = [
