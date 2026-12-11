@@ -58,5 +58,25 @@ window.asianplayers = [
         ],
         country: "South Korea, ChungCheongnam-do"
     },
+
+
+    {
+        name: "PH23NIX",
+        points: 616,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "ORBIT 77%"
+        ],
+        country: "Philippines"
+    },
     
 ];
