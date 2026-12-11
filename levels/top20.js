@@ -44,5 +44,37 @@ window.top120levels = [
         ]
     },
 
-              
+
+     {
+        name: "Antarctic Lights",
+        image: "",
+        creators: "SkyJax,tolsyth,Arcturus,Declanlc",
+        points: 780,
+        verifier: "Axinity",
+        id: "144988390",
+        length: "0m 58s",
+        objects: "54900",
+        song: "NK-Fear Me (NGADm entry)",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=Uue4ZRhVf-I",
+        showcase: "https://www.youtube.com/watch?v=dbD-rzRulsk&list=RDdbD-rzRulsk&start_radio=1",
+        minimumAcceptance: "66%",
+        completions: [
+
+             {
+                player: "Weyolll",
+                completion: "100%",
+                attempts: "70 904",
+                video: "https://www.youtube.com/watch?v=Z1snChQCzX4"
+               
+            },
+            {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=SUIX3wDdBGA"
+            }
+        ]
+    },
+    
 ];
