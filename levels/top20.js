@@ -17,24 +17,29 @@ window.top120levels = [
         completions: [
 
              {
-                player: "wPopoff",
+                player: "Dovvin",
                 completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5SV7VnDdUTk"
+                attempts: "39 765",
+                video: "https://www.youtube.com/watch?v=0QYibxUS3rA"
                
             },
             {
-                player: "Zoink",
+                player: "Thelifinof",
                 completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=u9VhabpSs44"
+                attempts: "99 527",
+                video: "https://www.youtube.com/watch?v=EoJlgQbmEdM"
             },
              {
-                player: "Slaylarius",
-                completion: "29-100%",
+                player: "PlusrMinus",
+                completion: "80%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
-               
+                video: "https://www.youtube.com/watch?v=ByEZVlzMAbo"
+            },
+            {
+                player: "PH23NIX",
+                completion: "77%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=-NrOlPqIYfE"
             }
         ]
     },
