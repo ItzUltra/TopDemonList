@@ -1,5 +1,25 @@
 window.spanishplayers = [
 
+     {
+        name: "Weyolll",
+        points: 1740,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave, Antarctic Lights"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain, Comunidad de Madrid"
+    },
+
+    
     {
         name: "Cuatrocientos",
         points: 900,
@@ -17,26 +37,6 @@ window.spanishplayers = [
             ""
         ],
         country: "Spain, Cantabria"
-    },
-
-
-    {
-        name: "Weyolll",
-        points: 860,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Spain, Comunidad de Madrid"
     },
 
     
