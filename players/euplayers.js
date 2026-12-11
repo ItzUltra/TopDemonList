@@ -58,5 +58,25 @@ window.euplayers = [
         ],
         country: "Romania"
     },
+
+
+    {
+        name: "Axinity",
+        points: 780,
+        hardest: "Antarctic Lights",
+        mainList: [
+            "Antarctic Lights"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Antarctic Lights"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Denmark"
+    },
     
 ];
