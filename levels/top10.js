@@ -233,8 +233,9 @@ window.top10levels = [
 
          {
         name: "Flamewall",
-        image: "",
+        image: "flamewall.jpg",
         creators: "Narwall and more",
+                  imageCreator: "ThunderDarknes3",  
         points: 900,
         verifier: "Cuatrocientos",
         id: "126242564",
@@ -303,8 +304,9 @@ window.top10levels = [
 
         {
         name: "Green Bullet",
-        image: "",
+        image: "greenbullet.jpg",
         creators: "AirSavage, Loolycat, IMINAY, RhymerGD, XenithIsTaken, Ego11, winchester94, Fawks, IlSultarGD, E9KH, Dom89, harent, Delisya",
+            imageCreator: "SquAre DeSign",
         points: 880,
         verifier: "Nickname",
         id: "142896409",
@@ -349,8 +351,9 @@ window.top10levels = [
 
       {
         name: "Tidal Wave",
-        image: "",
+        image: "tidalwave.jpg",
         creators: "OniLink",
+          imageCreator: "Diamond",
         points: 860,
         verifier: "Zoink",
         id: "86407629",
@@ -503,8 +506,9 @@ window.top10levels = [
 
      {
         name: "It means everything",
-        image: "",
+        image: "itmeanseverything.jpg",
         creators: "VelYT",
+         imageCreator: "WorldedGGGG",
         points: 840,
         verifier: "Waltty",
         id: "106165639",
@@ -521,8 +525,9 @@ window.top10levels = [
 
           {
         name: "Labyrinth",
-        image: "",
+        image: "labyrinth.jpg",
         creators: "SyQual",
+              imageCreator: "Mariner",
         points: 820,
         verifier: "GGonop",
         id: "152968655",
