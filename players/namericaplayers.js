@@ -20,6 +20,26 @@ window.namericaplayers = [
     },
   
 
+     {
+        name: "Theitha",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Panama"
+    },
+
+    
    {
         name: "Vaskiat",
         points: 670,
