@@ -98,5 +98,25 @@ window.euplayers = [
         ],
         country: "Austria"
     },
+
+
+    {
+        name: "SpaceRS",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Serbia"
+    },
     
 ];
