@@ -58,5 +58,25 @@ window.namericaplayers = [
         ],
         country: "Colombia, Departamento de Santander"
     },
-  
+
+
+    {
+        name: "Samot",
+        points: 653,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 86%"
+        ],
+        country: "Argentina, Provincia de Buenos Aires"
+    },
+    
 ];
