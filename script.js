@@ -110,7 +110,7 @@ function showLevelProfile(level, position) {
     const rows = [
         ["Name", level.name],
         ["Creators", level.creators],
-          ["ImageCreator", level.imagecreators],
+          ["ImageCreator", level.imageCreator],
         ["Position", position],
         ["Points", level.points],
          ["Verifier", level.verifier],
