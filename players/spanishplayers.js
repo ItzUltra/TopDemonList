@@ -78,5 +78,25 @@ window.spanishplayers = [
         ],
         country: "Spain, Andalucia"
     },
-    
+
+
+     {
+        name: "Adri420",
+        points: 592,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 78%"
+        ],
+        country: "Spain, Andalucia"
+    },
+     
 ];
