@@ -339,6 +339,46 @@ window.usa1Players = [
         ],
         country: "USA, Maryland"
     },
+
+
+    {
+        name: "Rush",
+        points: 539,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 71%"
+        ],
+        country: "USA, Mississipi"
+    },
+
+
+    {
+        name: "Ralex",
+        points: 539,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 71%"
+        ],
+        country: "USA, Minnesota"
+    },
     
 ];
 
