@@ -237,6 +237,14 @@ nav {
     line-height: 1.7;
     white-space: pre-wrap;
 }
+.popup-creators {
+    text-align: center;
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: -8px 0 22px;
+    overflow-wrap: anywhere;
+}
 
 .empty-message {
     color: #777;
