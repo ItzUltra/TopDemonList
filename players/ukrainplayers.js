@@ -39,5 +39,24 @@
         country: "Ukraine, Kyiv"
     },
   
+
+   {
+        name: "Whfyre",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine, Rivne Oblast"
+    },
   
 ];
