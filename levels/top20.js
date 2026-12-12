@@ -209,6 +209,18 @@ window.top20levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=8loWB8RrsXA"
             },
+            {
+                player: "mcrawford001",
+                completion: "70%",
+                attempts: "79K",
+                video: "https://www.youtube.com/watch?v=nO8Hwfxyaak"
+            },
+             {
+                player: "Jels",
+                completion: "69%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=YoU-haWA85E"
+            }
         ]
     },
     
