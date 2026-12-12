@@ -22,10 +22,10 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 900,
+        points: 1660,
         hardest: "Flamewall",
         mainList: [
-            "Flamewall"
+            "Flamewall, Nullscapes"
         ],
         extendedList: [
             ""
