@@ -379,6 +379,26 @@ window.usa1Players = [
         ],
         country: "USA, Minnesota"
     },
+
+
+     {
+        name: "Mcrawford001",
+        points: 532,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 70%"
+        ],
+        country: "USA, Illinois"
+    },
     
 ];
 
