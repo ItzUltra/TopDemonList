@@ -2,7 +2,8 @@ window.top10levels = [
     
     {
         name: "GRIEF",
-        image: "",
+        image: "grief.jpg",
+         imageCreator: "zentr_a",
         creators: "icedcave,TriplasH, Realvet, Doop, CDMusic, DrCuber, GhostVandalf, GD Iris, NineDice, rynoxious, MercuryDT, Greafer, Burgadahz",
         points: 1000,
         verifier: "Doggie",
