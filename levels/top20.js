@@ -108,10 +108,16 @@ window.top20levels = [
                 video: "https://www.youtube.com/watch?v=vIIOdHqy36E"
             },
             {
-                player: "Whfyre",
+                player: "Werty",
                 completion: "100%",
-                attempts: "116 670",
-                video: "https://www.youtube.com/watch?v=vIIOdHqy36E"
+                attempts: "80K",
+                video: "https://www.youtube.com/watch?v=FmeeyDzivzI"
+            },
+            {
+                player: "Hover",
+                completion: "100%",
+                attempts: "61K",
+                video: "https://www.youtube.com/watch?v=GcG3X3WZZrs"
             }
         ]
     },
