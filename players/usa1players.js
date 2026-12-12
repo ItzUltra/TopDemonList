@@ -200,6 +200,26 @@ window.usa1Players = [
         country: "USA, Illinois"
     },
 
+
+    {
+        name: "benbotwyd",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Minnesota"
+    },
+
     
     {
         name: "Bigthunder556",
