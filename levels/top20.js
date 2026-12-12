@@ -148,6 +148,12 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "106 201",
                 video: "https://www.youtube.com/watch?v=8ViJ6KhlSpk"
+            },
+            {
+                player: "Sogak",
+                completion: "100%",
+                attempts: "157 747",
+                video: "https://www.youtube.com/watch?v=ifwRt56BrsQ"
             }
         ]
     },
