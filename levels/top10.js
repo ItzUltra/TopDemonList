@@ -43,7 +43,7 @@ window.top10levels = [
 
     {
         name: "Artemis 13",
-        image: "artemis13.jpg",
+        image: "images/artemis13.jpg",
         creators: "BABA,Mvngo,Hexy,suffixpoint,cerrunogmd,STARHACK",
          imageCreator: "Claree",
         points: 980,
@@ -62,7 +62,7 @@ window.top10levels = [
 
      {
         name: "Society",
-        image: "society.jpg",
+        image: "images/society.jpg",
         creators: "Neomarbilan,Tusol,Ex3r0,Ashirymafik,Null66,EXXXZOR,IL1ghtlyOne,SunFl0werBoy,UnderCookedWaffle",
          imageCreator: "Jermonn",
         points: 960,
@@ -96,7 +96,7 @@ window.top10levels = [
 
     {
         name: "Thinking Space II",
-        image: "ts2.jpg",
+        image: "images/ts2.jpg",
         creators: "CairoX and more",
          imageCreator: "CUBIMINX",
         points: 940,
@@ -192,7 +192,7 @@ window.top10levels = [
             
              {
         name: "Amethyst",
-        image: "amethyst.jpg",
+        image: "images/amethyst.jpg",
         creators: "Titoalper,Roselyne,GamerKnight750,IMINAY,Uriun112,IvashkaUA,iMist,NoobyPro27,BeClaNin0,ItsXEcho,3DADronX,SnomGMD",
               imageCreator: "Woidzero",    
         points: 920,
@@ -233,7 +233,7 @@ window.top10levels = [
 
          {
         name: "Flamewall",
-        image: "flamewall.jpg",
+        image: "images/flamewall.jpg",
         creators: "Narwall and more",
                   imageCreator: "ThunderDarknes3",  
         points: 900,
@@ -304,7 +304,7 @@ window.top10levels = [
 
         {
         name: "Green Bullet",
-        image: "greenbullet.jpg",
+        image: "images/greenbullet.jpg",
         creators: "AirSavage, Loolycat, IMINAY, RhymerGD, XenithIsTaken, Ego11, winchester94, Fawks, IlSultarGD, E9KH, Dom89, harent, Delisya",
             imageCreator: "SquAre DeSign",
         points: 880,
@@ -351,7 +351,7 @@ window.top10levels = [
 
       {
         name: "Tidal Wave",
-        image: "tidalwave.jpg",
+        image: "images/tidalwave.jpg",
         creators: "OniLink",
           imageCreator: "Diamond",
         points: 860,
@@ -506,7 +506,7 @@ window.top10levels = [
 
      {
         name: "It means everything",
-        image: "itmeanseverything.jpg",
+        image: "images/itmeanseverything.jpg",
         creators: "VelYT",
          imageCreator: "WorldedGGGG",
         points: 840,
@@ -525,7 +525,7 @@ window.top10levels = [
 
           {
         name: "Labyrinth",
-        image: "labyrinth.jpg",
+        image: "images/labyrinth.jpg",
         creators: "SyQual",
               imageCreator: "Mariner",
         points: 820,
