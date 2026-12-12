@@ -118,6 +118,36 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "61K",
                 video: "https://www.youtube.com/watch?v=GcG3X3WZZrs"
+            },
+            {
+                player: "Theitha",
+                completion: "100%",
+                attempts: "141 448",
+                video: "https://www.youtube.com/watch?v=KhA4D0tE1QI"
+            },
+             {
+                player: "Cryostazz",
+                completion: "100%",
+                attempts: "134 365",
+                video: "https://www.youtube.com/watch?v=IARtUU6KoQg"
+            },
+             {
+                player: "Benbotwyd",
+                completion: "100%",
+                attempts: "341 177",
+                video: "https://www.youtube.com/watch?v=IWwgpcPyn_g"
+            },
+             {
+                player: "SpaceRS",
+                completion: "100%",
+                attempts: "173K",
+                video: "https://www.youtube.com/watch?v=zELY21ZZE-M"
+            },
+             {
+                player: "Vorten",
+                completion: "100%",
+                attempts: "106 201",
+                video: "https://www.youtube.com/watch?v=8ViJ6KhlSpk"
             }
         ]
     },
