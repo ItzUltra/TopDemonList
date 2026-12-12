@@ -91,7 +91,7 @@ window.top20levels = [
         minimumFPS: "120",
         verification: "https://www.youtube.com/watch?v=EztneTPp5CU",
         showcase: "https://www.youtube.com/watch?v=C-KDhWkXlvI&list=RDC-KDhWkXlvI&start_radio=1",
-        minimumAcceptance: "57%",
+        minimumAcceptance: "58%",
         completions: [
 
              {
@@ -154,6 +154,30 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "157 747",
                 video: "https://www.youtube.com/watch?v=ifwRt56BrsQ"
+            },
+             {
+                player: "Ninde",
+                completion: "88%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=5eS0uoziLUI"
+            },
+            {
+                player: "Samot",
+                completion: "86%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=RF6nZaTsPjc"
+            },
+            {
+                player: "Osmo",
+                completion: "81%",
+                attempts: "291 929",
+                video: "https://www.youtube.com/watch?v=WIwXmw6SUWs"
+            },
+            {
+                player: "Borde",
+                completion: "79%",
+                attempts: "302 987",
+                video: "https://www.youtube.com/watch?v=LZ-yaZjzvnc"
             }
         ]
     },
