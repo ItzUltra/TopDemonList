@@ -193,7 +193,7 @@ window.top10levels = [
              {
         name: "Amethyst",
         image: "images/amethyst.jpg",
-        creators: "Titoalper,Roselyne,GamerKnight750,IMINAY,Uriun112,IvashkaUA,iMist,NoobyPro27,BeClaNin0,ItsXEcho,3DADronX,SnomGMD",
+        creators: "iMist and more",
               imageCreator: "Woidzero",    
         points: 920,
         verifier: "wPopoff",
