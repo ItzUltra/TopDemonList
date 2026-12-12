@@ -116,7 +116,7 @@ window.top20levels = [
             {
                 player: "Hover",
                 completion: "100%",
-                attempts: "61K",
+                attempts: "61K (WR)",
                 video: "https://www.youtube.com/watch?v=GcG3X3WZZrs"
             },
             {
@@ -178,7 +178,31 @@ window.top20levels = [
                 completion: "79%",
                 attempts: "302 987",
                 video: "https://www.youtube.com/watch?v=LZ-yaZjzvnc"
-            }
+            },
+            {
+                player: "Adri420",
+                completion: "78%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=nknW-sWVvSY"
+            },
+            {
+                player: "Lenii",
+                completion: "77%",
+                attempts: "315 556",
+                video: "https://www.youtube.com/watch?v=hHOi7g36Z0Q"
+            },
+             {
+                player: "Rush",
+                completion: "71%",
+                attempts: "450 991",
+                video: "https://www.youtube.com/watch?v=3_5d-YrX5CI"
+            },
+             {
+                player: "Ralex",
+                completion: "71%",
+                attempts: "74 835",
+                video: "https://www.youtube.com/watch?v=hRUAGZmDn1k"
+            },
         ]
     },
     
