@@ -38,5 +38,25 @@ window.frenchplayers = [
         ],
         country: "France, Nouvelle-Aquitanie"
     },
-  
+
+
+    {
+        name: "Osmo",
+        points: 615,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 81%"
+        ],
+        country: "France, Provence Alpes Cote d'Azur"
+    },
+    
 ];
