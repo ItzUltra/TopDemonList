@@ -43,8 +43,9 @@ window.top10levels = [
 
     {
         name: "Artemis 13",
-        image: "",
+        image: "artemis13.jpg",
         creators: "BABA,Mvngo,Hexy,suffixpoint,cerrunogmd,STARHACK",
+         imageCreator: "Claree",
         points: 980,
         verifier: "Zoink",
         id: "148598469",
@@ -61,8 +62,9 @@ window.top10levels = [
 
      {
         name: "Society",
-        image: "",
+        image: "society.jpg",
         creators: "Neomarbilan,Tusol,Ex3r0,Ashirymafik,Null66,EXXXZOR,IL1ghtlyOne,SunFl0werBoy,UnderCookedWaffle",
+         imageCreator: "Jermonn",
         points: 960,
         verifier: "wPopoff",
         id: "127323087",
@@ -94,8 +96,9 @@ window.top10levels = [
 
     {
         name: "Thinking Space II",
-        image: "",
+        image: "ts2.jpg",
         creators: "CairoX and more",
+         imageCreator: "CUBIMINX",
         points: 940,
         verifier: "Zoink",
         id: "119544028",
@@ -189,8 +192,9 @@ window.top10levels = [
             
              {
         name: "Amethyst",
-        image: "",
+        image: "amethyst.jpg",
         creators: "Titoalper,Roselyne,GamerKnight750,IMINAY,Uriun112,IvashkaUA,iMist,NoobyPro27,BeClaNin0,ItsXEcho,3DADronX,SnomGMD",
+              imageCreator: "Woidzero",    
         points: 920,
         verifier: "wPopoff",
         id: "119550490",
