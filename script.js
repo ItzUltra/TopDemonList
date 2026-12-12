@@ -173,6 +173,9 @@ function showLevelProfile(level, position) {
     const image = level.image
         ? `<img class="level-popup-image" src="${escapeHTML(level.image)}" alt="${escapeHTML(level.name)}">`
         : "";
+    const imageCredit = level.imageCreator
+    ? `<p class="image-credit">Image by ${escapeHTML(level.imageCreator)}</p>`
+    : "";
 
     openPopup(`
         ${image}
