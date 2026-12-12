@@ -41,7 +41,7 @@ window.asianplayers = [
 
 
     {
-        name: "Bacon",
+        name: "Sogak",
         points: 760,
         hardest: "Nullscapes",
         mainList: [
