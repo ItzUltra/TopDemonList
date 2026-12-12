@@ -41,6 +41,26 @@ window.asianplayers = [
 
 
     {
+        name: "Bacon",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Seoul"
+    },
+
+    
+    {
         name: "Karkito",
         points: 696,
         hardest: "",
