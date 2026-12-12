@@ -78,5 +78,25 @@ window.namericaplayers = [
         ],
         country: "Argentina, Provincia de Buenos Aires"
     },
+
+
+    {
+        name: "Lenii",
+        points: 585,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 77%"
+        ],
+        country: "Venezuela"
+    },
     
 ];
