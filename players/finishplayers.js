@@ -19,6 +19,26 @@ window.finishplayers = [
         country: "Finland"
     },
 
+
+    {
+        name: "Ninde",
+        points: 668,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscpaes 88%"
+        ],
+        country: "Finland, Uusimaa"
+    },
+
     
     {
         name: "Cross",
