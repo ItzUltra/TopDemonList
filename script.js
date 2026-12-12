@@ -177,6 +177,7 @@ function showLevelProfile(level, position) {
     openPopup(`
         ${image}
         <h2 class="popup-title">${escapeHTML(level.name)}</h2>
+         <p class="popup-creators">by ${escapeHTML(level.creators)}</p>
         <table class="data-table">
             ${tableRows}
         </table>
