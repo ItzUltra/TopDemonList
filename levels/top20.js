@@ -203,6 +203,12 @@ window.top20levels = [
                 attempts: "74 835",
                 video: "https://www.youtube.com/watch?v=hRUAGZmDn1k"
             },
+            {
+                player: "Stayawhile",
+                completion: "71%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=8loWB8RrsXA"
+            },
         ]
     },
     
