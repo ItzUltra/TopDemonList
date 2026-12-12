@@ -98,5 +98,25 @@ window.asianplayers = [
         ],
         country: "Philippines"
     },
+
+
+    {
+        name: "Jels",
+        points: 524,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 69%"
+        ],
+        country: "South Korea, Busan"
+    },
     
 ];
