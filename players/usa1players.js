@@ -319,6 +319,26 @@ window.usa1Players = [
         ],
         country: "USA, Washington"
     },
+
+
+    {
+        name: "Borde",
+        points: 600,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 79%"
+        ],
+        country: "USA, Maryland"
+    },
     
 ];
 
