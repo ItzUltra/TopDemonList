@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 9020,
+        points: 9780,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes"
         ],
         extendedList: [
             ""
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes"
         ],
         progress: [
             ""
@@ -181,6 +181,26 @@ window.usa1Players = [
     },
 
 
+     {
+        name: "Spookkd",
+        points: 760,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
+    
     {
         name: "Bigthunder556",
         points: 729,
