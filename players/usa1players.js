@@ -262,6 +262,26 @@ window.usa1Players = [
 
 
     {
+        name: "cc478",
+        points: 700,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Virgina"
+    },
+
+    
+    {
         name: "Fornax",
         points: 662,
         hardest: "",
