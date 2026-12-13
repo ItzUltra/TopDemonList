@@ -311,29 +311,29 @@ window.top20levels = [
         completions: [
 
              {
-                player: "Dovvin",
+                player: "Agonom",
                 completion: "100%",
-                attempts: "39 765",
-                video: "https://www.youtube.com/watch?v=0QYibxUS3rA"
+                attempts: "92 172",
+                video: "https://www.youtube.com/watch?v=HMoe9mM3_Zw"
                
             },
             {
-                player: "Thelifinof",
+                player: "Vorten",
                 completion: "100%",
-                attempts: "99 527",
-                video: "https://www.youtube.com/watch?v=EoJlgQbmEdM"
+                attempts: "77 172",
+                video: "https://www.youtube.com/watch?v=ajHERHT_DEE"
             },
              {
-                player: "PlusrMinus",
-                completion: "80%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=ByEZVlzMAbo"
+                player: "Cbrem",
+                completion: "100%",
+                attempts: "119 378",
+                video: "https://www.youtube.com/watch?v=KDsCVyWbG3w"
             },
             {
-                player: "PH23NIX",
-                completion: "77%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=-NrOlPqIYfE"
+                player: "Zoink",
+                completion: "100%",
+                attempts: "8K (WR)",
+                video: "https://www.youtube.com/watch?v=DXV7CVkos7I"
             }
         ]
     },
