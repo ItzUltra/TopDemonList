@@ -138,5 +138,45 @@ window.euplayers = [
         ],
         country: "Belarus"
     },
+
+
+    {
+        name: "Total",
+        points: 700,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Romania"
+    },
+
+
+    {
+        name: "Skylar",
+        points: 483,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "USKC 69%"
+        ],
+        country: "unknown"
+    },
     
 ];
