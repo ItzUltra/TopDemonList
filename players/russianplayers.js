@@ -98,5 +98,45 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+    {
+        name: "Adeus",
+        points: 700,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "USKC"
+        ],
+        country: "Russia"
+    },
+
+
+      {
+        name: "ROZE",
+        points: 700,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
