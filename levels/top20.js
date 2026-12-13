@@ -277,6 +277,18 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "26 200 (WR)",
                 video: "https://www.youtube.com/watch?v=p8UC79p5jYI"
+            },
+            {
+                player: "SmileX",
+                completion: "95%",
+                attempts: "92 133",
+                video: "https://www.youtube.com/watch?v=BSEeHlrduUc"
+            },
+            {
+                player: "Lua",
+                completion: "89%",
+                attempts: "43K",
+                video: "https://www.youtube.com/watch?v=FydEPWMIK8A"
             }
         ]
     },
