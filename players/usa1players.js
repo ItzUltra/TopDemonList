@@ -3,7 +3,7 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 10 520,
+        points: 10520,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing"
