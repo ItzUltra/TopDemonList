@@ -2,10 +2,10 @@ window.asianplayers = [
 
     {
         name: "Bacon",
-        points: 1600,
+        points: 2320,
         hardest: "Tidal Wave",
         mainList: [
-            "Tidal Wave, Quanteuse Processing"
+            "Tidal Wave, Quanteuse Processing, BOOBAWAMBA"
         ],
         extendedList: [
             ""
@@ -80,6 +80,26 @@ window.asianplayers = [
     },
 
 
+    {
+        name: "Agonom",
+        points: 720,
+        hardest: "BOOBAWAMBA",
+        mainList: [
+            "BOOBAWAMBA"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeonggi"
+    },
+
+    
     {
         name: "PH23NIX",
         points: 616,
