@@ -367,4 +367,56 @@ window.top20levels = [
         ]
     },
 
+
+    {
+        name: "Unnerfed Sakupen Circles",
+        image: "images/uskc.jpg",
+        creators: "Nick24",
+          imageCreator: "",
+        points: 700,
+        verifier: "Adeus",
+        id: "10887708",
+        length: "0m 49s",
+        objects: "9690",
+        song: "mr-jazzman-Iron God: Sakupen Hell Yes RMX",
+        minimumFPS: "80",
+        verification: "privated",
+        showcase: "https://www.youtube.com/watch?v=DXdbTRjRylE",
+        minimumAcceptance: "69%",
+        completions: [
+
+             {
+                player: "ROZE",
+                completion: "100%",
+                attempts: "45K",
+                video: "https://www.youtube.com/watch?v=sxqgZh4sLb8"
+               
+            },
+            {
+                player: "Total",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=TY3DB4M8tgA"
+            },
+             {
+                player: "cc478",
+                completion: "100%",
+                attempts: "185K",
+                video: "https://www.youtube.com/watch?v=jdd9KZn3HtE"
+            },
+            {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "100K",
+                video: "https://www.youtube.com/watch?v=_ea8mbSfZvA"
+            },
+             {
+                player: "Skylar",
+                completion: "69%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=PGmn3sOk8eM"
+            }
+        ]
+    },
+    
 ];
