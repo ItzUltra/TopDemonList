@@ -292,5 +292,50 @@ window.top20levels = [
             }
         ]
     },
-    
+
+
+    {
+        name: "BOOBAWAMBA",
+        image: "",
+        creators: "Akunakunn,ygg24,TheLetterV",
+        points: 720,
+        verifier: "Eastshark",
+        id: "110816181",
+        length: "2m 24s",
+        objects: "92583",
+        song: "nandinanubis-Portal To The Other Side (feat. Hatsune Miku)",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=20fYiqLAo_E&list=RD20fYiqLAo_E&start_radio=1",
+        showcase: "https://www.youtube.com/watch?v=TAPij318cjE&list=RDTAPij318cjE&start_radio=1",
+        minimumAcceptance: "61%",
+        completions: [
+
+             {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "39 765",
+                video: "https://www.youtube.com/watch?v=0QYibxUS3rA"
+               
+            },
+            {
+                player: "Thelifinof",
+                completion: "100%",
+                attempts: "99 527",
+                video: "https://www.youtube.com/watch?v=EoJlgQbmEdM"
+            },
+             {
+                player: "PlusrMinus",
+                completion: "80%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ByEZVlzMAbo"
+            },
+            {
+                player: "PH23NIX",
+                completion: "77%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=-NrOlPqIYfE"
+            }
+        ]
+    },
+
 ];
