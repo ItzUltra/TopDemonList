@@ -346,7 +346,19 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=hgQ6q-MK658&list=RDhgQ6q-MK658&start_radio=1"
-            }
+            },
+            {
+                player: "Taiago",
+                completion: "66%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=bTREdvth0Gg"
+            },
+            {
+                player: "Blue",
+                completion: "64%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=1MaV58wNiA8"
+            },
         ]
     },
 
