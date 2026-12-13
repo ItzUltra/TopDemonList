@@ -2,8 +2,9 @@ window.top20levels = [
     
     {
         name: "ORBIT",
-        image: "",
+        image: "images/orbit.jpg",
         creators: "MindCap and more",
+         imageCreator: "R1N3Y",
         points: 800,
         verifier: "Zoink",
         id: "133175713",
@@ -47,8 +48,9 @@ window.top20levels = [
 
      {
         name: "Antarctic Lights",
-        image: "",
+        image: "images/antarcticlights.jpg",
         creators: "SkyJax,tolsyth,Arcturus,Declanlc",
+           imageCreator: "cloverdove",
         points: 780,
         verifier: "Axinity",
         id: "144988390",
@@ -80,8 +82,9 @@ window.top20levels = [
 
     {
         name: "Nullscapes",
-        image: "",
+        image: "images/nullscapes.jpg",
         creators: "Kiba",
+          imageCreator: "Cubiminx",
         points: 760,
         verifier: "Zoink",
         id: "109780665",
@@ -227,8 +230,9 @@ window.top20levels = [
 
     {
         name: "Quanteuse Processing",
-        image: "",
+        image: "images/quanteuse.jpg",
         creators: "Blankbn,Renn241",
+          imageCreator: "Clare",
         points: 740,
         verifier: "Zoink",
         id: "117692518",
@@ -296,8 +300,9 @@ window.top20levels = [
 
     {
         name: "BOOBAWAMBA",
-        image: "",
+        image: "images/boobawamba.jpg",
         creators: "Akunakunn,ygg24,TheLetterV",
+          imageCreator: "1sskyy",
         points: 720,
         verifier: "Eastshark",
         id: "110816181",
