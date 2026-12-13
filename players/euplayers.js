@@ -2,7 +2,7 @@ window.euplayers = [
 
     {
         name: "Taiago",
-        points: 860,
+        points: 1335,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
@@ -14,7 +14,7 @@ window.euplayers = [
             ""
         ],
         progress: [
-            ""
+            "BOOBAWAMBA 66%"
         ],
         country: "Portugal"
     },
