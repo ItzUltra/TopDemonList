@@ -1,6 +1,46 @@
 window.asianplayers = [
 
     {
+        name: "Bacon",
+        points: 1600,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave, Quanteuse Processing"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Kazakhstan"
+    },
+
+
+    {
+        name: "Karkito",
+        points: 1436,
+        hardest: "Quanteuse Processing",
+        mainList: [
+            "Quanteuse Procesing"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 81%"
+        ],
+        country: "South Korea, ChungCheongnam-do"
+    },
+
+    
+    {
         name: "Yunhr",
         points: 860,
         hardest: "Tidal Wave",
@@ -20,26 +60,6 @@ window.asianplayers = [
     },
   
 
-  {
-        name: "Bacon",
-        points: 860,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Kazakhstan"
-    },
-
-
     {
         name: "Sogak",
         points: 760,
@@ -57,26 +77,6 @@ window.asianplayers = [
             ""
         ],
         country: "South Korea, Seoul"
-    },
-
-    
-    {
-        name: "Karkito",
-        points: 696,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Tidal Wave 81%"
-        ],
-        country: "South Korea, ChungCheongnam-do"
     },
 
 
