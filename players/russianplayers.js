@@ -41,6 +41,26 @@ window.russianplayers = [
 
 
     {
+        name: "Vorten",
+        points: 1480,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes, BOOBAWAMBA"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
+    {
         name: "Nickname",
         points: 880,
         hardest: "Green Bullet",
