@@ -369,7 +369,7 @@ window.top20levels = [
 
 
     {
-        name: "Unnerfed Sakupen Circles",
+        name: "Unnerfed Sakupen Circles (USKC)",
         image: "images/uskc.jpg",
         creators: "Nick24",
           imageCreator: "",
