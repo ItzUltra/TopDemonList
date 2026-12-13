@@ -1,6 +1,26 @@
 window.ukplayers = [
 
     {
+        name: "Cbrem",
+        points: 720,
+        hardest: "BOOBAWAMBA",
+        mainList: [
+            "BOOBAWAMBA"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK, Scotland"
+    },
+
+    
+    {
         name: "Laysah",
         points: 666,
         hardest: "",
@@ -19,5 +39,24 @@ window.ukplayers = [
         country: "UK, England"
     },
   
-    
+
+    {
+        name: "Blue",
+        points: 496,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "BOOBAWAMBA 69%"
+        ],
+        country: "UK, England"
+    },
+  
 ];
