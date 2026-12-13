@@ -2,10 +2,10 @@ window.polishplayers = [
 
     {
         name: "Dovvin",
-        points: 1636,
+        points: 2376,
         hardest: "ORBIT",
         mainList: [
-            "ORBIT"
+            "ORBIT, Quanteuse Processing"
         ],
         extendedList: [
             ""
@@ -18,8 +18,48 @@ window.polishplayers = [
         ],
         country: "Poland, Wojewodztwo Podlaskie"
     },
-  
 
+    
+{
+         name: "Seregiusz",
+        points: 740,
+        hardest: "Quanteuse Processing",
+        mainList: [
+            "Quanteuse Processing"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland"
+    },
+
+
+     {
+        name: "Lua",
+        points: 658,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Quanteuse Processing 89%"
+        ],
+        country: "Poland"
+    },
+
+    
    {
         name: "Kropka",
         points: 639,
