@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 9780,
+        points: 10 520,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing"
         ],
         extendedList: [
             ""
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing"
         ],
         progress: [
             ""
@@ -23,10 +23,10 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 6460,
+        points: 7200,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave"
+            "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing"
         ],
         extendedList: [
             ""
