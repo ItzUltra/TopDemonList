@@ -334,6 +334,18 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "8K (WR)",
                 video: "https://www.youtube.com/watch?v=DXV7CVkos7I"
+            },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=kI7WTN1FIxQ"
+            },
+             {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=hgQ6q-MK658&list=RDhgQ6q-MK658&start_radio=1"
             }
         ]
     },
