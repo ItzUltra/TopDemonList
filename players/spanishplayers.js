@@ -39,7 +39,27 @@ window.spanishplayers = [
         country: "Spain, Cantabria"
     },
 
-    
+
+     {
+        name: "Eastshark",
+        points: 720,
+        hardest: "BOOBAWAMBA",
+        mainList: [
+            "BOOBAWAMBA"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "BOOBAWAMBA"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain"
+    },
+
+     
     {
         name: "DeividG",
         points: 695,
