@@ -38,5 +38,25 @@ window.oceaniaplayers = [
         ],
         country: "Australia, Western Australia"
     },
+
+
+    {
+        name: "Sharkyga",
+        points: 740,
+        hardest: "Quanteuse Processing",
+        mainList: [
+            "Quanteuse Processing"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Australia, New South Wales"
+    },
     
 ];
