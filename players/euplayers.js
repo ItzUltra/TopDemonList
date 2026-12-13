@@ -118,5 +118,25 @@ window.euplayers = [
         ],
         country: "Serbia"
     },
+
+
+    {
+        name: "SmileX",
+        points: 703,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Quanteuse Processing 95%"
+        ],
+        country: "Belarus"
+    },
     
 ];
