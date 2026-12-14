@@ -418,5 +418,33 @@ window.top20levels = [
             }
         ]
     },
+
+
+    {
+        name: "Lesopowal",
+        image: "images/lesopowal.jpg",
+        creators: "CherryTeam",
+          imageCreator: "",
+        points: 680,
+        verifier: "Bacon",
+        id: "137886942",
+        length: "1m 39s",
+        objects: "11527",
+        song: "NemesisTheory-Rising Sun",
+        minimumFPS: "80",
+        verification: "https://www.youtube.com/watch?v=RTXnFHkGO_g",
+        showcase: "https://www.youtube.com/watch?v=3CuvGIWjDX0&list=RD3CuvGIWjDX0&start_radio=1",
+        minimumAcceptance: "52%",
+        completions: [
+
+             {
+                player: "Lanx",
+                completion: "100%",
+                attempts: "86K",
+                video: "https://www.youtube.com/watch?v=6po06qgfwKk"
+               
+            }
+        ]
+    },
     
 ];
