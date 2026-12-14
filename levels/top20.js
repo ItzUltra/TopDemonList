@@ -477,6 +477,24 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "76 328",
                 video: "https://www.youtube.com/watch?v=cU5wJRVZBuo" 
+            },
+            {
+                player: "Nevermind",
+                completion: "80%",
+                attempts: "92K",
+                video: "https://www.youtube.com/watch?v=RIxgv8Mas84" 
+            },
+            {
+                player: "Nensa",
+                completion: "79%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=HyWyT2Zw_Uc" 
+            },
+            {
+                player: "Jacob",
+                completion: "79%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=xgjvnL9r9Xk" 
             }
         ]
     },
