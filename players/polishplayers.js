@@ -40,6 +40,26 @@ window.polishplayers = [
     },
 
 
+    {
+         name: "Lanx",
+        points: 680,
+        hardest: "Lesopowal",
+        mainList: [
+            "Lesopowal"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland"
+    },
+
+    
      {
         name: "Lua",
         points: 658,
