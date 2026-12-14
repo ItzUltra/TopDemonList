@@ -1,6 +1,26 @@
 window.euplayers = [
 
     {
+        name: "SpaceRS",
+        points: 1549,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 84%"
+        ],
+        country: "Serbia"
+    },
+
+    
+    {
         name: "Taiago",
         points: 1335,
         hardest: "Tidal Wave",
@@ -97,26 +117,6 @@ window.euplayers = [
             ""
         ],
         country: "Austria"
-    },
-
-
-    {
-        name: "SpaceRS",
-        points: 760,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Serbia"
     },
 
 
