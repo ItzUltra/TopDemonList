@@ -431,7 +431,7 @@ window.top20levels = [
         length: "1m 39s",
         objects: "11527",
         song: "NemesisTheory-Rising Sun",
-        minimumFPS: "80",
+        minimumFPS: "120",
         verification: "https://www.youtube.com/watch?v=RTXnFHkGO_g",
         showcase: "https://www.youtube.com/watch?v=3CuvGIWjDX0&list=RD3CuvGIWjDX0&start_radio=1",
         minimumAcceptance: "52%",
@@ -439,6 +439,34 @@ window.top20levels = [
 
              {
                 player: "Lanx",
+                completion: "100%",
+                attempts: "86K",
+                video: "https://www.youtube.com/watch?v=6po06qgfwKk"
+               
+            }
+        ]
+    },
+
+
+    {
+        name: "SARY NEVER CLEAR (OG)",
+        image: "images/sary.jpg",
+        creators: "Optic Sunflow",
+          imageCreator: "",
+        points: 660,
+        verifier: "Glow",
+        id: "609629",
+        length: "1m 39s",
+        objects: "11527",
+        song: "NemesisTheory-Rising Sun",
+        minimumFPS: "140",
+        verification: "https://www.youtube.com/watch?v=Hpo77uVq75M",
+        showcase: "https://www.youtube.com/watch?v=_GBkSJ04_II&list=RD_GBkSJ04_II&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: [
+
+             {
+                player: "",
                 completion: "100%",
                 attempts: "86K",
                 video: "https://www.youtube.com/watch?v=6po06qgfwKk"
