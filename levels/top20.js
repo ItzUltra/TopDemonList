@@ -466,11 +466,17 @@ window.top20levels = [
         completions: [
 
              {
-                player: "",
+                player: "Noname",
                 completion: "100%",
-                attempts: "86K",
-                video: "https://www.youtube.com/watch?v=6po06qgfwKk"
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=983OV8sxW_E"
                
+            },
+            {
+                player: "Anro",
+                completion: "100%",
+                attempts: "76 328",
+                video: "https://www.youtube.com/watch?v=cU5wJRVZBuo" 
             }
         ]
     },
