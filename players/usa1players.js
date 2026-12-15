@@ -419,6 +419,26 @@ window.usa1Players = [
         ],
         country: "USA, Illinois"
     },
-    
+
+
+    {
+        name: "Nensa",
+        points: 521,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "OG Sary never Clear 79%"
+        ],
+        country: "USA"
+    },
+        
 ];
 
