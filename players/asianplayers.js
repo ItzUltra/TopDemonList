@@ -138,5 +138,45 @@ window.asianplayers = [
         ],
         country: "South Korea, Busan"
     },
+
+
+    {
+        name: "Glow",
+        points: 660,
+        hardest: "OG Sary Never Clear",
+        mainList: [
+            "Og Sary Never Clear"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "OG Sary Never Clear"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Pakistan"
+    },
+
+
+    {
+        name: "Anro",
+        points: 660,
+        hardest: "OG Sary Never Clear",
+        mainList: [
+            "Og Sary Never Clear"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
     
 ];
