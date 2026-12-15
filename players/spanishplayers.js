@@ -2,10 +2,10 @@ window.spanishplayers = [
 
      {
         name: "Weyolll",
-        points: 1740,
+        points: 2380,
         hardest: "Tidal Wave",
         mainList: [
-            "Tidal Wave, Antarctic Lights"
+            "Tidal Wave, Antarctic Lights, The Bloop"
         ],
         extendedList: [
             ""
