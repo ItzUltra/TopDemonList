@@ -2,10 +2,10 @@ window.oceaniaplayers = [
 
     {
         name: "zLevii",
-        points: 1536,
+        points: 2176,
         hardest: "Flamewall",
         mainList: [
-            "Flamewall"
+            "Flamewall, The Bloop"
         ],
         extendedList: [
             ""
