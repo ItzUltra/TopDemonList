@@ -530,7 +530,36 @@ window.top20levels = [
                 attempts: "23K",
                 video: "https://www.youtube.com/watch?v=1sOel_b21gk" 
             },
-            
+             {
+                player: "zLevii",
+                completion: "100%",
+                attempts: "19 979",
+                video: "https://www.youtube.com/watch?v=D6me0bTK3LA" 
+            },
+            {
+                player: "Vorten",
+                completion: "100%",
+                attempts: "55 485",
+                video: "https://www.youtube.com/watch?v=slcKw9ub8H4" 
+            },
+            {
+                player: "Vorten",
+                completion: "100%",
+                attempts: "55 485",
+                video: "https://www.youtube.com/watch?v=slcKw9ub8H4" 
+            },
+            {
+                player: "Weyolll",
+                completion: "100%",
+                attempts: "25 778",
+                video: "https://www.youtube.com/watch?v=yTPwPS6lEpc" 
+            },
+            {
+                player: "Laban",
+                completion: "77%",
+                attempts: "43K",
+                video: "https://www.youtube.com/watch?v=tfkqfD4hFHo" 
+            },
         ]
     },
     
