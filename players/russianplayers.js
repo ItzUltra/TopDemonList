@@ -2,10 +2,10 @@ window.russianplayers = [
 
     {
         name: "A6",
-        points: 1800,
+        points: 2440,
         hardest: "Thinking Space II",
         mainList: [
-            "Thinking Space II, Tidal Wave"
+            "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
             ""
@@ -62,10 +62,10 @@ window.russianplayers = [
     
     {
         name: "Nickname",
-        points: 880,
+        points: 1520,
         hardest: "Green Bullet",
         mainList: [
-            "Green Bullet"
+            "Green Bullet, The Bloop"
         ],
         extendedList: [
             ""
