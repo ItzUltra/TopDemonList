@@ -20,12 +20,12 @@ window.russianplayers = [
     },
   
 
-    {
-        name: "Werty",
-        points: 1660,
-        hardest: "Flamewall",
+     {
+        name: "Vorten",
+        points: 2120,
+        hardest: "Nullscapes",
         mainList: [
-            "Flamewall, Nullscapes"
+            "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
             ""
@@ -39,13 +39,13 @@ window.russianplayers = [
         country: "Russia"
     },
 
-
+    
     {
-        name: "Vorten",
-        points: 1480,
-        hardest: "Nullscapes",
+        name: "Werty",
+        points: 1660,
+        hardest: "Flamewall",
         mainList: [
-            "Nullscapes, BOOBAWAMBA"
+            "Flamewall, Nullscapes"
         ],
         extendedList: [
             ""
