@@ -161,6 +161,26 @@ window.euplayers = [
 
 
     {
+        name: "Jacob",
+        points: 521,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "OG Sary never Clear 79%"
+        ],
+        country: "unknown"
+    },
+
+    
+    {
         name: "Skylar",
         points: 483,
         hardest: "",
@@ -178,5 +198,7 @@ window.euplayers = [
         ],
         country: "unknown"
     },
+
+
     
 ];
