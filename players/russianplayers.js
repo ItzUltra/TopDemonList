@@ -138,5 +138,45 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+    {
+        name: "Noname",
+        points: 660,
+        hardest: "OG Sary Never Clear",
+        mainList: [
+            "Og Sary Never Clear"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "Nevermind",
+        points: 528,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "OG Sary Never Clear 80%"
+        ],
+        country: "Russia"
+    },
     
 ];
