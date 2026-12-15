@@ -158,8 +158,28 @@ window.euplayers = [
         ],
         country: "Romania"
     },
+    
 
+     {
+        name: "Laban",
+        points: 492,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "The Bloop 77%"
+        ],
+        country: "Norway"
+    },
 
+    
     {
         name: "Jacob",
         points: 521,
@@ -178,6 +198,7 @@ window.euplayers = [
         ],
         country: "unknown"
     },
+
 
     
     {
@@ -199,6 +220,4 @@ window.euplayers = [
         country: "unknown"
     },
 
-
-    
 ];
