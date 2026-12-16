@@ -541,7 +541,7 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "55 485",
                 video: "https://www.youtube.com/watch?v=slcKw9ub8H4" 
-            }
+            },
             {
                 player: "Weyolll",
                 completion: "100%",
