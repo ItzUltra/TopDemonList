@@ -556,5 +556,33 @@ window.top20levels = [
             },
         ]
     },
+
+
+    {
+        name: "Herr Machine",
+        image: "images/herrmachine.jpg",
+        creators: "HerrTeam",
+          imageCreator: "",
+        points: 620,
+        verifier: "BONN",
+        id: "142529115",
+        length: "1m 46s",
+        objects: "33056",
+        song: "Waterflame-Time Machine",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=CBcQqmqWFo4",
+        showcase: "https://www.youtube.com/watch?v=Tl-6NVGaNow&list=RDTl-6NVGaNow&start_radio=1",
+        minimumAcceptance: "60%",
+        completions: [
+
+             {
+                player: "Lanx",
+                completion: "100%",
+                attempts: "38 500",
+                video: "https://www.youtube.com/watch?v=kOnCfTddPi4"
+               
+            }
+        ]
+    },
     
 ];
