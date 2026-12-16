@@ -19,13 +19,13 @@ window.polishplayers = [
         country: "Poland, Wojewodztwo Podlaskie"
     },
 
-    
-{
-         name: "Seregiusz",
-        points: 740,
-        hardest: "Quanteuse Processing",
+
+    {
+         name: "Lanx",
+        points: 1300,
+        hardest: "Lesopowal",
         mainList: [
-            "Quanteuse Processing"
+            "Lesopowal, Herr Machine"
         ],
         extendedList: [
             ""
@@ -39,13 +39,13 @@ window.polishplayers = [
         country: "Poland"
     },
 
-
-    {
-         name: "Lanx",
-        points: 680,
-        hardest: "Lesopowal",
+    
+{
+         name: "Seregiusz",
+        points: 740,
+        hardest: "Quanteuse Processing",
         mainList: [
-            "Lesopowal"
+            "Quanteuse Processing"
         ],
         extendedList: [
             ""
