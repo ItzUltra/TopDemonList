@@ -161,6 +161,26 @@ window.russianplayers = [
 
 
     {
+        name: "BONN",
+        points: 620,
+        hardest: "Herr Machine",
+        mainList: [
+            "Herr Machine"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Herr Machine"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
         name: "Nevermind",
         points: 528,
         hardest: "",
