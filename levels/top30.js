@@ -4,7 +4,7 @@ window.top30levels = [
         name: "Every End",
         image: "images/everyend.jpg",
         creators: "KrmaL,npesta,Surv,Pennutoh,lolwut,MindCap,Djoxy,StarkytheSalad, obrablitz,Cryonix6000,Blitzer,LeftUnknown,Koreaqwer",
-         imageCreator: "",
+         imageCreator: "Erdyuri",
         points: 600,
         verifier: "Hqmy",
         id: "116174063",
