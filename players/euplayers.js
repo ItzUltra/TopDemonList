@@ -160,6 +160,26 @@ window.euplayers = [
     },
     
 
+    {
+        name: "Stefan Boss",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            "Every End"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Romania"
+    },
+
+    
      {
         name: "Laban",
         points: 492,
