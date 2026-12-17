@@ -362,6 +362,26 @@ window.usa1Players = [
 
 
     {
+        name: "Hqmy",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            "Every End"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "Every End"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
+    
+    {
         name: "Rush",
         points: 539,
         hardest: "",
