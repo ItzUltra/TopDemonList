@@ -41,7 +41,37 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "44 851",
                 video: "https://www.youtube.com/watch?v=5s-ohIid6QM"
-            }
+            },
+             {
+                player: "PlusrMinus",
+                completion: "100%",
+                attempts: "59 901",
+                video: "https://www.youtube.com/watch?v=gXUwH1NNIYc"
+            },
+            {
+                player: "TFIBB",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ZCojNSeqyng"
+            },
+             {
+                player: "Lanx",
+                completion: "100%",
+                attempts: "N/A",
+                video: ""
+            },
+             {
+                player: "Samot",
+                completion: "100%",
+                attempts: "18 414",
+                video: "https://www.youtube.com/watch?v=E_HhuUrOgbU"
+            },
+            {
+                player: "Bims",
+                completion: "100%",
+                attempts: "26 362",
+                video: "https://www.youtube.com/watch?v=AuYoe-m-xJ0"
+            },
         ]
     },
     
