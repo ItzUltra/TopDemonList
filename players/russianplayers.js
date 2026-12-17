@@ -180,6 +180,26 @@ window.russianplayers = [
     },
 
 
+{
+        name: "Garbag",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            "Every End"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
     {
         name: "Nevermind",
         points: 528,
