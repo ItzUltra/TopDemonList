@@ -61,11 +61,11 @@ window.polishplayers = [
 
     
      {
-        name: "Lua",
-        points: 658,
-        hardest: "",
+         name: "Lua",
+        points: 740,
+        hardest: "Quanteuse Processing",
         mainList: [
-            ""
+            "Quanteuse Processing"
         ],
         extendedList: [
             ""
@@ -74,12 +74,12 @@ window.polishplayers = [
             ""
         ],
         progress: [
-            "Quanteuse Processing 89%"
+            ""
         ],
         country: "Poland"
     },
 
-    
+
    {
         name: "Kropka",
         points: 639,
