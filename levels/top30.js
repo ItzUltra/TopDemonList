@@ -18,29 +18,29 @@ window.top30levels = [
         completions: [
 
              {
-                player: "Dovvin",
+                player: "Zoink",
                 completion: "100%",
-                attempts: "39 765",
-                video: "https://www.youtube.com/watch?v=0QYibxUS3rA"
+                attempts: "6.5K (WR)",
+                video: "https://www.youtube.com/watch?v=ZyRmgwSh5tQ"
                
             },
             {
-                player: "Thelifinof",
+                player: "Garbag",
                 completion: "100%",
-                attempts: "99 527",
-                video: "https://www.youtube.com/watch?v=EoJlgQbmEdM"
+                attempts: "19 637",
+                video: "https://www.youtube.com/watch?v=K5BRT1tMycQ"
             },
              {
-                player: "PlusrMinus",
-                completion: "80%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=ByEZVlzMAbo"
+                player: "Stefan Boss",
+                completion: "100%",
+                attempts: "16 312",
+                video: "https://www.youtube.com/watch?v=kMIzs6AzGZM"
             },
             {
-                player: "PH23NIX",
-                completion: "77%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=-NrOlPqIYfE"
+                player: "Nebula",
+                completion: "100%",
+                attempts: "44 851",
+                video: "https://www.youtube.com/watch?v=5s-ohIid6QM"
             }
         ]
     },
