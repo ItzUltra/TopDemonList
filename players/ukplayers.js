@@ -41,6 +41,26 @@ window.ukplayers = [
   
 
     {
+        name: "Nebula",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            "Every End"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK, England"
+    },
+
+    
+    {
         name: "Blue",
         points: 496,
         hardest: "",
