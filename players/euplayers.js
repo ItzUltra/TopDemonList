@@ -179,6 +179,26 @@ window.euplayers = [
         country: "Romania"
     },
 
+
+    {
+        name: "Brumik",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Czechia"
+    },
+
     
      {
         name: "Laban",
