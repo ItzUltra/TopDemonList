@@ -185,10 +185,10 @@ window.russianplayers = [
         points: 600,
         hardest: "Every End",
         mainList: [
-            "Every End"
+            ""
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             ""
