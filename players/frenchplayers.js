@@ -2,7 +2,7 @@ window.frenchplayers = [
 
     {
         name: "Cryostazz",
-        points: 1516,
+        points: 1536,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -42,7 +42,7 @@ window.frenchplayers = [
 
     {
         name: "Osmo",
-        points: 615,
+        points: 631,
         hardest: "",
         mainList: [
             ""
