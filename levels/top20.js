@@ -226,76 +226,6 @@ window.top20levels = [
             }
         ]
     },
-    
-
-    {
-        name: "Quanteuse Processing",
-        image: "images/quanteuse.jpg",
-        creators: "Blankbn,Renn241",
-          imageCreator: "Clare",
-        points: 740,
-        verifier: "Zoink",
-        id: "117692518",
-        length: "1m 13s",
-        objects: "45622",
-        song: "Waterflame-Blast Processing",
-        minimumFPS: "240",
-        verification: "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
-        showcase: "https://www.youtube.com/watch?v=sRUO72zI2GQ&list=RDsRUO72zI2GQ&start_radio=1",
-        minimumAcceptance: "67%",
-        completions: [
-
-             {
-                player: "Dovvin",
-                completion: "100%",
-                attempts: "59 190",
-                video: "https://www.youtube.com/watch?v=TwkSSBhEnuQ"
-               
-            },
-            {
-                player: "Seregiusz",
-                completion: "100%",
-                attempts: "112 282",
-                video: "https://www.youtube.com/watch?v=XfDr6m2hLWo"
-            },
-             {
-                player: "wPopoff",
-                completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=P7-AsRmD7mc"
-            },
-            {
-                player: "Sharkyga",
-                completion: "100%",
-                attempts: "42 731",
-                video: "https://www.youtube.com/watch?v=WykKjOMhjMo"
-            },
-            {
-                player: "Karkito",
-                completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=an3THrWBBbQ"
-            },
-            {
-                player: "Bacon",
-                completion: "100%",
-                attempts: "26 200 (WR)",
-                video: "https://www.youtube.com/watch?v=p8UC79p5jYI"
-            },
-             {
-                player: "Lua",
-                completion: "100%",
-                attempts: "70 030",
-                video: "https://www.youtube.com/watch?v=3GvuohNOc9A"
-            },
-            {
-                player: "SmileX",
-                completion: "95%",
-                attempts: "92 133",
-                video: "https://www.youtube.com/watch?v=BSEeHlrduUc"
-            }
-        ]
-    },
 
 
     {
@@ -364,6 +294,76 @@ window.top20levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=1MaV58wNiA8"
             },
+        ]
+    },
+
+
+    {
+        name: "Quanteuse Processing",
+        image: "images/quanteuse.jpg",
+        creators: "Blankbn,Renn241",
+          imageCreator: "Clare",
+        points: 740,
+        verifier: "Zoink",
+        id: "117692518",
+        length: "1m 13s",
+        objects: "45622",
+        song: "Waterflame-Blast Processing",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=j5NC0u1Q91Q",
+        showcase: "https://www.youtube.com/watch?v=sRUO72zI2GQ&list=RDsRUO72zI2GQ&start_radio=1",
+        minimumAcceptance: "67%",
+        completions: [
+
+             {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "59 190",
+                video: "https://www.youtube.com/watch?v=TwkSSBhEnuQ"
+               
+            },
+            {
+                player: "Seregiusz",
+                completion: "100%",
+                attempts: "112 282",
+                video: "https://www.youtube.com/watch?v=XfDr6m2hLWo"
+            },
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=P7-AsRmD7mc"
+            },
+            {
+                player: "Sharkyga",
+                completion: "100%",
+                attempts: "42 731",
+                video: "https://www.youtube.com/watch?v=WykKjOMhjMo"
+            },
+            {
+                player: "Karkito",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=an3THrWBBbQ"
+            },
+            {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "26 200 (WR)",
+                video: "https://www.youtube.com/watch?v=p8UC79p5jYI"
+            },
+             {
+                player: "Lua",
+                completion: "100%",
+                attempts: "70 030",
+                video: "https://www.youtube.com/watch?v=3GvuohNOc9A"
+            },
+            {
+                player: "SmileX",
+                completion: "95%",
+                attempts: "92 133",
+                video: "https://www.youtube.com/watch?v=BSEeHlrduUc"
+            }
         ]
     },
 
