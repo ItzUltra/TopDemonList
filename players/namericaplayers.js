@@ -98,5 +98,25 @@ window.namericaplayers = [
         ],
         country: "Venezuela"
     },
-    
+
+
+     {
+        name: "Aless",
+        points: 492,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 82%"
+        ],
+        country: "Venezuela"
+    },
+     
 ];
