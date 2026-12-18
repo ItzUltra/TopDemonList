@@ -61,28 +61,8 @@ window.euplayers = [
 
 
     {
-        name: "Waltty",
-        points: 720,
-        hardest: "It means everything",
-        mainList: [
-            "It means everything"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            "It means everything"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Romania"
-    },
-
-
-    {
         name: "Axinity",
-        points: 780,
+        points: 800,
         hardest: "Antarctic Lights",
         mainList: [
             "Antarctic Lights"
@@ -120,6 +100,26 @@ window.euplayers = [
     },
 
 
+     {
+        name: "Waltty",
+        points: 720,
+        hardest: "It means everything",
+        mainList: [
+            "It means everything"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            "It means everything"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Romania"
+    },
+
+    
     {
         name: "SmileX",
         points: 703,
