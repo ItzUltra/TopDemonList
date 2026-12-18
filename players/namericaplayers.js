@@ -1,5 +1,25 @@
 window.namericaplayers = [
 
+     {
+        name: "Samot",
+        points: 1253,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 86%"
+        ],
+        country: "Argentina, Provincia de Buenos Aires"
+    },
+
+    
     {
         name: "Paltadash",
         points: 799,
@@ -57,26 +77,6 @@ window.namericaplayers = [
             "Tidal Wave 84%"
         ],
         country: "Colombia, Departamento de Santander"
-    },
-
-
-    {
-        name: "Samot",
-        points: 653,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Nullscapes 86%"
-        ],
-        country: "Argentina, Provincia de Buenos Aires"
     },
 
 
