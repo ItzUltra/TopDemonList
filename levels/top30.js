@@ -20,7 +20,7 @@ window.top30levels = [
              {
                 player: "Zoink",
                 completion: "100%",
-                attempts: "6.5K (WR)",
+                attempts: "6.5K",
                 video: "https://www.youtube.com/watch?v=ZyRmgwSh5tQ"
                
             },
@@ -71,6 +71,36 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "26 362",
                 video: "https://www.youtube.com/watch?v=AuYoe-m-xJ0"
+            },
+            {
+                player: "Werty",
+                completion: "100%",
+                attempts: "10 149",
+                video: "https://www.youtube.com/watch?v=h362azGh_sw"
+            },
+            {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "6085 (WR)",
+                video: "https://www.youtube.com/watch?v=NOzPqIltkSg"
+            },
+            {
+                player: "Seturan",
+                completion: "100%",
+                attempts: "32 216",
+                video: "https://www.youtube.com/watch?v=s_HDvuo76wM"
+            },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "9050",
+                video: "https://www.youtube.com/watch?v=0eG3-Sm6V_s"
+            },
+             {
+                player: "Nailed",
+                completion: "100%",
+                attempts: "58 970",
+                video: "https://www.youtube.com/watch?v=DRBuZH1virM"
             },
         ]
     },
