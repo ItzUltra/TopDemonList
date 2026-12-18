@@ -1,24 +1,6 @@
 window.russianplayers = [
 
-    {
-        name: "Vorten",
-        points: 2760,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes, BOOBAWAMBA, The Bloop"
-        ],
-        extendedList: [
-            "Every End"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
+    
     
     {
         name: "A6",
@@ -39,13 +21,33 @@ window.russianplayers = [
         country: "Russia"
     },
 
-    
+
     {
         name: "Werty",
-        points: 1680,
+        points: 2280,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
+    {
+        name: "Vorten",
+        points: 2160,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
             ""
@@ -58,7 +60,7 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
-
+    
     
     {
         name: "Nickname",
