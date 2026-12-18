@@ -440,6 +440,86 @@ window.usa1Players = [
         country: "USA, Illinois"
     },
 
+
+    {
+        name: "Ozone",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Virgina"
+    },
+
+
+    {
+        name: "Neuba",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
+
+    {
+        name: "Masuke",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
+
+    {
+        name: "Kiruu",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Washington"
+    },
+
     
     {
         name: "Rush",
