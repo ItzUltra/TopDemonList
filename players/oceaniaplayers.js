@@ -42,7 +42,7 @@ window.oceaniaplayers = [
 
     {
         name: "Sharkyga",
-        points: 740,
+        points: 720,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Processing"
