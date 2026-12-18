@@ -3,7 +3,7 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 12480,
+        points: 12560,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
@@ -103,7 +103,7 @@ window.usa1Players = [
 
     {
         name: "PlusrMinus",
-        points: 1240,
+        points: 1256,
         hardest: "Every End",
         mainList: [
             ""
@@ -163,7 +163,7 @@ window.usa1Players = [
 
     {
         name: "Thelifinof",
-        points: 800,
+        points: 820,
         hardest: "ORBIT",
         mainList: [
             "ORBIT"
