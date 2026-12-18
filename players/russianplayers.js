@@ -241,6 +241,26 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "Grief",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
     {
         name: "Nevermind",
