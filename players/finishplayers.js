@@ -22,7 +22,7 @@ window.finishplayers = [
 
     {
         name: "Ninde",
-        points: 668,
+        points: 686,
         hardest: "",
         mainList: [
             ""
