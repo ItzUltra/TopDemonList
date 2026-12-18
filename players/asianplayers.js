@@ -102,7 +102,7 @@ window.asianplayers = [
     
     {
         name: "PH23NIX",
-        points: 616,
+        points: 631,
         hardest: "",
         mainList: [
             ""
