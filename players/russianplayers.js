@@ -1,14 +1,14 @@
 window.russianplayers = [
 
     {
-        name: "A6",
-        points: 2440,
-        hardest: "Thinking Space II",
+        name: "Vorten",
+        points: 2760,
+        hardest: "Nullscapes",
         mainList: [
-            "Thinking Space II, Tidal Wave, The Bloop"
+            "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             ""
@@ -18,14 +18,14 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
-  
 
-     {
-        name: "Vorten",
-        points: 2160,
-        hardest: "Nullscapes",
+    
+    {
+        name: "A6",
+        points: 2440,
+        hardest: "Thinking Space II",
         mainList: [
-            "Nullscapes, BOOBAWAMBA, The Bloop"
+            "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
             ""
@@ -182,6 +182,46 @@ window.russianplayers = [
 
 {
         name: "Garbag",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "Nailed",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "Forewad",
         points: 600,
         hardest: "Every End",
         mainList: [
