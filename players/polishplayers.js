@@ -2,13 +2,13 @@ window.polishplayers = [
 
     {
         name: "Dovvin",
-        points: 2396,
+        points: 2996,
         hardest: "ORBIT",
         mainList: [
             "ORBIT, Quanteuse Processing"
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             ""
