@@ -62,7 +62,7 @@ window.euplayers = [
 
     {
         name: "Waltty",
-        points: 840,
+        points: 720,
         hardest: "It means everything",
         mainList: [
             "It means everything"
