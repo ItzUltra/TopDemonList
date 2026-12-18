@@ -2,7 +2,7 @@ window.canadanplayers = [
 
     {
         name: "Stayawhile",
-        points: 539,
+        points: 553,
         hardest: "",
         mainList: [
             ""
