@@ -161,6 +161,26 @@ window.asianplayers = [
 
 
     {
+        name: "Seturan",
+        points: 600,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
+
+    
+    {
         name: "Jels",
         points: 538,
         hardest: "",
