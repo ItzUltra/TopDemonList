@@ -22,13 +22,13 @@ window.polishplayers = [
 
     {
          name: "Lanx",
-        points: 1300,
+        points: 1800,
         hardest: "Lesopowal",
         mainList: [
             "Lesopowal, Herr Machine"
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             ""
