@@ -218,5 +218,25 @@ window.asianplayers = [
         ],
         country: "South Korea, Busan"
     },
+
+
+    {
+        name: "Alice Margatroid",
+        points: 444,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 74%"
+        ],
+        country: "Philippines"
+    },
     
 ];
