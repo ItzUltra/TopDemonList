@@ -2,7 +2,7 @@ window.namericaplayers = [
 
      {
         name: "Samot",
-        points: 1253,
+        points: 1270,
         hardest: "Every End",
         mainList: [
             ""
@@ -42,7 +42,7 @@ window.namericaplayers = [
 
      {
         name: "Theitha",
-        points: 760,
+        points: 780,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -82,7 +82,7 @@ window.namericaplayers = [
 
     {
         name: "Lenii",
-        points: 585,
+        points: 600,
         hardest: "",
         mainList: [
             ""
