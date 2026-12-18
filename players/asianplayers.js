@@ -22,7 +22,7 @@ window.asianplayers = [
 
     {
         name: "Karkito",
-        points: 1436,
+        points: 1416,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Procesing"
@@ -62,7 +62,7 @@ window.asianplayers = [
 
     {
         name: "Sogak",
-        points: 760,
+        points: 780,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -82,7 +82,7 @@ window.asianplayers = [
 
     {
         name: "Agonom",
-        points: 720,
+        points: 740,
         hardest: "BOOBAWAMBA",
         mainList: [
             "BOOBAWAMBA"
@@ -97,46 +97,6 @@ window.asianplayers = [
             ""
         ],
         country: "South Korea, Gyeonggi"
-    },
-
-    
-    {
-        name: "PH23NIX",
-        points: 631,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "ORBIT 77%"
-        ],
-        country: "Philippines"
-    },
-
-
-    {
-        name: "Jels",
-        points: 524,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Nullscapes 69%"
-        ],
-        country: "South Korea, Busan"
     },
 
 
@@ -177,6 +137,46 @@ window.asianplayers = [
             ""
         ],
         country: "South Korea"
+    },
+
+    
+    {
+        name: "PH23NIX",
+        points: 631,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "ORBIT 77%"
+        ],
+        country: "Philippines"
+    },
+
+
+    {
+        name: "Jels",
+        points: 538,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 69%"
+        ],
+        country: "South Korea, Busan"
     },
     
 ];
