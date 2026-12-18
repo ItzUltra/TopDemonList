@@ -162,6 +162,42 @@ window.top30levels = [
                 attempts: "94K",
                 video: "https://www.youtube.com/watch?v=T6u6iFQ1iEQ"
             },
+            {
+                player: "Moldonia",
+                completion: "99%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=uqSYh-2-u80"
+            },
+            {
+                player: "Cymmas",
+                completion: "87%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=LiY2n1dm1X4"
+            },
+            {
+                player: "Agent009",
+                completion: "84%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=o4rwwp2hTyY"
+            },
+            {
+                player: "Aless",
+                completion: "82%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=expT8Dw5W_s"
+            },
+            {
+                player: "Alice Margatroid",
+                completion: "74%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Rr0ok3e20cw"
+            },
+             {
+                player: "Plepbep60",
+                completion: "71%",
+                attempts: "46K",
+                video: "https://www.youtube.com/watch?v=yc9Jeook5ho"
+            }
         ]
     },
     
