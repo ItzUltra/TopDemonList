@@ -22,7 +22,7 @@ window.russianplayers = [
 
      {
         name: "Vorten",
-        points: 2120,
+        points: 2160,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
@@ -42,7 +42,7 @@ window.russianplayers = [
     
     {
         name: "Werty",
-        points: 1660,
+        points: 1680,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
