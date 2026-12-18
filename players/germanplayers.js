@@ -38,5 +38,25 @@ window.germanplayers = [
         ],
         country: "Germany"
     },
+
+
+    {
+        name: "Bims",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Niedersaschen"
+    },
     
 ];
