@@ -260,4 +260,23 @@ window.euplayers = [
         country: "unknown"
     },
 
+
+    {
+        name: "Plepbep60",
+        points: 426,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 71%"
+        ],
+        country: "unknown"
+    },
 ];
