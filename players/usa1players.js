@@ -203,7 +203,7 @@ window.usa1Players = [
 
      {
         name: "Spookkd",
-        points: 760,
+        points: 780,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -223,7 +223,7 @@ window.usa1Players = [
 
     {
         name: "benbotwyd",
-        points: 760,
+        points: 780,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -343,7 +343,7 @@ window.usa1Players = [
 
     {
         name: "Borde",
-        points: 600,
+        points: 616,
         hardest: "",
         mainList: [
             ""
@@ -403,7 +403,7 @@ window.usa1Players = [
     
     {
         name: "Rush",
-        points: 539,
+        points: 553,
         hardest: "",
         mainList: [
             ""
@@ -423,7 +423,7 @@ window.usa1Players = [
 
     {
         name: "Ralex",
-        points: 539,
+        points: 553,
         hardest: "",
         mainList: [
             ""
@@ -443,7 +443,7 @@ window.usa1Players = [
 
      {
         name: "Mcrawford001",
-        points: 532,
+        points: 546,
         hardest: "",
         mainList: [
             ""
