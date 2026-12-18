@@ -19,6 +19,25 @@
         country: "Ukraine"
     },
 
+  {
+        name: "Whfyre",
+        points: 780,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine, Rivne Oblast"
+    },
+
   
     {
         name: "Clubflocked",
@@ -39,24 +58,5 @@
         country: "Ukraine, Kyiv"
     },
   
-
-   {
-        name: "Whfyre",
-        points: 760,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Ukraine, Rivne Oblast"
-    },
   
 ];
