@@ -179,6 +179,26 @@ window.asianplayers = [
         country: "South Korea"
     },
 
+
+    {
+        name: "Hamsoo",
+        points: 600,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
+
     
     {
         name: "Jels",
