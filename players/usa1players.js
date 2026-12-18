@@ -6,10 +6,10 @@ window.usa1Players = [
         points: 12480,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop, Every End"
+            "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop"
@@ -101,6 +101,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "PlusrMinus",
+        points: 1240,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "ORBIT 80%"
+        ],
+        country: "USA, Arizona"
+    },
+
+    
     {
         name: "Icanplayz",
         points: 860,
@@ -300,26 +320,6 @@ window.usa1Players = [
         country: "USA, Minnesota"
     },
 
-
-    {
-        name: "PlusrMinus",
-        points: 640,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "ORBIT 80%"
-        ],
-        country: "USA, Arizona"
-    },
-
     
      {
         name: "Turtle",
@@ -366,10 +366,10 @@ window.usa1Players = [
         points: 600,
         hardest: "Every End",
         mainList: [
-            "Every End"
+            ""
         ],
         extendedList: [
-            ""
+            "Every End"
         ],
         verifiedLevels: [
             "Every End"
@@ -378,6 +378,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, California"
+    },
+
+
+      {
+        name: "TFIBB",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New Jersey"
     },
 
     
