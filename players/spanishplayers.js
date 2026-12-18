@@ -42,7 +42,7 @@ window.spanishplayers = [
 
      {
         name: "Eastshark",
-        points: 720,
+        points: 740,
         hardest: "BOOBAWAMBA",
         mainList: [
             "BOOBAWAMBA"
@@ -102,7 +102,7 @@ window.spanishplayers = [
 
      {
         name: "Adri420",
-        points: 592,
+        points: 608,
         hardest: "",
         mainList: [
             ""
