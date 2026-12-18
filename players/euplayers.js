@@ -2,7 +2,7 @@ window.euplayers = [
 
     {
         name: "SpaceRS",
-        points: 1549,
+        points: 1569,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -22,7 +22,7 @@ window.euplayers = [
     
     {
         name: "Taiago",
-        points: 1335,
+        points: 1361,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
@@ -82,7 +82,7 @@ window.euplayers = [
 
     {
         name: "Hover",
-        points: 760,
+        points: 780,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -122,7 +122,7 @@ window.euplayers = [
     
     {
         name: "SmileX",
-        points: 703,
+        points: 684,
         hardest: "",
         mainList: [
             ""
