@@ -59,6 +59,26 @@ window.ukplayers = [
         country: "UK, England"
     },
 
+
+    {
+        name: "Moldonia",
+        points: 594,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 99%"
+        ],
+        country: "UK, England"
+    },
+
     
     {
         name: "Blue",
@@ -78,5 +98,24 @@ window.ukplayers = [
         ],
         country: "UK, England"
     },
-  
+
+     {
+        name: "Cymmas",
+        points: 522,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 87%"
+        ],
+        country: "UK, England"
+    },
+    
 ];
