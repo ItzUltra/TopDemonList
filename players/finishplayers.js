@@ -2,7 +2,7 @@ window.finishplayers = [
 
     {
         name: "GGonop",
-        points: 820,
+        points: 840,
         hardest: "Labyrinth",
         mainList: [
             "Labyrinth"
