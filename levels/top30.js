@@ -132,6 +132,36 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=CFLWkzVCknU"
             },
+             {
+                player: "Ozone",
+                completion: "100%",
+                attempts: "33 275",
+                video: "https://www.youtube.com/watch?v=fjfOg_sGJKY"
+            },
+            {
+                player: "Neuba",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ocsmUn8yQ5c"
+            },
+            {
+                player: "Grief",
+                completion: "100%",
+                attempts: "7K",
+                video: "https://www.youtube.com/watch?v=6AkPC2FyPvU"
+            },
+             {
+                player: "Masuke",
+                completion: "100%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=ajw3-AR-xzA"
+            },
+              {
+                player: "Kiruu",
+                completion: "100%",
+                attempts: "94K",
+                video: "https://www.youtube.com/watch?v=T6u6iFQ1iEQ"
+            },
         ]
     },
     
