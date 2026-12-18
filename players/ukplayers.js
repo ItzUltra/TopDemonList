@@ -2,7 +2,7 @@ window.ukplayers = [
 
     {
         name: "Cbrem",
-        points: 720,
+        points: 760,
         hardest: "BOOBAWAMBA",
         mainList: [
             "BOOBAWAMBA"
@@ -62,7 +62,7 @@ window.ukplayers = [
     
     {
         name: "Blue",
-        points: 496,
+        points: 524,
         hardest: "",
         mainList: [
             ""
