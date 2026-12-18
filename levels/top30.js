@@ -102,6 +102,36 @@ window.top30levels = [
                 attempts: "58 970",
                 video: "https://www.youtube.com/watch?v=DRBuZH1virM"
             },
+            {
+                player: "Forewad",
+                completion: "100%",
+                attempts: "137 442",
+                video: "https://www.youtube.com/watch?v=8SQ-UgqYM3g"
+            },
+             {
+                player: "Brumik",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=8QO4PCh4fKY"
+            },
+            {
+                player: "Hamsoo",
+                completion: "100%",
+                attempts: "76 295",
+                video: "https://www.youtube.com/watch?v=tPGoRZuPst0"
+            },
+            {
+                player: "Hstorm",
+                completion: "100%",
+                attempts: "19 781",
+                video: "https://www.youtube.com/watch?v=Tgshc6XzXwc"
+            },
+             {
+                player: "Thnnder",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=CFLWkzVCknU"
+            },
         ]
     },
     
