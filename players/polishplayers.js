@@ -42,7 +42,7 @@ window.polishplayers = [
     
 {
          name: "Seregiusz",
-        points: 740,
+        points: 720,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Processing"
@@ -62,7 +62,7 @@ window.polishplayers = [
     
      {
          name: "Lua",
-        points: 740,
+        points: 720,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Processing"
