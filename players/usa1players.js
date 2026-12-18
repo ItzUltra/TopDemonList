@@ -599,6 +599,26 @@ window.usa1Players = [
         ],
         country: "USA"
     },
-        
+
+
+    {
+        name: "Agent009",
+        points: 504,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 84%"
+        ],
+        country: "USA"
+    },
+    
 ];
 
