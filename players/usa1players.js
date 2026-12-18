@@ -400,6 +400,46 @@ window.usa1Players = [
         country: "USA, New Jersey"
     },
 
+
+    {
+        name: "hstorm",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
+
+    {
+        name: "Thnnder",
+        points: 600,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
     
     {
         name: "Rush",
