@@ -200,5 +200,39 @@ window.top30levels = [
             }
         ]
     },
+
+
+     {
+        name: "Ashley Wave Trials",
+        image: "images/ashley.jpg",
+        creators: "Oddmod",
+           imageCreator: "",
+        points: 580,
+        verifier: "Zoink",
+        id: "62912799",
+        length: "2m 10s",
+        objects: "37725",
+        song: "Bossfight-Dr. Frinkelfrackens Cure",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=aTxt76U3e2Q",
+        showcase: "https://www.youtube.com/watch?v=KrdMngKSLKc&list=RDKrdMngKSLKc&start_radio=1",
+        minimumAcceptance: "70%",
+        completions: [
+
+             {
+                player: "Weyolll",
+                completion: "100%",
+                attempts: "70 904",
+                video: "https://www.youtube.com/watch?v=Z1snChQCzX4"
+               
+            },
+            {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=SUIX3wDdBGA"
+            }
+        ]
+    },
     
 ];
