@@ -59,5 +59,24 @@ window.finishplayers = [
         country: "Finland"
     },
   
+
+    {
+        name: "Kloone",
+        points: 540,
+        hardest: "KILLSTEALER",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "KILLSTEALER"
+        ],
+        verifiedLevels: [
+            "KILLSTEALER"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Keski-Suomi"
+    },
     
 ];
