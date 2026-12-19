@@ -220,17 +220,52 @@ window.top30levels = [
         completions: [
 
              {
-                player: "Weyolll",
+                player: "Nickname",
                 completion: "100%",
-                attempts: "70 904",
-                video: "https://www.youtube.com/watch?v=Z1snChQCzX4"
-               
+                attempts: "15 210",
+                video: "https://www.youtube.com/watch?v=D9Zic4JItqU"
             },
             {
-                player: "Zoink",
+                player: "Cookie",
+                completion: "100%",
+                attempts: "41 159",
+                video: "https://www.youtube.com/watch?v=C3LsiXWwWEw"
+            },
+            {
+                player: "Yolomodeboom",
+                completion: "100%",
+                attempts: "98 599",
+                video: "https://www.youtube.com/watch?v=-Sto2LCLnqg"
+            },
+            {
+                player: "ProudGiraffe",
+                completion: "100%",
+                attempts: "20 320",
+                video: "https://www.youtube.com/watch?v=Shg1HXHp1QM"
+            },
+             {
+                player: "Axinity",
                 completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=SUIX3wDdBGA"
+                video: "https://www.youtube.com/watch?v=boVfbpfrBNY"
+            },
+            {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "13 766",
+                video: "https://www.youtube.com/watch?v=5YY1GgT-jVM"
+            },
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=tzktbk4YsaY"
+            },
+            {
+                player: "Trick",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=iTfpe003724"
             }
         ]
     },
