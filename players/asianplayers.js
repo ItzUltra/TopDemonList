@@ -60,6 +60,26 @@ window.asianplayers = [
     },
 
 
+
+     {
+        name: "Beto",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Israel"
+    },
+
     
     {
         name: "Alice Margatroid",
