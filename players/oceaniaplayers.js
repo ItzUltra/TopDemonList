@@ -58,5 +58,25 @@ window.oceaniaplayers = [
         ],
         country: "Australia, New South Wales"
     },
+
+
+      {
+        name: "LAMINGTON",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Australia, Western Australia"
+    },
     
 ];
