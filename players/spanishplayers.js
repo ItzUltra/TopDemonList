@@ -2,13 +2,13 @@ window.spanishplayers = [
 
      {
         name: "Weyolll",
-        points: 2400,
+        points: 2920,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Antarctic Lights, The Bloop"
         ],
         extendedList: [
-            ""
+            "Subsuming Vortex"
         ],
         verifiedLevels: [
             ""
@@ -117,6 +117,26 @@ window.spanishplayers = [
             "Nullscapes 78%"
         ],
         country: "Spain, Andalucia"
+    },
+
+
+     {
+        name: "Wity",
+        points: 379,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Subsuming Vortex 73%"
+        ],
+        country: "Spain, Anadlucia"
     },
      
 ];
