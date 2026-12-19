@@ -219,6 +219,26 @@ window.euplayers = [
         country: "Lithuania"
     },
 
+
+    {
+        name: "Kaza",
+        points: 498,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Asley Wave Trials 86%"
+        ],
+        country: "Romania"
+    },
+
     
      {
         name: "Laban",
