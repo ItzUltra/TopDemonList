@@ -4,13 +4,13 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 2440,
+        points: 2960,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
-            ""
+            "Subsuming Vortex"
         ],
         verifiedLevels: [
             ""
@@ -277,6 +277,26 @@ window.russianplayers = [
         ],
         progress: [
             "OG Sary Never Clear 80%"
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "GreenZz",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
         ],
         country: "Russia"
     },
