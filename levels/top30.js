@@ -363,17 +363,35 @@ window.top30levels = [
         minimumAcceptance: "67%",
         completions: [
             {
-                player: "zLevii",
+                player: "Zoink",
                 completion: "100%",
-                attempts: "11 672 (WR)",
-                video: "https://www.youtube.com/watch?v=Bm336uXaDH0"
+                attempts: "3.9K (WR)",
+                video: "https://www.youtube.com/watch?v=r4Bh5pkVs-M"
             },
                         {
-                player: "Wain",
+                player: "GreenZz",
                 completion: "100%",
-                attempts: "31 589",
-                video: "https://www.youtube.com/watch?v=qHz9qkT6ABw"
-            }
+                attempts: "35 226",
+                video: "https://www.youtube.com/watch?v=A9A1DqJ8GF0"
+            },
+                       {
+                player: "LAMINGTON",
+                completion: "100%",
+                attempts: "45 870",
+                video: "https://www.youtube.com/watch?v=s98wyRZn5TA"
+            },
+                      {
+                player: "Rodmentor",
+                completion: "100%",
+                attempts: "19 718",
+                video: "https://www.youtube.com/watch?v=NQU0kpl6YxE"
+            },
+                      {
+                player: "Weyolll",
+                completion: "100%",
+                attempts: "61K",
+                video: "https://www.youtube.com/watch?v=oso6-DfDdN0"
+            },
         ]
     },
     
