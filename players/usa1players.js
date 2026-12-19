@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 12560,
+        points: 13140,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End"
+            "Every End, Asley Wave Trials"
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials"
         ],
         progress: [
             ""
@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 8540,
+        points: 9120,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA"
         ],
         extendedList: [
-            "Every End"
+            "Every End, Ashley Wave Trials"
         ],
         verifiedLevels: [
             "Society, Amethyst"
@@ -43,13 +43,13 @@ window.usa1Players = [
 
     {
         name: "Trick",
-        points: 2700,
+        points: 3280,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Flamewall, Tidal Wave"
         ],
         extendedList: [
-            ""
+            "Ashley Wave Trials"
         ],
         verifiedLevels: [
             ""
@@ -102,6 +102,26 @@ window.usa1Players = [
 
 
     {
+        name: "Cookie",
+        points: 1440,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Ashley Wave Trials"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Nevada"
+    },
+
+    
+    {
         name: "PlusrMinus",
         points: 1256,
         hardest: "Every End",
@@ -138,26 +158,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Georgia"
-    },
-
-
-    {
-        name: "Cookie",
-        points: 860,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Nevada"
     },
 
 
@@ -520,6 +520,26 @@ window.usa1Players = [
         country: "USA, Washington"
     },
 
+
+    {
+        name: "ProudGriraffe",
+        points: 580,
+        hardest: "Ashley Wave Trials",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ashley Wave Trials"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Texas"
+    },
+
     
     {
         name: "Rush",
@@ -618,6 +638,26 @@ window.usa1Players = [
             "Every End 84%"
         ],
         country: "USA"
+    },
+
+
+     {
+        name: "Wavstar",
+        points: 446,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Ashley Wave Trials 77%"
+        ],
+        country: "USA, Nevada"
     },
     
 ];
