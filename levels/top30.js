@@ -344,5 +344,37 @@ window.top30levels = [
             }
         ]
     },
+
+
+     {
+        name: "Subsuming Vortex",
+        image: "images/subsuming.jpg",
+        creators: "Septagon,Renn241",
+           imageCreator: "aetehs",
+        points: 520,
+        verifier: "Cursed",
+        id: "127997391",
+        length: "1m 0s",
+        objects: "71254",
+        song: "NK-Sine Wavs by Rukkus",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=0eYG1ogJpIQ",
+        showcase: "https://www.youtube.com/watch?v=CLzkb9YMMEg&list=RDCLzkb9YMMEg&start_radio=1",
+        minimumAcceptance: "67%",
+        completions: [
+            {
+                player: "zLevii",
+                completion: "100%",
+                attempts: "11 672 (WR)",
+                video: "https://www.youtube.com/watch?v=Bm336uXaDH0"
+            },
+                        {
+                player: "Wain",
+                completion: "100%",
+                attempts: "31 589",
+                video: "https://www.youtube.com/watch?v=qHz9qkT6ABw"
+            }
+        ]
+    },
     
 ];
