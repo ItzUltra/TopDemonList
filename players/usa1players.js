@@ -3,13 +3,13 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 13140,
+        points: 13660,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials"
+            "Every End, Asley Wave Trials, Subsuming Vortex"
         ],
         verifiedLevels: [
             "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials"
@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 9120,
+        points: 9640,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA"
         ],
         extendedList: [
-            "Every End, Ashley Wave Trials"
+            "Every End, Ashley Wave Trials, Subsuming Vortex"
         ],
         verifiedLevels: [
             "Society, Amethyst"
