@@ -266,6 +266,30 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=iTfpe003724"
+            },
+            {
+                player: "zLevii",
+                completion: "90%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=lr1mKNpGx_k"
+            },
+            {
+                player: "Kaza",
+                completion: "86%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=pnBrap8lwes"
+            },
+            {
+                player: "Brian Cheese",
+                completion: "78%",
+                attempts: "28K",
+                video: "https://www.youtube.com/watch?v=qBxuStTMWD4"
+            },
+            {
+                player: "Wavstar",
+                completion: "77%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=_yD1xZeZ5zk"
             }
         ]
     },
