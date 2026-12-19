@@ -64,13 +64,13 @@ window.russianplayers = [
     
     {
         name: "Nickname",
-        points: 1520,
+        points: 2100,
         hardest: "Green Bullet",
         mainList: [
             "Green Bullet, The Bloop"
         ],
         extendedList: [
-            ""
+            "Asley Wave Trials"
         ],
         verifiedLevels: [
             "Green Bullet"
