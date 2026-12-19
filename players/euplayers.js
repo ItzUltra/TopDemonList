@@ -199,6 +199,26 @@ window.euplayers = [
         country: "Czechia"
     },
 
+
+    {
+        name: "Yolomodeboom",
+        points: 580,
+        hardest: "Ashley Wave Trials",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Asley Wave Trials"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Lithuania"
+    },
+
     
      {
         name: "Laban",
