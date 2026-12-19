@@ -293,5 +293,24 @@ window.top30levels = [
             }
         ]
     },
+
+
+    {
+        name: "Orochi (old)",
+        image: "images/orochi.jpg",
+        creators: "Platnuu",
+           imageCreator: "Keshi",
+        points: 560,
+        verifier: "Septagon",
+        id: "136742562",
+        length: "4m 40s",
+        objects: "71820",
+        song: "Monumia-Yomi yori Kikoyu, Koukoku no Hi to Honoo no Shoujo",
+        minimumFPS: "240",
+        verification: "https://www.youtube.com/watch?v=YxtFAQtLYQY",
+        showcase: "https://www.youtube.com/watch?v=VII3FnpoykY&list=RDVII3FnpoykY&start_radio=1",
+        minimumAcceptance: "66%",
+        completions: []
+    },
     
 ];
