@@ -199,6 +199,26 @@ window.asianplayers = [
         country: "South Korea"
     },
 
+
+    {
+        name: "Wain",
+        points: 540,
+        hardest: "KILLSTEALER",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "KILLSTEALER"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
+
     
     {
         name: "Jels",
