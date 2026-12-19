@@ -303,7 +303,7 @@ window.top30levels = [
         points: 560,
         verifier: "Septagon",
         id: "136742562",
-        length: "4m 40s",
+        length: "1m 40s",
         objects: "71820",
         song: "Monumia-Yomi yori Kikoyu, Koukoku no Hi to Honoo no Shoujo",
         minimumFPS: "240",
@@ -311,6 +311,38 @@ window.top30levels = [
         showcase: "https://www.youtube.com/watch?v=VII3FnpoykY&list=RDVII3FnpoykY&start_radio=1",
         minimumAcceptance: "66%",
         completions: []
+    },
+
+
+     {
+        name: "KILLSTEALER",
+        image: "images/killstealer.jpg",
+        creators: "Rynoxious and more",
+           imageCreator: "Jermonn",
+        points: 540,
+        verifier: "Kloone",
+        id: "138781722",
+        length: "4m 03s",
+        objects: "372346",
+        song: "Waterflame-Killstealer",
+        minimumFPS: "80",
+        verification: "https://www.youtube.com/watch?v=uhH4oqWrsfo",
+        showcase: "https://www.youtube.com/watch?v=ZZ__u3DSdBc&list=RDZZ__u3DSdBc&start_radio=1",
+        minimumAcceptance: "70%",
+        completions: [
+            {
+                player: "zLevii",
+                completion: "100%",
+                attempts: "11 672 (WR)",
+                video: "https://www.youtube.com/watch?v=Bm336uXaDH0"
+            },
+                        {
+                player: "Wain",
+                completion: "100%",
+                attempts: "31 589",
+                video: "https://www.youtube.com/watch?v=qHz9qkT6ABw"
+            }
+        ]
     },
     
 ];
