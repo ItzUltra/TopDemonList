@@ -219,7 +219,7 @@ window.euplayers = [
         country: "Lithuania"
     },
 
-
+    
     {
         name: "Kaza",
         points: 498,
