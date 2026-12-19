@@ -117,5 +117,25 @@ window.ukplayers = [
         ],
         country: "UK, England"
     },
+
+
+    {
+        name: "Cursed",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            "Subsuming Vortex"
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK, England"
+    },
     
 ];
