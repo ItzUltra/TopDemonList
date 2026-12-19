@@ -19,5 +19,24 @@ window.canadanplayers = [
         country: "Canada, Ontario"
     },
   
+
+    {
+        name: "Brian Cheese",
+        points: 452,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Ashley Wave Trials 78%"
+        ],
+        country: "Canada, Alberta"
+    },
     
 ];
