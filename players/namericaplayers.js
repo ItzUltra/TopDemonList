@@ -100,6 +100,46 @@ window.namericaplayers = [
     },
 
 
+      {
+        name: "Rodmentor",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Columbia, Bogotá"
+    },
+
+
+      {
+        name: "Manu",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Chile, Los Ríos"
+    },
+
+     
      {
         name: "Aless",
         points: 492,
