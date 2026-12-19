@@ -206,7 +206,7 @@ window.top30levels = [
         name: "Ashley Wave Trials",
         image: "images/ashley.jpg",
         creators: "Oddmod",
-           imageCreator: "",
+           imageCreator: "Claree",
         points: 580,
         verifier: "Zoink",
         id: "62912799",
