@@ -540,6 +540,27 @@ window.usa1Players = [
         country: "USA, Texas"
     },
 
+
+    {
+        name: "Septagon",
+        points: 560,
+        hardest: "Old Orochi",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Old Orochi"
+        ],
+        verifiedLevels: [
+            "Old Orochi"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA"
+    },
+
+
     
     {
         name: "Rush",
