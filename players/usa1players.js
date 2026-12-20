@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 9640,
+        points: 10140,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA"
         ],
         extendedList: [
-            "Every End, Ashley Wave Trials, Subsuming Vortex"
+            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep"
         ],
         verifiedLevels: [
             "Society, Amethyst"
