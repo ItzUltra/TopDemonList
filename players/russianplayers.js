@@ -83,6 +83,26 @@ window.russianplayers = [
 
 
      {
+        name: "ROZE",
+        points: 1200,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
+     {
         name: "Noname",
         points: 1160,
         hardest: "OG Sary Never Clear",
@@ -136,26 +156,6 @@ window.russianplayers = [
         ],
         progress: [
             "USKC"
-        ],
-        country: "Russia"
-    },
-
-
-      {
-        name: "ROZE",
-        points: 700,
-        hardest: "USKC",
-        mainList: [
-            "USKC"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
         ],
         country: "Russia"
     },
