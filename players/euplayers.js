@@ -40,6 +40,26 @@ window.euplayers = [
     },
   
 
+     {
+        name: "Hover",
+        points: 1280,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Austria"
+    },
+
+    
     {
         name: "Paliermu",
         points: 860,
@@ -77,26 +97,6 @@ window.euplayers = [
             ""
         ],
         country: "Denmark"
-    },
-
-
-    {
-        name: "Hover",
-        points: 780,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Austria"
     },
 
 
