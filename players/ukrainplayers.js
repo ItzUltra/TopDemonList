@@ -19,6 +19,27 @@
         country: "Ukraine"
     },
 
+
+  {
+        name: "ItzDexii",
+        points: 1020,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine"
+    },
+
+  
   {
         name: "Whfyre",
         points: 780,
@@ -56,26 +77,6 @@
             "Thinking space II 81%"
         ],
         country: "Ukraine, Kyiv"
-    },
-  
-
-   {
-        name: "ItzDexii",
-        points: 520,
-        hardest: "Subsuming Vortex",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Subsuming Vortex"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Ukraine"
     },
 
   
