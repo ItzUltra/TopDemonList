@@ -241,6 +241,26 @@ window.euplayers = [
 
 
     {
+        name: "Mixasupa",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Serbia"
+    },
+
+    
+    {
         name: "Diamond",
         points: 500,
         hardest: "Silent Clubstep",
