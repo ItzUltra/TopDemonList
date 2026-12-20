@@ -140,6 +140,26 @@ window.usa1Players = [
         country: "USA, Arizona"
     },
 
+
+    {
+        name: "Turtle",
+        points: 1136,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 74%"
+        ],
+        country: "USA, Washington"
+    },
+
     
     {
         name: "Icanplayz",
@@ -318,26 +338,6 @@ window.usa1Players = [
             "Tidal Wave 77%"
         ],
         country: "USA, Minnesota"
-    },
-
-    
-     {
-        name: "Turtle",
-        points: 636,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Tidal Wave 74%"
-        ],
-        country: "USA, Washington"
     },
 
 
@@ -739,6 +739,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Georgia"
+    },
+
+
+     {
+        name: "NathanPatty",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Connecticut"
     },
 
     
