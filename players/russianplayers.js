@@ -82,6 +82,25 @@ window.russianplayers = [
     },
 
 
+     {
+        name: "Noname",
+        points: 1160,
+        hardest: "OG Sary Never Clear",
+        mainList: [
+            "Og Sary Never Clear"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+    
     {
         name: "Xalval",
         points: 860,
@@ -128,26 +147,6 @@ window.russianplayers = [
         hardest: "USKC",
         mainList: [
             "USKC"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
-
-    {
-        name: "Noname",
-        points: 660,
-        hardest: "OG Sary Never Clear",
-        mainList: [
-            "Og Sary Never Clear"
         ],
         extendedList: [
             ""
