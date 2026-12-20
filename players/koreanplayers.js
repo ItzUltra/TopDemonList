@@ -178,5 +178,25 @@ window.koreanplayers = [
         ],
         country: "South Korea, Busan"
     },
+
+
+    {
+        name: "9i",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
     
 ];
