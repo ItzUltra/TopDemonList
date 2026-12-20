@@ -761,6 +761,26 @@ window.usa1Players = [
         country: "USA, Connecticut"
     },
 
+
+    {
+        name: "Songfilehub",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, South Carolina"
+    },
+
     
      {
         name: "Wavstar",
