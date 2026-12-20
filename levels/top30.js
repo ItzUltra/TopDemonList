@@ -622,6 +622,36 @@ window.top30levels = [
                 attempts: "167K",
                 video: "https://www.youtube.com/watch?v=GcOiYbpBRds"
             },
+            {
+                player: "Quilinz",
+                completion: "100%",
+                attempts: "90K",
+                video: "https://www.youtube.com/watch?v=q58VC_k5H2k"
+            },
+             {
+                player: "Thiagar",
+                completion: "100%",
+                attempts: "149 775",
+                video: "https://www.youtube.com/watch?v=mhMwg2lpmco"
+            },
+             {
+                player: "Songfilehub",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Dr6DmFhic98"
+            },
+             {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "43K",
+                video: "https://www.youtube.com/watch?v=W2KQwGiC_bM"
+            },
+            {
+                player: "Horuszed",
+                completion: "100%",
+                attempts: "67 228",
+                video: "https://www.youtube.com/watch?v=hJhXMU7Y8Qc"
+            },
         ]
     },
     
