@@ -662,6 +662,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "Paqoe",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            "Silent Clubstep"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Oregon"
+    },
+
+    
      {
         name: "Wavstar",
         points: 446,
