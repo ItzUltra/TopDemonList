@@ -158,5 +158,45 @@ window.namericaplayers = [
         ],
         country: "Chile, Los Ríos"
     },
+
+
+      {
+        name: "Thiagar",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Argentina, Provincia de Buenos Aires"
+    },
+
+
+      {
+        name: "Horuszed",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Chile, Araucania"
+    },
      
 ];
