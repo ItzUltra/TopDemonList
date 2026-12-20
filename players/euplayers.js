@@ -219,6 +219,46 @@ window.euplayers = [
         country: "Lithuania"
     },
 
+
+    {
+        name: "Freksolereal",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Switzerland"
+    },
+
+
+    {
+        name: "Diamond",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Albania"
+    },
+
     
     {
         name: "Kaza",
