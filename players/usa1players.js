@@ -62,6 +62,26 @@ window.usa1Players = [
 
 
     {
+        name: "Netermind",
+        points: 2176,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 89%"
+        ],
+        country: "USA, Louisiana"
+    },
+
+    
+    {
         name: "Doggie",
         points: 2167,
         hardest: "GRIEF",
@@ -78,26 +98,6 @@ window.usa1Players = [
             "Thinking Space II 29-100%"
         ],
         country: "USA, New York"
-    },
-
-    
-    {
-        name: "Netermind",
-        points: 1676,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 89%"
-        ],
-        country: "USA, Louisiana"
     },
 
 
