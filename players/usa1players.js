@@ -3,13 +3,13 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 13660,
+        points: 14160,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials, Subsuming Vortex"
+            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep"
         ],
         verifiedLevels: [
             "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials"
@@ -43,13 +43,13 @@ window.usa1Players = [
 
     {
         name: "Trick",
-        points: 3280,
+        points: 3780,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Flamewall, Tidal Wave"
         ],
         extendedList: [
-            "Ashley Wave Trials"
+            "Ashley Wave Trials, Silent Clubstep"
         ],
         verifiedLevels: [
             ""
@@ -58,6 +58,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New Jersey"
+    },
+
+
+    {
+        name: "Doggie",
+        points: 2167,
+        hardest: "GRIEF",
+        mainList: [
+            "GRIEF"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            "GRIEF"
+        ],
+        progress: [
+            "Thinking Space II 29-100%"
+        ],
+        country: "USA, New York"
     },
 
     
@@ -78,26 +98,6 @@ window.usa1Players = [
             "Thinking Space II 89%"
         ],
         country: "USA, Louisiana"
-    },
-
-    
-    {
-        name: "Doggie",
-        points: 1667,
-        hardest: "GRIEF",
-        mainList: [
-            "GRIEF"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            "GRIEF"
-        ],
-        progress: [
-            "Thinking Space II 29-100%"
-        ],
-        country: "USA, New York"
     },
 
 
