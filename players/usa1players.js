@@ -683,6 +683,26 @@ window.usa1Players = [
 
 
     {
+        name: "Luciid",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            "Silent Clubstep"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Maine"
+    },
+
+    
+    {
         name: "Albert",
         points: 500,
         hardest: "Silent Clubstep",
