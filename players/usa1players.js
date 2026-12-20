@@ -701,6 +701,26 @@ window.usa1Players = [
         country: "USA, Pennsylvania"
     },
 
+
+    {
+        name: "Triqz",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Georgia"
+    },
+
     
      {
         name: "Wavstar",
