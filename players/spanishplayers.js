@@ -19,7 +19,27 @@ window.spanishplayers = [
         country: "Spain, Comunidad de Madrid"
     },
 
-    
+
+     {
+        name: "Adri420",
+        points: 1108,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Nullscapes 78%"
+        ],
+        country: "Spain, Andalucia"
+    },
+
+     
     {
         name: "Cuatrocientos",
         points: 900,
@@ -95,26 +115,6 @@ window.spanishplayers = [
         ],
         progress: [
             "Tidal Wave 77%"
-        ],
-        country: "Spain, Andalucia"
-    },
-
-
-     {
-        name: "Adri420",
-        points: 608,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Nullscapes 78%"
         ],
         country: "Spain, Andalucia"
     },
