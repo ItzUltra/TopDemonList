@@ -19,7 +19,27 @@ window.namericaplayers = [
         country: "Argentina, Provincia de Buenos Aires"
     },
 
-    
+
+     {
+        name: "Aless",
+        points: 992,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Every End 82%"
+        ],
+        country: "Venezuela"
+    },
+
+     
     {
         name: "Paltadash",
         points: 799,
@@ -137,26 +157,6 @@ window.namericaplayers = [
             ""
         ],
         country: "Chile, Los Ríos"
-    },
-
-     
-     {
-        name: "Aless",
-        points: 492,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Every End 82%"
-        ],
-        country: "Venezuela"
     },
      
 ];
