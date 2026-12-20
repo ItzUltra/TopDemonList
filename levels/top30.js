@@ -562,6 +562,36 @@ window.top30levels = [
                 attempts: "681 487",
                 video: "https://www.youtube.com/watch?v=kCDunfE96AE"
             },
+            {
+                player: "Mixasupa",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=I3zDyNtjMl0"
+            },
+            {
+                player: "ItzDexii",
+                completion: "100%",
+                attempts: "44K",
+                video: "https://www.youtube.com/watch?v=q64tORoky2I"
+            },
+            {
+                player: "XBelugaX",
+                completion: "100%",
+                attempts: "210K",
+                video: "https://www.youtube.com/watch?v=q4b4m5A7_vA"
+            },
+             {
+                player: "Luciid",
+                completion: "100%",
+                attempts: "316K",
+                video: "https://www.youtube.com/watch?v=mDGJPu1pAS4"
+            },
+            {
+                player: "UNCLEBODGAN",
+                completion: "100%",
+                attempts: "N/A",
+                video: "-"
+            },
         ]
     },
     
