@@ -19,6 +19,26 @@ window.koreanplayers = [
         country: "South Korea, ChungCheongnam-do"
     },
 
+
+    {
+        name: "Seturan",
+        points: 1100,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
+
     
     {
         name: "Yunhr",
@@ -89,26 +109,6 @@ window.koreanplayers = [
         ],
         extendedList: [
             ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "South Korea"
-    },
-
-   
-    {
-        name: "Seturan",
-        points: 600,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Every End"
         ],
         verifiedLevels: [
             ""
