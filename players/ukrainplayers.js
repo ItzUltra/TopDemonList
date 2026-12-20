@@ -58,5 +58,25 @@
         country: "Ukraine, Kyiv"
     },
   
+
+   {
+        name: "ItzDexii",
+        points: 520,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine"
+    },
+
   
 ];
