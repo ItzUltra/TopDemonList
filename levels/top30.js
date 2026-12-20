@@ -430,5 +430,49 @@ window.top30levels = [
             }
         ]
     },
+
+
+    {
+        name: "Silent Clubstep",
+        image: "images/silentclubstep.jpg",
+        creators: "TheRealSailent",
+           imageCreator: "Denni",
+        points: 500,
+        verifier: "Paqoe",
+        id: "4125776",
+        length: "1m 27s",
+        objects: "10906",
+        song: "DJ Nate-Clubstep",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=GR4OMkS3SN8",
+        showcase: "https://www.youtube.com/watch?v=5jy6yR9_9e8&list=RD5jy6yR9_9e8&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: [
+            {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "22 199",
+                video: "https://www.youtube.com/watch?v=57aQ3EmSqQ4"
+            },
+                      {
+                player: "Doggie",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=h9XRy_oAMks"
+            },
+                        {
+                player: "Trick",
+                completion: "100%",
+                attempts: "80-90K",
+                video: "https://www.youtube.com/watch?v=uO2ISQnXm4Q"
+            },
+                      {
+                player: "Seturan",
+                completion: "100%",
+                attempts: "152 699",
+                video: "https://www.youtube.com/watch?v=z7OUaFod8Fo"
+            },
+        ]
+    },
     
 ];
