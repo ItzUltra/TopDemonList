@@ -20,6 +20,26 @@
     },
 
 
+   {
+        name: "Whfyre",
+        points: 1280,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine, Rivne Oblast"
+    },
+
+  
   {
         name: "ItzDexii",
         points: 1020,
@@ -37,26 +57,6 @@
             ""
         ],
         country: "Ukraine"
-    },
-
-  
-  {
-        name: "Whfyre",
-        points: 780,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Ukraine, Rivne Oblast"
     },
 
   
