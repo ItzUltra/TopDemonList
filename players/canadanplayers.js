@@ -21,6 +21,26 @@ window.canadanplayers = [
   
 
     {
+        name: "Juls",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada"
+    },
+
+    
+    {
         name: "Brian Cheese",
         points: 452,
         hardest: "",
