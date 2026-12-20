@@ -319,5 +319,25 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+     {
+        name: "Quilinz",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
