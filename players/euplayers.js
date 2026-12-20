@@ -280,6 +280,25 @@ window.euplayers = [
     },
 
 
+    {
+        name: "zVision",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "unknown"
+    },
+
     
     {
         name: "Skylar",
