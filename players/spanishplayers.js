@@ -21,6 +21,26 @@ window.spanishplayers = [
 
 
      {
+        name: "XBelugaX",
+        points: 1162,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 77%"
+        ],
+        country: "Spain, Andalucia"
+    },
+
+     
+     {
         name: "Adri420",
         points: 1108,
         hardest: "Silent Clubstep",
@@ -99,26 +119,6 @@ window.spanishplayers = [
         country: "Spain, Cataluna"
     },
   
-
-    {
-        name: "XBelugaX",
-        points: 662,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Tidal Wave 77%"
-        ],
-        country: "Spain, Andalucia"
-    },
-
 
      {
         name: "Wity",
