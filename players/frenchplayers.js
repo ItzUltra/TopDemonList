@@ -58,5 +58,25 @@ window.frenchplayers = [
         ],
         country: "France, Provence Alpes Cote d'Azur"
     },
+
+
+     {
+        name: "Litoks",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "France, Occitaine"
+    },
     
 ];
