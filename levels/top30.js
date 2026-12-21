@@ -659,6 +659,36 @@ window.top30levels = [
                 attempts: "67 228",
                 video: "https://www.youtube.com/watch?v=hJhXMU7Y8Qc"
             },
+             {
+                player: "Zephronox",
+                completion: "100%",
+                attempts: "120 687",
+                video: "https://www.youtube.com/watch?v=tF1D9kAx3HE"
+            },
+             {
+                player: "Flashleang",
+                completion: "100%",
+                attempts: "172 808",
+                video: "https://www.youtube.com/watch?v=uVCSc-mOs2k"
+            },
+            {
+                player: "ChopBlox",
+                completion: "100%",
+                attempts: "61 168",
+                video: "https://www.youtube.com/watch?v=YM3S4PMTkS4"
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=XCcSLQofxvM"
+            },
+             {
+                player: "Eksdulgation",
+                completion: "100%",
+                attempts: "46 207",
+                video: "https://www.youtube.com/watch?v=vCOrWkHXank"
+            },
         ]
     },
     
