@@ -39,6 +39,26 @@ window.canadanplayers = [
         country: "Canada"
     },
 
+
+    {
+        name: "Zephronox",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Ontario"
+    },
+
     
     {
         name: "Brian Cheese",
