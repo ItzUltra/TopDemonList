@@ -310,7 +310,14 @@ window.top30levels = [
         verification: "https://www.youtube.com/watch?v=YxtFAQtLYQY",
         showcase: "https://www.youtube.com/watch?v=VII3FnpoykY&list=RDVII3FnpoykY&start_radio=1",
         minimumAcceptance: "66%",
-        completions: []
+        completions: [
+            {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "6-7K (WR)",
+                video: "https://www.youtube.com/watch?v=yK4NBjY3cug"
+            }
+        ]
     },
 
 
