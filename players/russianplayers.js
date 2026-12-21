@@ -339,5 +339,25 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+    {
+        name: "Eksdulgation",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
