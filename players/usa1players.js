@@ -200,6 +200,26 @@ window.usa1Players = [
         country: "USA, Illinois"
     },
 
+
+    {
+        name: "hstorm",
+        points: 1100,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
     
     {
         name: "Icanplayz",
@@ -418,26 +438,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New Jersey"
-    },
-
-
-    {
-        name: "hstorm",
-        points: 600,
-        hardest: "Every End",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Every End"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, California"
     },
 
 
@@ -799,6 +799,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, South Carolina"
+    },
+
+
+    {
+        name: "Franklin",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, North Carolina"
     },
 
     
