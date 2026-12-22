@@ -960,6 +960,26 @@ window.usa1Players = [
         ],
         country: "USA, Nevada"
     },
+
+
+     {
+        name: "Dewbbs",
+        points: 355,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 71%"
+        ],
+        country: "USA, Pennsylvania"
+    },
     
 ];
 
