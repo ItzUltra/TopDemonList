@@ -821,6 +821,46 @@ window.usa1Players = [
         country: "USA, North Carolina"
     },
 
+
+    {
+        name: "Devan24",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
+
+     {
+        name: "MPGD610",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, North Carolina"
+    },
+
     
      {
         name: "Wavstar",
