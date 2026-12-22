@@ -260,6 +260,26 @@ window.euplayers = [
     },
 
 
+     {
+        name: "JellyLopi10",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Greece"
+    },
+
+
     {
         name: "zStucc",
         points: 500,
