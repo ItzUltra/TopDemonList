@@ -1,6 +1,26 @@
 window.finishplayers = [
 
     {
+        name: "Kloone",
+        points: 1040,
+        hardest: "KILLSTEALER",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "KILLSTEALER, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            "KILLSTEALER"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Keski-Suomi"
+    },
+
+    
+    {
         name: "GGonop",
         points: 840,
         hardest: "Labyrinth",
@@ -57,26 +77,6 @@ window.finishplayers = [
             "Amethyst 28-100%"
         ],
         country: "Finland"
-    },
-  
-
-    {
-        name: "Kloone",
-        points: 540,
-        hardest: "KILLSTEALER",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "KILLSTEALER"
-        ],
-        verifiedLevels: [
-            "KILLSTEALER"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Finland, Keski-Suomi"
     },
 
 
