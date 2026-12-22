@@ -899,6 +899,30 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=yHckQ34wGhQ"
             },
+            {
+                player: "Eplesmak33",
+                completion: "72%",
+                attempts: "60K",
+                video: "https://www.youtube.com/watch?v=PzMNFZY26m8"
+            },
+             {
+                player: "Dewbbs",
+                completion: "71%",
+                attempts: "116K",
+                video: "https://www.youtube.com/watch?v=ZgXFWc4E35c"
+            },
+            {
+                player: "Zaro",
+                completion: "71%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=tFBvEwAV4Xc"
+            },
+             {
+                player: "Ioi890",
+                completion: "71%",
+                attempts: "179468",
+                video: "https://www.youtube.com/watch?v=D8nbCAuIxp0"
+            },
         ]
     },
     
