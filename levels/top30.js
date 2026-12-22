@@ -863,6 +863,24 @@ window.top30levels = [
                 attempts: "671K",
                 video: "https://www.youtube.com/watch?v=g9WIOIhLE78"
             },
+             {
+                player: "Chiikawa",
+                completion: "78%",
+                attempts: "90K",
+                video: "https://www.youtube.com/watch?v=6HHUd7QUwms"
+            },
+            {
+                player: "zThunder",
+                completion: "76%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ENBsx4tl5A8"
+            },
+            {
+                player: "Sameh",
+                completion: "76%",
+                attempts: "235K",
+                video: "https://www.youtube.com/watch?v=Y9MdNShXk6U"
+            },
         ]
     },
     
