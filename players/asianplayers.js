@@ -141,6 +141,26 @@ window.asianplayers = [
     },
 
 
+    {
+        name: "Kirce",
+        points: 480,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Uzbekistan"
+    },
+
+    
      {
         name: "Sameh",
         points: 380,
