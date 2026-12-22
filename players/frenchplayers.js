@@ -78,5 +78,45 @@ window.frenchplayers = [
         ],
         country: "France, Occitaine"
     },
+
+
+     {
+        name: "zThunder",
+        points: 380,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 76%"
+        ],
+        country: "France, Hauts-de France"
+    },
+
+
+     {
+        name: "Ioi890",
+        points: 355,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 71%"
+        ],
+        country: "France, Ile-de France"
+    },
     
 ];
