@@ -100,6 +100,26 @@ window.asianplayers = [
         country: "Japan"
     },
 
+
+    {
+        name: "Abb2k",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Israel"
+    },
+
     
     {
         name: "Alice Margatroid",
