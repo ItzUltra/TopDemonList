@@ -420,6 +420,26 @@ window.euplayers = [
     },
 
 
+     {
+        name: "Serpentical",
+        points: 480,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Hungary, Békés"
+    },
+
+    
     {
         name: "Chiikawa",
         points: 390,
