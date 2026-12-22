@@ -218,5 +218,25 @@ window.koreanplayers = [
         ],
         country: "South Korea"
     },
+
+
+     {
+        name: "Rediio",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeongsangbuk-do"
+    },
     
 ];
