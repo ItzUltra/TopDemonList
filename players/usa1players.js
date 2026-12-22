@@ -142,6 +142,26 @@ window.usa1Players = [
 
 
     {
+        name: "cc478",
+        points: 1200,
+        hardest: "USKC",
+        mainList: [
+            "USKC"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Virgina"
+    },
+
+    
+    {
         name: "Turtle",
         points: 1136,
         hardest: "Silent Clubstep",
@@ -298,26 +318,6 @@ window.usa1Players = [
             "Grief 29-100%"
         ],
         country: "USA, Florida"
-    },
-
-
-    {
-        name: "cc478",
-        points: 700,
-        hardest: "USKC",
-        mainList: [
-            "USKC"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Virgina"
     },
 
     
@@ -762,6 +762,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "Carv",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Florida"
+    },
+
+    
     {
         name: "Songfilehub",
         points: 500,
