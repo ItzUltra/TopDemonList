@@ -861,6 +861,46 @@ window.usa1Players = [
         country: "USA, North Carolina"
     },
 
+
+    {
+        name: "Kiwi",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Maryland"
+    },
+
+
+    {
+        name: "Ennea",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Ohio"
+    },
+
     
      {
         name: "Wavstar",
