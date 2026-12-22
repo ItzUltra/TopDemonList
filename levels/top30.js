@@ -881,6 +881,24 @@ window.top30levels = [
                 attempts: "235K",
                 video: "https://www.youtube.com/watch?v=Y9MdNShXk6U"
             },
+             {
+                player: "Parker",
+                completion: "72%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=lwYoUZVf2K8"
+            },
+             {
+                player: "Siwu",
+                completion: "72%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=6DZTMN8HSvE"
+            },
+             {
+                player: "Withet",
+                completion: "72%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=yHckQ34wGhQ"
+            },
         ]
     },
     
