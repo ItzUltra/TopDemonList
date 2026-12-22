@@ -120,6 +120,26 @@ window.asianplayers = [
         country: "Israel"
     },
 
+
+    {
+        name: "Eternalluna",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "China"
+    },
+
     
     {
         name: "Alice Margatroid",
