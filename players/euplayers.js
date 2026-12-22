@@ -419,6 +419,66 @@ window.euplayers = [
         country: "Norway"
     },
 
+
+    {
+        name: "Chiikawa",
+        points: 390,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 78%"
+        ],
+        country: "Serbia"
+    },
+
+
+    {
+        name: "Eplesmak33",
+        points: 360,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 72%"
+        ],
+        country: "Norway"
+    },
+
+
+     {
+        name: "Zaro",
+        points: 355,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 71%"
+        ],
+        country: "Romania"
+    },
+
     
     {
         name: "Jacob",
