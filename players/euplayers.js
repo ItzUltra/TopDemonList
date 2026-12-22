@@ -240,6 +240,46 @@ window.euplayers = [
     },
 
 
+     {
+        name: "Kosh",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Georgia"
+    },
+
+
+    {
+        name: "zStucc",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Italy"
+    },
+
+    
     {
         name: "Mixasupa",
         points: 500,
