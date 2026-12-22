@@ -828,6 +828,12 @@ window.top30levels = [
                 video: "https://www.youtube.com/watch?v=ORV4_4kIxHw"
             },
              {
+                player: "Xalval",
+                completion: "100%",
+                attempts: "21K",
+                video: "https://www.youtube.com/watch?v=33sv6cHiZow"
+            },
+             {
                 player: "Kiwi",
                 completion: "100%",
                 attempts: "294 896",
@@ -838,6 +844,24 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=PdblDJ0BMuo"
+            },
+             {
+                player: "Humptwe",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=1nl_L0n0CxQ"
+            },
+            {
+                player: "Snale Lorde",
+                completion: "100%",
+                attempts: "411K",
+                video: "https://www.youtube.com/watch?v=IzIEPsZgcos"
+            },
+             {
+                player: "KitKat",
+                completion: "100%",
+                attempts: "671K",
+                video: "https://www.youtube.com/watch?v=g9WIOIhLE78"
             },
         ]
     },
