@@ -79,6 +79,26 @@ window.canadanplayers = [
         country: "Canada, British Columbia"
     },
 
+
+     {
+        name: "Cudby",
+        points: 480,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, British Columbia"
+    },
+
     
     {
         name: "Brian Cheese",
