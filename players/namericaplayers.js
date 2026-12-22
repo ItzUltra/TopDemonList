@@ -218,5 +218,25 @@ window.namericaplayers = [
         ],
         country: "Paraguay"
     },
+
+
+     {
+        name: "Muffy",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Argentina"
+    },
      
 ];
