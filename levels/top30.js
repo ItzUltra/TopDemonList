@@ -689,6 +689,36 @@ window.top30levels = [
                 attempts: "46 207",
                 video: "https://www.youtube.com/watch?v=vCOrWkHXank"
             },
+            {
+                player: "Agatha",
+                completion: "100%",
+                attempts: "103K",
+                video: "https://www.youtube.com/watch?v=6k9Ay-ZA2Is"
+            },
+             {
+                player: "Abb2k",
+                completion: "100%",
+                attempts: "325 823",
+                video: "https://www.youtube.com/watch?v=QKhD-qdOIj4"
+            },
+            {
+                player: "Cc478",
+                completion: "100%",
+                attempts: "135K",
+                video: "https://www.youtube.com/watch?v=kirBhk7FMXg"
+            },
+             {
+                player: "Humblegoat216",
+                completion: "100%",
+                attempts: "N/A",
+                video: "-"
+            },
+            {
+                player: "Carv",
+                completion: "100%",
+                attempts: "80 226",
+                video: "https://www.youtube.com/watch?v=tD6d1cFMDB8"
+            },
         ]
     },
     
