@@ -785,6 +785,30 @@ window.top30levels = [
                 attempts: "64K",
                 video: "https://www.youtube.com/watch?v=JO9JBDiyWxE"
             },
+            {
+                player: "Devan24",
+                completion: "100%",
+                attempts: "60 250",
+                video: "https://www.youtube.com/watch?v=6r7ub088lw4"
+            },
+            {
+                player: "MPGD610",
+                completion: "100%",
+                attempts: "777K",
+                video: "https://www.youtube.com/watch?v=2wG8YyHymnw"
+            },
+             {
+                player: "Cryostazz",
+                completion: "100%",
+                attempts: "43K",
+                video: "https://www.youtube.com/watch?v=_JbsJz8o4GY"
+            },
+            {
+                player: "Muffy",
+                completion: "100%",
+                attempts: "210 404",
+                video: "https://www.youtube.com/watch?v=EpmAoA32DN0"
+            },
         ]
     },
     
