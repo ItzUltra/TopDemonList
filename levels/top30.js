@@ -944,10 +944,28 @@ window.top30levels = [
         minimumAcceptance: "67%",
         completions: [
             {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "35K",
+                video: "https://www.youtube.com/watch?v=5h-auovT1vA"
+            },
+            {
                 player: "Zoink",
                 completion: "100%",
-                attempts: "6-7K (WR)",
-                video: "https://www.youtube.com/watch?v=yK4NBjY3cug"
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=nGQPVIzTvm0"
+            },
+            {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "20 003",
+                video: "https://www.youtube.com/watch?v=Lt042GfcJSo"
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "N/A",
+                video: "-"
             }
         ]
     },
