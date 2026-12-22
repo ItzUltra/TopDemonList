@@ -98,5 +98,45 @@ window.canadanplayers = [
         ],
         country: "Canada, Alberta"
     },
+
+
+     {
+        name: "Parker",
+        points: 360,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 72%"
+        ],
+        country: "Canada"
+    },
+
+
+     {
+        name: "Siwu",
+        points: 360,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 72%"
+        ],
+        country: "Canada, Quebec"
+    },
     
 ];
