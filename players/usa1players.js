@@ -180,6 +180,26 @@ window.usa1Players = [
         country: "USA, Washington"
     },
 
+
+    {
+        name: "Thnnder",
+        points: 1100,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
     
     {
         name: "Icanplayz",
@@ -418,26 +438,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, California"
-    },
-
-
-    {
-        name: "Thnnder",
-        points: 600,
-        hardest: "Every End",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Every End"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Illinois"
     },
 
 
