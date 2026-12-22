@@ -81,7 +81,27 @@ window.russianplayers = [
         country: "Russia"
     },
 
+    
+{
+        name: "Xalval",
+        points: 1360,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
 
+    
      {
         name: "ROZE",
         points: 1200,
@@ -111,25 +131,6 @@ window.russianplayers = [
         ],
         extendedList: [
             "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-    
-    {
-        name: "Xalval",
-        points: 860,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
         ],
         verifiedLevels: [
             ""
