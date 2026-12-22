@@ -198,5 +198,25 @@ window.namericaplayers = [
         ],
         country: "Chile, Araucania"
     },
+
+
+     {
+        name: "Agatha",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Paraguay"
+    },
      
 ];
