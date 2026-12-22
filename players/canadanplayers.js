@@ -59,6 +59,26 @@ window.canadanplayers = [
         country: "Canada, Ontario"
     },
 
+
+     {
+        name: "Donley",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, British Columbia"
+    },
+
     
     {
         name: "Brian Cheese",
