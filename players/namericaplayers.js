@@ -200,6 +200,26 @@ window.namericaplayers = [
     },
 
 
+      {
+        name: "KitKat",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ecuador"
+    },
+
+     
      {
         name: "Agatha",
         points: 500,
