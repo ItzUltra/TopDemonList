@@ -941,6 +941,26 @@ window.usa1Players = [
         country: "USA, Virgina"
     },
 
+
+    {
+        name: "Sharkified",
+        points: 480,
+        hardest: "penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "penumbral"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Minnesota"
+    },
+
     
      {
         name: "Wavstar",
