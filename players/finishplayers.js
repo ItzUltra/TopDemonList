@@ -78,5 +78,25 @@ window.finishplayers = [
         ],
         country: "Finland, Keski-Suomi"
     },
+
+
+     {
+        name: "Sanni",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Pirkanmaa"
+    },
     
 ];
