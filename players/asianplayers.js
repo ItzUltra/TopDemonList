@@ -140,6 +140,26 @@ window.asianplayers = [
         country: "China"
     },
 
+
+     {
+        name: "Sameh",
+        points: 380,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 76%"
+        ],
+        country: "Yemen"
+    },
+
     
     {
         name: "Alice Margatroid",
