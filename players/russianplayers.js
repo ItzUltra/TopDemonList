@@ -82,13 +82,13 @@ window.russianplayers = [
     
 {
         name: "Xalval",
-        points: 1360,
+        points: 1860,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
         ],
         extendedList: [
-            "Silent Clubstep"
+            "Silent Clubstep, Penumbral"
         ],
         verifiedLevels: [
             ""
