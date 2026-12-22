@@ -2,13 +2,13 @@ window.frenchplayers = [
 
     {
         name: "Cryostazz",
-        points: 1536,
+        points: 2036,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
         ],
         extendedList: [
-            ""
+            "Silent Clubstep"
         ],
         verifiedLevels: [
             ""
