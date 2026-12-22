@@ -901,6 +901,46 @@ window.usa1Players = [
         country: "USA, Ohio"
     },
 
+
+    {
+        name: "Humptwe",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA"
+    },
+
+
+     {
+        name: "Snale Lorde",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Virgina"
+    },
+
     
      {
         name: "Wavstar",
