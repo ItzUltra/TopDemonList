@@ -42,13 +42,13 @@ window.russianplayers = [
     
     {
         name: "Vorten",
-        points: 2160,
+        points: 2640,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
-            ""
+            "Penumbral"
         ],
         verifiedLevels: [
             ""
@@ -62,13 +62,13 @@ window.russianplayers = [
     
     {
         name: "Nickname",
-        points: 2100,
+        points: 2580,
         hardest: "Green Bullet",
         mainList: [
             "Green Bullet, The Bloop"
         ],
         extendedList: [
-            "Asley Wave Trials"
+            "Asley Wave Trials, Penumbral"
         ],
         verifiedLevels: [
             "Green Bullet"
