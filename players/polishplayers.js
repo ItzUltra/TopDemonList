@@ -118,5 +118,25 @@ window.polishplayers = [
         ],
         country: "Poland"
     },
+
+
+     {
+        name: "Withet",
+        points: 360,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 72%"
+        ],
+        country: "Poland, Wojewodztwo Mazowieckie"
+    },
     
 ];
