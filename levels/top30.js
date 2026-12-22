@@ -809,6 +809,36 @@ window.top30levels = [
                 attempts: "210 404",
                 video: "https://www.youtube.com/watch?v=EpmAoA32DN0"
             },
+            {
+                player: "Eternalluna",
+                completion: "100%",
+                attempts: "92 268",
+                video: "https://www.youtube.com/watch?v=FBH5TJZfLb4"
+            },
+            {
+                player: "JellyLopi10",
+                completion: "100%",
+                attempts: "76 476",
+                video: "https://www.youtube.com/watch?v=30Gw6PK_-Ok"
+            },
+            {
+                player: "Kloone",
+                completion: "100%",
+                attempts: "28 770",
+                video: "https://www.youtube.com/watch?v=ORV4_4kIxHw"
+            },
+             {
+                player: "Kiwi",
+                completion: "100%",
+                attempts: "294 896",
+                video: "https://www.youtube.com/watch?v=ZCUejaNReYw"
+            },
+            {
+                player: "Ennea",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=PdblDJ0BMuo"
+            },
         ]
     },
     
