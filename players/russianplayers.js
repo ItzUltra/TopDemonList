@@ -1,6 +1,4 @@
 window.russianplayers = [
-
-    
     
     {
         name: "A6",
@@ -24,16 +22,16 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 2280,
+        points: 2760,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
         ],
         extendedList: [
-            "Every End"
+            "Every End, Penumbral"
         ],
         verifiedLevels: [
-            ""
+            "Penumbral"
         ],
         progress: [
             ""
