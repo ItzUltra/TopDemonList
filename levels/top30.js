@@ -966,7 +966,37 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "-"
-            }
+            },
+            {
+                player: "Vorten",
+                completion: "100%",
+                attempts: "29 005",
+                video: "https://www.youtube.com/watch?v=I_U97um7rF4"
+            },
+             {
+                player: "Sharkified",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Bp_d_yXHSIY"
+            },
+             {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "20K (WR)",
+                video: "https://www.youtube.com/watch?v=NVNWFisysQE"
+            },
+            {
+                player: "Kirce",
+                completion: "100%",
+                attempts: "45K",
+                video: "https://www.youtube.com/watch?v=r56s-QJBam4"
+            },
+             {
+                player: "Nickname",
+                completion: "100%",
+                attempts: "20 791",
+                video: "https://www.youtube.com/watch?v=4Wyfx180o3k"
+            },
         ]
     },
     
