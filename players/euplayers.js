@@ -279,6 +279,26 @@ window.euplayers = [
         country: "Italy"
     },
 
+
+    {
+        name: "Breakcore",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Estonia"
+    },
+
     
     {
         name: "Mixasupa",
