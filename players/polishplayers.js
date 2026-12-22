@@ -98,5 +98,25 @@ window.polishplayers = [
         ],
         country: "Poland, Wojewodztwo Lodzkie"
     },
-  
+
+
+     {
+        name: "Pxlish",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland"
+    },
+    
 ];
