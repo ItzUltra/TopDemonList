@@ -279,6 +279,26 @@ window.euplayers = [
         country: "Albania"
     },
 
+
+    {
+        name: "Humblegoat216",
+        points: 500,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Sweden"
+    },
+
     
     {
         name: "Kaza",
