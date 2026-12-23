@@ -1,8 +1,28 @@
 window.usa2Players = [
 
     {
-        name: "Vsce",
-        points: 900,
+        name: "Sharkified",
+        points: 480,
+        hardest: "penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "penumbral"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Minnesota"
+    },
+
+    
+     {
+        name: "Wavstar",
+        points: 446,
         hardest: "",
         mainList: [
             ""
@@ -14,9 +34,29 @@ window.usa2Players = [
             ""
         ],
         progress: [
-            "Flamewall 98%"
+            "Ashley Wave Trials 77%"
         ],
-        country: "Mexico"
+        country: "USA, Nevada"
+    },
+
+
+     {
+        name: "Dewbbs",
+        points: 355,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 71%"
+        ],
+        country: "USA, Pennsylvania"
     },
   
     
