@@ -63,10 +63,10 @@ window.usa1Players = [
 
     {
         name: "Netermind",
-        points: 2516,
+        points: 3216,
         hardest: "Tidal Wave",
         mainList: [
-            "Tidal Wave"
+            "Tidal Wave, Antarctic Lights"
         ],
         extendedList: [
             "Silent Clubstep, Penumbral"
