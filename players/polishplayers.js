@@ -39,16 +39,16 @@ window.polishplayers = [
         country: "Poland"
     },
 
-    
-{
-         name: "Seregiusz",
-        points: 720,
+
+    {
+         name: "Lua",
+        points: 1180,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Processing"
         ],
         extendedList: [
-            ""
+            "Ultra paracosm"
         ],
         verifiedLevels: [
             ""
@@ -60,8 +60,8 @@ window.polishplayers = [
     },
 
     
-     {
-         name: "Lua",
+{
+         name: "Seregiusz",
         points: 720,
         hardest: "Quanteuse Processing",
         mainList: [
@@ -119,7 +119,7 @@ window.polishplayers = [
         country: "Poland"
     },
 
-
+    
      {
         name: "Withet",
         points: 360,
