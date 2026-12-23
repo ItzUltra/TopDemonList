@@ -1119,6 +1119,36 @@ window.top30levels = [
                 attempts: "24K",
                 video: "https://www.youtube.com/watch?v=a8dMZWL8FVg"
             },
+            {
+                player: "Pizi",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=56iTfy3l1ug"
+            },
+             {
+                player: "Deforklift",
+                completion: "100%",
+                attempts: "4315 (WR)",
+                video: "https://www.youtube.com/watch?v=kXjU4WYz2lo"
+            },
+            {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=QIpATFLn6u8"
+            },
+            {
+                player: "ProudGiraffe",
+                completion: "100%",
+                attempts: "12 783",
+                video: "https://www.youtube.com/watch?v=adAkUJHOFFU"
+            },
+             {
+                player: "Sharkified",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=2D2T8G9uMLM"
+            },
         ]
     },
     
