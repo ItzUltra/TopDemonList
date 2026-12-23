@@ -22,13 +22,13 @@ window.frenchplayers = [
     
     {
         name: "Niwox",
-        points: 1280,
+        points: 1740,
         hardest: "Silent Clubstep",
         mainList: [
             ""
         ],
         extendedList: [
-            "Silent Clubstep"
+            "Silent Clubstep, Ultra Paracosm"
         ],
         verifiedLevels: [
             ""
