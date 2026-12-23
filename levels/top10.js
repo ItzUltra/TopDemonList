@@ -342,9 +342,9 @@ window.top10levels = [
             },
             {
                 player: "Cryostazz",
-                completion: "86%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=mmadCtOHSNU"
+                completion: "100%",
+                attempts: "53 254",
+                video: "https://www.youtube.com/watch?v=MouahMqStTk"
             },
             {
                 player: "SerVax",
