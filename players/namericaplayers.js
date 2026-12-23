@@ -258,5 +258,25 @@ window.namericaplayers = [
         ],
         country: "Argentina"
     },
+
+
+     {
+        name: "Pizi",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Region Metropolitana de Santiago"
+    },
      
 ];
