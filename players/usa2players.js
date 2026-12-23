@@ -19,6 +19,26 @@ window.usa2Players = [
         country: "USA, Minnesota"
     },
 
+
+     {
+        name: "Tired",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
     
      {
         name: "Wavstar",
