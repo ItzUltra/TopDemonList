@@ -222,6 +222,26 @@ window.usa1Players = [
 
 
     {
+        name: "ProudGriraffe",
+        points: 1040,
+        hardest: "Ashley Wave Trials",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Texas"
+    },
+
+    
+    {
         name: "Sharkified",
         points: 940,
         hardest: "Penumbral",
@@ -538,26 +558,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Washington"
-    },
-
-
-    {
-        name: "ProudGriraffe",
-        points: 580,
-        hardest: "Ashley Wave Trials",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ashley Wave Trials"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Texas"
     },
 
 
