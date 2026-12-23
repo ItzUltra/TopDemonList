@@ -1047,5 +1047,49 @@ window.top30levels = [
             },
         ]
     },
+
+
+    {
+        name: "Ultra Paracosm",
+        image: "images/ultraparacosm.jpg",
+        creators: "Declanlc,Renn241",
+           imageCreator: "GuillExprex52",
+        points: 460,
+        verifier: "Wity",
+        id: "138704906",
+        length: "1m 11s",
+        objects: "69416",
+        song: "Rukkus-TruthOrDare featJr",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=4V24spYQWuE",
+        showcase: "https://www.youtube.com/watch?v=EkkDGsPklCs&list=RDEkkDGsPklCs&start_radio=1",
+        minimumAcceptance: "63%",
+        completions: [
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=d1E18EjxZoo"
+            },
+            {
+                player: "Axinity",
+                completion: "100%",
+                attempts: "29 394",
+                video: "https://www.youtube.com/watch?v=KI-OaWpAthQ"
+            },
+             {
+                player: "LAMINGTON",
+                completion: "100%",
+                attempts: "18 103 (WR)",
+                video: "https://www.youtube.com/watch?v=vmNGRkBlrlo"
+            },
+             {
+                player: "Clubflocked",
+                completion: "100%",
+                attempts: "106K",
+                video: "https://www.youtube.com/watch?v=CpiNPLsZDE8"
+            }
+        ]
+    },
     
 ];
