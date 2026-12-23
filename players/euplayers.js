@@ -1,6 +1,26 @@
 window.euplayers = [
 
     {
+        name: "Axinity",
+        points: 1840,
+        hardest: "Antarctic Lights",
+        mainList: [
+            "Antarctic Lights"
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            "Antarctic Lights"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Denmark"
+    },
+
+    
+    {
         name: "SpaceRS",
         points: 1569,
         hardest: "Nullscapes",
@@ -77,26 +97,6 @@ window.euplayers = [
             ""
         ],
         country: "Italy, Lazio"
-    },
-
-
-    {
-        name: "Axinity",
-        points: 800,
-        hardest: "Antarctic Lights",
-        mainList: [
-            "Antarctic Lights"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            "Antarctic Lights"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Denmark"
     },
 
 
