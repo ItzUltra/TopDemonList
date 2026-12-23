@@ -1100,7 +1100,7 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "39 136",
                 video: "https://www.youtube.com/watch?v=bCG6pUFx-Gs"
-            }
+            },
             {
                 player: "Tired",
                 completion: "100%",
