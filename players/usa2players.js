@@ -41,6 +41,66 @@ window.usa2Players = [
 
 
      {
+        name: "PixelGqmer",
+        points: 446,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Penumbral 93%"
+        ],
+        country: "USA, North Carolina"
+    },
+
+
+    {
+        name: "Pohgii",
+        points: 408,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Penumbral 85%"
+        ],
+        country: "USA, Tennessee"
+    },
+
+
+     {
+        name: "Unwill",
+        points: 388,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Penumbral 81%"
+        ],
+        country: "USA, North Carolina"
+    },
+
+    
+     {
         name: "Dewbbs",
         points: 355,
         hardest: "",
