@@ -58,5 +58,25 @@ window.germanplayers = [
         ],
         country: "Germany, Niedersaschen"
     },
+
+
+     {
+        name: "Ztx",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Bayern"
+    },
     
 ];
