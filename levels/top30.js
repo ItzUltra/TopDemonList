@@ -1149,6 +1149,30 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=2D2T8G9uMLM"
             },
+            {
+                player: "DNM121",
+                completion: "100%",
+                attempts: "47 724",
+                video: "https://www.youtube.com/watch?v=nogaOKyKqXc"
+            },
+             {
+                player: "DNM121",
+                completion: "100%",
+                attempts: "47 724",
+                video: "https://www.youtube.com/watch?v=nogaOKyKqXc"
+            },
+            {
+                player: "Whiteoff",
+                completion: "100%",
+                attempts: "22K",
+                video: "https://www.youtube.com/watch?v=Q7auM9Bsqd4"
+            },
+             {
+                player: "Niwox",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Zcn2XS9ViG0"
+            },
         ]
     },
     
