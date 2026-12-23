@@ -238,5 +238,25 @@ window.koreanplayers = [
         ],
         country: "South Korea, Gyeongsangbuk-do"
     },
+
+
+    {
+        name: "DNM121",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Seoul"
+    },
     
 ];
