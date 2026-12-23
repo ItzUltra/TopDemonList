@@ -81,6 +81,26 @@ window.spanishplayers = [
 
 
      {
+        name: "Wity",
+        points: 839,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Subsuming Vortex 73%"
+        ],
+        country: "Spain, Anadlucia"
+    },
+
+     
+     {
         name: "Eastshark",
         points: 740,
         hardest: "BOOBAWAMBA",
@@ -119,24 +139,5 @@ window.spanishplayers = [
         country: "Spain, Cataluna"
     },
   
-
-     {
-        name: "Wity",
-        points: 379,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Subsuming Vortex 73%"
-        ],
-        country: "Spain, Anadlucia"
-    },
      
 ];
