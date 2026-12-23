@@ -20,6 +20,26 @@ window.oceaniaplayers = [
     },
   
 
+     {
+        name: "LAMINGTON",
+        points: 980,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex, Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Australia, Western Australia"
+    },
+
+    
     {
         name: "Berth",
         points: 860,
@@ -57,26 +77,6 @@ window.oceaniaplayers = [
             ""
         ],
         country: "Australia, New South Wales"
-    },
-
-
-      {
-        name: "LAMINGTON",
-        points: 520,
-        hardest: "Subsuming Vortex",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Subsuming Vortex"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Australia, Western Australia"
     },
     
 ];
