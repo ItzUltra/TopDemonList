@@ -220,6 +220,26 @@ window.usa1Players = [
         country: "USA, California"
     },
 
+
+    {
+        name: "Sharkified",
+        points: 940,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral, Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Minnesota"
+    },
+
     
     {
         name: "Icanplayz",
@@ -940,7 +960,6 @@ window.usa1Players = [
         ],
         country: "USA, Virgina"
     },
-
     
 ];
 
