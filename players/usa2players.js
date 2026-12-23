@@ -1,25 +1,5 @@
 window.usa2Players = [
 
-    {
-        name: "Sharkified",
-        points: 480,
-        hardest: "penumbral",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "penumbral"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Minnesota"
-    },
-
-
      {
         name: "Tired",
         points: 460,
@@ -37,6 +17,26 @@ window.usa2Players = [
             ""
         ],
         country: "USA, Illinois"
+    },
+
+
+     {
+        name: "Deforklift",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Kentucky"
     },
 
     
