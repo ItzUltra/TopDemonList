@@ -1027,6 +1027,24 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=fD09QpTVhY8"
             },
+            {
+                player: "PixelGqmer",
+                completion: "93%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=XjSbbtGCmb4"
+            },
+             {
+                player: "Pohgii",
+                completion: "85%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=XjSbbtGCmb4"
+            },
+             {
+                player: "Unwill",
+                completion: "81%",
+                attempts: "21K",
+                video: "https://www.youtube.com/watch?v=tYb9CqYOa18"
+            },
         ]
     },
     
