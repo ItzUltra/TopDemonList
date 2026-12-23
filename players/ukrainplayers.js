@@ -39,6 +39,26 @@
         country: "Ukraine, Rivne Oblast"
     },
 
+
+   {
+        name: "Clubflocked",
+        points: 1221,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking space II 81%"
+        ],
+        country: "Ukraine, Kyiv"
+    },
+
   
   {
         name: "ItzDexii",
@@ -57,26 +77,6 @@
             ""
         ],
         country: "Ukraine"
-    },
-
-  
-    {
-        name: "Clubflocked",
-        points: 761,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking space II 81%"
-        ],
-        country: "Ukraine, Kyiv"
     },
 
   
