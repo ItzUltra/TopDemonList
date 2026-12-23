@@ -358,5 +358,25 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+    {
+        name: "Ffzer",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
