@@ -2,10 +2,10 @@ window.frenchplayers = [
 
     {
         name: "Cryostazz",
-        points: 2036,
-        hardest: "Nullscapes",
+        points: 2160,
+        hardest: "Green Bullet",
         mainList: [
-            "Nullscapes"
+            "Nullscapes, Green Bullet"
         ],
         extendedList: [
             "Silent Clubstep"
@@ -14,7 +14,7 @@ window.frenchplayers = [
             ""
         ],
         progress: [
-            "Green Bullet 86%"
+            ""
         ],
         country: "France, Grand Est"
     },
