@@ -278,5 +278,25 @@ window.namericaplayers = [
         ],
         country: "Germany, Region Metropolitana de Santiago"
     },
+
+
+     {
+        name: "Whiteoff",
+        points: 460,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Brasil, Paraná"
+    },
      
 ];
