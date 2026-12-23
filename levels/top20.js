@@ -29,6 +29,12 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=SUIX3wDdBGA"
+            },
+              {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "26K",
+                video: "https://www.youtube.com/watch?v=iqfz7cvaFv0"
             }
         ]
     },
