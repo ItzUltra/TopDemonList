@@ -2,7 +2,7 @@ window.euplayers = [
 
     {
         name: "Axinity",
-        points: 1840,
+        points: 1800,
         hardest: "Antarctic Lights",
         mainList: [
             "Antarctic Lights"
@@ -62,7 +62,7 @@ window.euplayers = [
 
      {
         name: "Hover",
-        points: 1280,
+        points: 1260,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -162,7 +162,7 @@ window.euplayers = [
 
     {
         name: "Stefan Boss",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -182,7 +182,7 @@ window.euplayers = [
 
     {
         name: "Brumik",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -202,7 +202,7 @@ window.euplayers = [
 
     {
         name: "Yolomodeboom",
-        points: 580,
+        points: 560,
         hardest: "Ashley Wave Trials",
         mainList: [
             ""
@@ -222,7 +222,7 @@ window.euplayers = [
 
     {
         name: "Freksolereal",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -242,7 +242,7 @@ window.euplayers = [
 
      {
         name: "Kosh",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -262,7 +262,7 @@ window.euplayers = [
 
      {
         name: "JellyLopi10",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -282,7 +282,7 @@ window.euplayers = [
 
     {
         name: "zStucc",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -302,7 +302,7 @@ window.euplayers = [
 
     {
         name: "Breakcore",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -322,7 +322,7 @@ window.euplayers = [
     
     {
         name: "Mixasupa",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -342,7 +342,7 @@ window.euplayers = [
     
     {
         name: "Diamond",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -362,7 +362,7 @@ window.euplayers = [
 
     {
         name: "Humblegoat216",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -382,7 +382,7 @@ window.euplayers = [
     
     {
         name: "Kaza",
-        points: 498,
+        points: 481,
         hardest: "",
         mainList: [
             ""
@@ -402,7 +402,7 @@ window.euplayers = [
     
      {
         name: "Laban",
-        points: 492,
+        points: 477,
         hardest: "",
         mainList: [
             ""
@@ -422,7 +422,7 @@ window.euplayers = [
 
      {
         name: "Serpentical",
-        points: 480,
+        points: 460,
         hardest: "Penumbral",
         mainList: [
             ""
@@ -442,7 +442,7 @@ window.euplayers = [
     
     {
         name: "Chiikawa",
-        points: 390,
+        points: 374,
         hardest: "",
         mainList: [
             ""
@@ -462,7 +462,7 @@ window.euplayers = [
 
     {
         name: "Eplesmak33",
-        points: 360,
+        points: 345,
         hardest: "",
         mainList: [
             ""
@@ -482,7 +482,7 @@ window.euplayers = [
 
      {
         name: "Zaro",
-        points: 355,
+        points: 340,
         hardest: "",
         mainList: [
             ""
@@ -522,7 +522,7 @@ window.euplayers = [
 
     {
         name: "zVision",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -562,7 +562,7 @@ window.euplayers = [
 
     {
         name: "Plepbep60",
-        points: 426,
+        points: 411,
         hardest: "",
         mainList: [
             ""
