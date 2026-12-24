@@ -42,7 +42,7 @@ window.ukplayers = [
 
     {
         name: "Nebula",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -62,7 +62,7 @@ window.ukplayers = [
 
     {
         name: "Moldonia",
-        points: 594,
+        points: 574,
         hardest: "",
         mainList: [
             ""
@@ -101,7 +101,7 @@ window.ukplayers = [
 
      {
         name: "Cymmas",
-        points: 522,
+        points: 504,
         hardest: "",
         mainList: [
             ""
@@ -121,7 +121,7 @@ window.ukplayers = [
 
     {
         name: "Cursed",
-        points: 520,
+        points: 500,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
