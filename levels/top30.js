@@ -1197,5 +1197,33 @@ window.top30levels = [
             },
         ]
     },
-    
+
+
+     {
+        name: "Andromeda",
+        image: "images/andromeda.jpg",
+        creators: "Insxne97",
+          imageCreator: "Woidzero",
+        points: 420,
+        verifier: "Taiago",
+        id: "114283297",
+        length: "1m 15s",
+        objects: "179343",
+        song: "WaterLink-Omnipresent (AIM 2023)",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=mk3TDemdkC0",
+        showcase: "https://www.youtube.com/watch?v=fFtQxxepyDo&list=RDfFtQxxepyDo&start_radio=1",
+        minimumAcceptance: "70%",
+        completions: [
+
+             {
+                player: "Lanx",
+                completion: "100%",
+                attempts: "38 500",
+                video: "https://www.youtube.com/watch?v=kOnCfTddPi4"
+               
+            }
+        ]
+    },
+
 ];
