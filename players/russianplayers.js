@@ -22,16 +22,36 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 2720,
+        points: 3140,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
         ],
         extendedList: [
-            "Every End, Penumbral"
+            "Every End, Penumbral, Andromeda"
         ],
         verifiedLevels: [
             "Penumbral"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "Nickname",
+        points: 2940,
+        hardest: "Green Bullet",
+        mainList: [
+            "Green Bullet, The Bloop"
+        ],
+        extendedList: [
+            "Asley Wave Trials, Penumbral, Andromeda"
+        ],
+        verifiedLevels: [
+            "Green Bullet"
         ],
         progress: [
             ""
@@ -52,26 +72,6 @@ window.russianplayers = [
         ],
         verifiedLevels: [
             ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-    
-    
-    {
-        name: "Nickname",
-        points: 2520,
-        hardest: "Green Bullet",
-        mainList: [
-            "Green Bullet, The Bloop"
-        ],
-        extendedList: [
-            "Asley Wave Trials, Penumbral"
-        ],
-        verifiedLevels: [
-            "Green Bullet"
         ],
         progress: [
             ""
