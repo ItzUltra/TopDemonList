@@ -2,7 +2,7 @@ window.usa2Players = [
 
      {
         name: "Tired",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
@@ -22,7 +22,7 @@ window.usa2Players = [
 
      {
         name: "Deforklift",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
@@ -42,7 +42,7 @@ window.usa2Players = [
     
      {
         name: "Wavstar",
-        points: 446,
+        points: 431,
         hardest: "",
         mainList: [
             ""
@@ -62,7 +62,7 @@ window.usa2Players = [
 
      {
         name: "PixelGqmer",
-        points: 446,
+        points: 427,
         hardest: "",
         mainList: [
             ""
@@ -82,7 +82,7 @@ window.usa2Players = [
 
     {
         name: "Pohgii",
-        points: 408,
+        points: 391,
         hardest: "",
         mainList: [
             ""
@@ -102,7 +102,7 @@ window.usa2Players = [
 
      {
         name: "Unwill",
-        points: 388,
+        points: 372,
         hardest: "",
         mainList: [
             ""
@@ -122,7 +122,7 @@ window.usa2Players = [
     
      {
         name: "Dewbbs",
-        points: 355,
+        points: 340,
         hardest: "",
         mainList: [
             ""
