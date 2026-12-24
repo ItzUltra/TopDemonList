@@ -2,7 +2,7 @@
 
    {
         name: "Servax",
-        points: 3229,
+        points: 3189,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
@@ -22,7 +22,7 @@
 
    {
         name: "Whfyre",
-        points: 1280,
+        points: 1260,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
@@ -42,7 +42,7 @@
 
    {
         name: "Clubflocked",
-        points: 1221,
+        points: 1201,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
@@ -62,7 +62,7 @@
   
   {
         name: "ItzDexii",
-        points: 1020,
+        points: 980,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
