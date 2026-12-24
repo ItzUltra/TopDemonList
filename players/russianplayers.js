@@ -2,7 +2,7 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 3440,
+        points: 3380,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
@@ -22,7 +22,7 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 2760,
+        points: 2720,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
@@ -42,7 +42,7 @@ window.russianplayers = [
     
     {
         name: "Vorten",
-        points: 2640,
+        points: 2600,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
@@ -62,7 +62,7 @@ window.russianplayers = [
     
     {
         name: "Nickname",
-        points: 2580,
+        points: 2520,
         hardest: "Green Bullet",
         mainList: [
             "Green Bullet, The Bloop"
@@ -82,7 +82,7 @@ window.russianplayers = [
     
 {
         name: "Xalval",
-        points: 1860,
+        points: 1820,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
@@ -102,7 +102,7 @@ window.russianplayers = [
     
      {
         name: "ROZE",
-        points: 1200,
+        points: 1180,
         hardest: "USKC",
         mainList: [
             "USKC"
@@ -122,7 +122,7 @@ window.russianplayers = [
     
      {
         name: "Noname",
-        points: 1160,
+        points: 1140,
         hardest: "OG Sary Never Clear",
         mainList: [
             "Og Sary Never Clear"
@@ -162,13 +162,13 @@ window.russianplayers = [
 
     {
         name: "BONN",
-        points: 620,
+        points: 600,
         hardest: "Herr Machine",
         mainList: [
-            "Herr Machine"
+            ""
         ],
         extendedList: [
-            ""
+            "Herr Machine"
         ],
         verifiedLevels: [
             "Herr Machine"
@@ -182,7 +182,7 @@ window.russianplayers = [
 
 {
         name: "Garbag",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -202,7 +202,7 @@ window.russianplayers = [
 
     {
         name: "Nailed",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -222,7 +222,7 @@ window.russianplayers = [
 
     {
         name: "Forewad",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -242,7 +242,7 @@ window.russianplayers = [
 
     {
         name: "Grief",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -282,7 +282,7 @@ window.russianplayers = [
 
     {
         name: "GreenZz",
-        points: 520,
+        points: 500,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
@@ -302,7 +302,7 @@ window.russianplayers = [
 
     {
         name: "UNCLEBOGDAN",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -322,7 +322,7 @@ window.russianplayers = [
 
      {
         name: "Quilinz",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -342,7 +342,7 @@ window.russianplayers = [
 
     {
         name: "Eksdulgation",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -362,7 +362,7 @@ window.russianplayers = [
 
     {
         name: "Ffzer",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
