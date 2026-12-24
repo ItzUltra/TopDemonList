@@ -2,7 +2,7 @@ window.finishplayers = [
 
     {
         name: "Kloone",
-        points: 1040,
+        points: 1000,
         hardest: "KILLSTEALER",
         mainList: [
             ""
@@ -82,7 +82,7 @@ window.finishplayers = [
 
      {
         name: "Sanni",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
