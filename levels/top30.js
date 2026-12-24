@@ -1240,6 +1240,36 @@ window.top30levels = [
                 attempts: "101 604",
                 video: "https://www.youtube.com/watch?v=DyCMsf2OBR4"  
             },
+             {
+                player: "A6",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=yfXrv702bmU"  
+            },
+             {
+                player: "Hqmy",
+                completion: "100%",
+                attempts: "N/A",
+                video: "-"  
+            },
+            {
+                player: "Jerpa",
+                completion: "100%",
+                attempts: "63 347",
+                video: "https://www.youtube.com/watch?v=yoqY5Rzx9Us"  
+            },
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "14 117 (WR)",
+                video: "https://www.youtube.com/watch?v=hv6-C_2VWI0"  
+            },
+             {
+                player: "VERTOP",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=yc3PcOfPZqo"  
+            },
         ]
     },
 
