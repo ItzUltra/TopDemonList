@@ -479,12 +479,45 @@ window.top20levels = [
     },
 
 
+     {
+        name: "i n j u r y",
+        image: "images/injury.jpg",
+        creators: "Greafer, NineDice",
+          imageCreator: "Mystic",
+        points: 640,
+        verifier: "Doggie",
+        id: "",
+        length: "0m 39s",
+        objects: "",
+        song: "Edward Skeletrix-Injury",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=vV_IzkpM58w",
+        showcase: "https://www.youtube.com/watch?v=DLxq1ahsUyE",
+        minimumAcceptance: "66%",
+        completions: [
+
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "7K",
+                video: "https://www.youtube.com/watch?v=Jrtnbp2x2B4"
+            },
+             {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "42K",
+                video: "https://www.youtube.com/watch?v=o-SefvcFR8Y"
+            }
+        ]
+    },
+
+
     {
         name: "The Bloop",
         image: "images/thebloop.jpg",
         creators: "Murkkat and more",
           imageCreator: "Feijoaoa",
-        points: 640,
+        points: 620,
         verifier: "Zoink",
         id: "135661111",
         length: "1m 46s",
