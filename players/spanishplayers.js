@@ -139,5 +139,24 @@ window.spanishplayers = [
         country: "Spain, Cataluna"
     },
   
+
+      {
+        name: "GuillExprex",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain, Galicia"
+    },
      
 ];
