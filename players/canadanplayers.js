@@ -22,7 +22,7 @@ window.canadanplayers = [
 
     {
         name: "Juls",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -42,7 +42,7 @@ window.canadanplayers = [
 
     {
         name: "Zephronox",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -62,7 +62,7 @@ window.canadanplayers = [
 
      {
         name: "Donley",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -82,7 +82,7 @@ window.canadanplayers = [
 
      {
         name: "Cudby",
-        points: 480,
+        points: 460,
         hardest: "Penumbral",
         mainList: [
             ""
@@ -122,7 +122,7 @@ window.canadanplayers = [
 
      {
         name: "Parker",
-        points: 360,
+        points: 345,
         hardest: "",
         mainList: [
             ""
@@ -142,7 +142,7 @@ window.canadanplayers = [
 
      {
         name: "Siwu",
-        points: 360,
+        points: 345,
         hardest: "",
         mainList: [
             ""
