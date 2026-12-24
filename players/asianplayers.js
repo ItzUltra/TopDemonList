@@ -2,7 +2,7 @@ window.asianplayers = [
 
     {
         name: "Bacon",
-        points: 4820,
+        points: 4800,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Quanteuse Processing, BOOBAWAMBA, USKC, Lesopowal, i n j u r y"
@@ -63,7 +63,7 @@ window.asianplayers = [
 
      {
         name: "Beto",
-        points: 520,
+        points: 500,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
@@ -83,7 +83,7 @@ window.asianplayers = [
 
     {
         name: "MeQ8cnV43s6A",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -103,7 +103,7 @@ window.asianplayers = [
 
     {
         name: "Abb2k",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -123,7 +123,7 @@ window.asianplayers = [
 
     {
         name: "Eternalluna",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -143,7 +143,7 @@ window.asianplayers = [
 
     {
         name: "Kirce",
-        points: 480,
+        points: 460,
         hardest: "Penumbral",
         mainList: [
             ""
@@ -163,7 +163,7 @@ window.asianplayers = [
     
      {
         name: "Sameh",
-        points: 380,
+        points: 364,
         hardest: "",
         mainList: [
             ""
