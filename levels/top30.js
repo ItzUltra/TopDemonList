@@ -1217,12 +1217,29 @@ window.top30levels = [
         completions: [
 
              {
-                player: "Lanx",
+                player: "Zoink",
                 completion: "100%",
-                attempts: "38 500",
-                video: "https://www.youtube.com/watch?v=kOnCfTddPi4"
-               
-            }
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=iI0hymTllo0" 
+            },
+            {
+                player: "Werty",
+                completion: "100%",
+                attempts: "55 888",
+                video: "https://www.youtube.com/watch?v=vI28nQFN9C4"  
+            },
+             {
+                player: "Nickname",
+                completion: "100%",
+                attempts: "23 379",
+                video: "https://www.youtube.com/watch?v=70DK4hNHO4g"  
+            },
+            {
+                player: "GuillExprex",
+                completion: "100%",
+                attempts: "101 604",
+                video: "https://www.youtube.com/watch?v=DyCMsf2OBR4"  
+            },
         ]
     },
 
