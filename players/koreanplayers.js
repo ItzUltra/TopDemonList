@@ -22,7 +22,7 @@ window.koreanplayers = [
 
     {
         name: "Seturan",
-        points: 1100,
+        points: 1080,
         hardest: "Every End",
         mainList: [
             ""
@@ -122,7 +122,7 @@ window.koreanplayers = [
 
     {
         name: "Hamsoo",
-        points: 600,
+        points: 580,
         hardest: "",
         mainList: [
             ""
@@ -142,7 +142,7 @@ window.koreanplayers = [
 
     {
         name: "Wain",
-        points: 540,
+        points: 520,
         hardest: "KILLSTEALER",
         mainList: [
             ""
@@ -182,7 +182,7 @@ window.koreanplayers = [
 
     {
         name: "9i",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -202,7 +202,7 @@ window.koreanplayers = [
 
     {
         name: "Flashleang",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -222,7 +222,7 @@ window.koreanplayers = [
 
      {
         name: "Rediio",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -242,7 +242,7 @@ window.koreanplayers = [
 
     {
         name: "DNM121",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
