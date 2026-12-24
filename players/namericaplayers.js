@@ -2,7 +2,7 @@ window.namericaplayers = [
 
      {
         name: "Samot",
-        points: 1270,
+        points: 1250,
         hardest: "Every End",
         mainList: [
             ""
@@ -22,7 +22,7 @@ window.namericaplayers = [
 
      {
         name: "Aless",
-        points: 992,
+        points: 972,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -122,7 +122,7 @@ window.namericaplayers = [
 
       {
         name: "Rodmentor",
-        points: 520,
+        points: 500,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
@@ -142,7 +142,7 @@ window.namericaplayers = [
 
       {
         name: "Manu",
-        points: 520,
+        points: 500,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
@@ -162,7 +162,7 @@ window.namericaplayers = [
 
       {
         name: "Thiagar",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -182,7 +182,7 @@ window.namericaplayers = [
 
       {
         name: "Horuszed",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -202,7 +202,7 @@ window.namericaplayers = [
 
       {
         name: "KitKat",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -222,7 +222,7 @@ window.namericaplayers = [
      
      {
         name: "Agatha",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -242,7 +242,7 @@ window.namericaplayers = [
 
      {
         name: "Muffy",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -262,7 +262,7 @@ window.namericaplayers = [
 
      {
         name: "Pizi",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
@@ -282,7 +282,7 @@ window.namericaplayers = [
 
      {
         name: "Whiteoff",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
