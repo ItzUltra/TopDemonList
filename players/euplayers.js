@@ -19,7 +19,27 @@ window.euplayers = [
         country: "Denmark"
     },
 
-    
+
+     {
+        name: "Taiago",
+        points: 1781,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            "Andromeda"
+        ],
+        progress: [
+            "BOOBAWAMBA 66%"
+        ],
+        country: "Portugal"
+    },
+
+
     {
         name: "SpaceRS",
         points: 1569,
@@ -39,26 +59,6 @@ window.euplayers = [
         country: "Serbia"
     },
 
-    
-    {
-        name: "Taiago",
-        points: 1361,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "BOOBAWAMBA 66%"
-        ],
-        country: "Portugal"
-    },
-  
 
      {
         name: "Hover",
@@ -78,7 +78,6 @@ window.euplayers = [
         ],
         country: "Austria"
     },
-
     
     {
         name: "Paliermu",
