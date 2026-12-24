@@ -2,7 +2,7 @@ window.oceaniaplayers = [
 
     {
         name: "zLevii",
-        points: 2716,
+        points: 2676,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, The Bloop"
@@ -22,7 +22,7 @@ window.oceaniaplayers = [
 
      {
         name: "LAMINGTON",
-        points: 980,
+        points: 940,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
