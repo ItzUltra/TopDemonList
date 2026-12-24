@@ -490,7 +490,7 @@ window.top20levels = [
         length: "0m 39s",
         objects: "",
         song: "Edward Skeletrix-Injury",
-        minimumFPS: "120",
+        minimumFPS: "240",
         verification: "https://www.youtube.com/watch?v=vV_IzkpM58w",
         showcase: "https://www.youtube.com/watch?v=DLxq1ahsUyE",
         minimumAcceptance: "66%",
