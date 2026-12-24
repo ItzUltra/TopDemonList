@@ -1155,12 +1155,6 @@ window.top30levels = [
                 attempts: "47 724",
                 video: "https://www.youtube.com/watch?v=nogaOKyKqXc"
             },
-             {
-                player: "DNM121",
-                completion: "100%",
-                attempts: "47 724",
-                video: "https://www.youtube.com/watch?v=nogaOKyKqXc"
-            },
             {
                 player: "Whiteoff",
                 completion: "100%",
