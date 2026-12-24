@@ -83,16 +83,16 @@ window.usa1Players = [
     
     {
         name: "Doggie",
-        points: 2167,
+        points: 2807,
         hardest: "GRIEF",
         mainList: [
-            "GRIEF"
+            "GRIEF, i n j u r y"
         ],
         extendedList: [
             "Silent Clubstep"
         ],
         verifiedLevels: [
-            "GRIEF"
+            "GRIEF, i n j u r y"
         ],
         progress: [
             "Thinking Space II 29-100%"
