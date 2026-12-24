@@ -2,7 +2,7 @@ window.frenchplayers = [
 
     {
         name: "Cryostazz",
-        points: 2160,
+        points: 2140,
         hardest: "Green Bullet",
         mainList: [
             "Nullscapes, Green Bullet"
@@ -22,7 +22,7 @@ window.frenchplayers = [
     
     {
         name: "Niwox",
-        points: 1740,
+        points: 1700,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -62,7 +62,7 @@ window.frenchplayers = [
 
      {
         name: "Litoks",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -82,7 +82,7 @@ window.frenchplayers = [
 
      {
         name: "zThunder",
-        points: 380,
+        points: 364,
         hardest: "",
         mainList: [
             ""
@@ -102,7 +102,7 @@ window.frenchplayers = [
 
      {
         name: "Ioi890",
-        points: 355,
+        points: 340,
         hardest: "",
         mainList: [
             ""
