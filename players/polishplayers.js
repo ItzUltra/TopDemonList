@@ -2,7 +2,7 @@ window.polishplayers = [
 
     {
         name: "Dovvin",
-        points: 5016,
+        points: 4916,
         hardest: "ORBIT",
         mainList: [
             "ORBIT, Quanteuse Processing"
@@ -22,13 +22,13 @@ window.polishplayers = [
 
     {
          name: "Lanx",
-        points: 1800,
+        points: 1760,
         hardest: "Lesopowal",
         mainList: [
-            "Lesopowal, Herr Machine"
+            "Lesopowal"
         ],
         extendedList: [
-            "Every End"
+            "Every End, Herr Machine"
         ],
         verifiedLevels: [
             ""
@@ -42,7 +42,7 @@ window.polishplayers = [
 
     {
          name: "Lua",
-        points: 1180,
+        points: 1160,
         hardest: "Quanteuse Processing",
         mainList: [
             "Quanteuse Processing"
@@ -102,7 +102,7 @@ window.polishplayers = [
 
      {
         name: "Pxlish",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -122,7 +122,7 @@ window.polishplayers = [
     
      {
         name: "Withet",
-        points: 360,
+        points: 345,
         hardest: "",
         mainList: [
             ""
