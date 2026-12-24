@@ -2,7 +2,7 @@ window.germanplayers = [
 
     {
         name: "ChopBlox",
-        points: 1181,
+        points: 1161,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -42,7 +42,7 @@ window.germanplayers = [
 
     {
         name: "Bims",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -62,7 +62,7 @@ window.germanplayers = [
 
      {
         name: "Ztx",
-        points: 460,
+        points: 440,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
