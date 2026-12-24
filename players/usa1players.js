@@ -3,7 +3,7 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 15660,
+        points: 15500,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
@@ -23,7 +23,7 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 10140,
+        points: 10060,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA"
@@ -43,7 +43,7 @@ window.usa1Players = [
 
     {
         name: "Trick",
-        points: 3780,
+        points: 3740,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Flamewall, Tidal Wave"
@@ -63,7 +63,7 @@ window.usa1Players = [
 
     {
         name: "Netermind",
-        points: 3216,
+        points: 3176,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Antarctic Lights"
@@ -103,7 +103,7 @@ window.usa1Players = [
 
     {
         name: "Cookie",
-        points: 1940,
+        points: 1900,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
@@ -123,7 +123,7 @@ window.usa1Players = [
     
     {
         name: "PlusrMinus",
-        points: 1256,
+        points: 1236,
         hardest: "Every End",
         mainList: [
             ""
@@ -143,7 +143,7 @@ window.usa1Players = [
 
     {
         name: "cc478",
-        points: 1200,
+        points: 1180,
         hardest: "USKC",
         mainList: [
             "USKC"
@@ -163,7 +163,7 @@ window.usa1Players = [
     
     {
         name: "Turtle",
-        points: 1136,
+        points: 1116,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -183,7 +183,7 @@ window.usa1Players = [
 
     {
         name: "Thnnder",
-        points: 1100,
+        points: 1060,
         hardest: "Every End",
         mainList: [
             ""
@@ -203,7 +203,7 @@ window.usa1Players = [
 
     {
         name: "hstorm",
-        points: 1100,
+        points: 1060,
         hardest: "Every End",
         mainList: [
             ""
@@ -223,7 +223,7 @@ window.usa1Players = [
 
     {
         name: "ProudGriraffe",
-        points: 1040,
+        points: 1000,
         hardest: "Ashley Wave Trials",
         mainList: [
             ""
@@ -243,7 +243,7 @@ window.usa1Players = [
     
     {
         name: "Sharkified",
-        points: 940,
+        points: 900,
         hardest: "Penumbral",
         mainList: [
             ""
@@ -443,7 +443,7 @@ window.usa1Players = [
 
     {
         name: "Hqmy",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -463,7 +463,7 @@ window.usa1Players = [
 
       {
         name: "TFIBB",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -483,7 +483,7 @@ window.usa1Players = [
 
     {
         name: "Ozone",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -503,7 +503,7 @@ window.usa1Players = [
 
     {
         name: "Neuba",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -523,7 +523,7 @@ window.usa1Players = [
 
     {
         name: "Masuke",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -543,7 +543,7 @@ window.usa1Players = [
 
     {
         name: "Kiruu",
-        points: 600,
+        points: 580,
         hardest: "Every End",
         mainList: [
             ""
@@ -563,7 +563,7 @@ window.usa1Players = [
 
     {
         name: "Septagon",
-        points: 560,
+        points: 540,
         hardest: "Old Orochi",
         mainList: [
             ""
@@ -664,7 +664,7 @@ window.usa1Players = [
 
     {
         name: "Agent009",
-        points: 504,
+        points: 487,
         hardest: "",
         mainList: [
             ""
@@ -684,7 +684,7 @@ window.usa1Players = [
 
     {
         name: "Paqoe",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -704,7 +704,7 @@ window.usa1Players = [
 
     {
         name: "Luciid",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -724,7 +724,7 @@ window.usa1Players = [
     
     {
         name: "Albert",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -744,7 +744,7 @@ window.usa1Players = [
 
     {
         name: "Triqz",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -764,7 +764,7 @@ window.usa1Players = [
 
      {
         name: "NathanPatty",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -784,7 +784,7 @@ window.usa1Players = [
 
     {
         name: "Carv",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -804,7 +804,7 @@ window.usa1Players = [
     
     {
         name: "Songfilehub",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -824,7 +824,7 @@ window.usa1Players = [
 
     {
         name: "Franklin",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -844,7 +844,7 @@ window.usa1Players = [
 
     {
         name: "Devan24",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -864,7 +864,7 @@ window.usa1Players = [
 
      {
         name: "MPGD610",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -884,7 +884,7 @@ window.usa1Players = [
 
     {
         name: "Kiwi",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -904,7 +904,7 @@ window.usa1Players = [
 
     {
         name: "Ennea",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -924,7 +924,7 @@ window.usa1Players = [
 
     {
         name: "Humptwe",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -944,7 +944,7 @@ window.usa1Players = [
 
      {
         name: "Snale Lorde",
-        points: 500,
+        points: 480,
         hardest: "Silent Clubstep",
         mainList: [
             ""
