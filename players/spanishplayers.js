@@ -2,7 +2,7 @@ window.spanishplayers = [
 
      {
         name: "Weyolll",
-        points: 3380,
+        points: 3320,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Antarctic Lights, The Bloop"
@@ -22,7 +22,7 @@ window.spanishplayers = [
 
      {
         name: "XBelugaX",
-        points: 1162,
+        points: 1142,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -42,7 +42,7 @@ window.spanishplayers = [
      
      {
         name: "Adri420",
-        points: 1108,
+        points: 1088,
         hardest: "Silent Clubstep",
         mainList: [
             ""
@@ -82,7 +82,7 @@ window.spanishplayers = [
 
      {
         name: "Wity",
-        points: 839,
+        points: 819,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
