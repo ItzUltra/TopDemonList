@@ -140,6 +140,26 @@ window.russianplayers = [
     },
 
 
+     {
+        name: "Quilinz",
+        points: 900,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
     {
         name: "Adeus",
         points: 700,
@@ -302,26 +322,6 @@ window.russianplayers = [
 
     {
         name: "UNCLEBOGDAN",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
-
-     {
-        name: "Quilinz",
         points: 480,
         hardest: "Silent Clubstep",
         mainList: [
