@@ -2,13 +2,13 @@
 
    {
         name: "Servax",
-        points: 3189,
+        points: 3609,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
         ],
         extendedList: [
-            "Silent Clubstep, Penumbral"
+            "Silent Clubstep, Penumbral, Andromeda"
         ],
         verifiedLevels: [
             ""
