@@ -39,6 +39,26 @@ window.namericaplayers = [
         country: "Venezuela"
     },
 
+
+     {
+        name: "Pizi",
+        points: 860,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Region Metropolitana de Santiago"
+    },
+
      
     {
         name: "Paltadash",
@@ -257,26 +277,6 @@ window.namericaplayers = [
             ""
         ],
         country: "Argentina"
-    },
-
-
-     {
-        name: "Pizi",
-        points: 440,
-        hardest: "Ultra Paracosm",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Germany, Region Metropolitana de Santiago"
     },
 
 
