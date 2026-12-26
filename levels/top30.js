@@ -1330,6 +1330,36 @@ window.top30levels = [
                 attempts: "131 729",
                 video: "https://www.youtube.com/watch?v=y4sffpcDOII"  
             },
+            {
+                player: "DeividG",
+                completion: "100%",
+                attempts: "83 874",
+                video: "https://www.youtube.com/watch?v=OSLSecQKCZM"  
+            },
+             {
+                player: "Sharkified",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=vAC-fPN81xw"  
+            },
+            {
+                player: "Rediio",
+                completion: "100%",
+                attempts: "90K",
+                video: "https://www.youtube.com/watch?v=BwmazCdc5qk"  
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "17 708",
+                video: "https://www.youtube.com/watch?v=XDHXvtYL9YM"  
+            },
+            {
+                player: "Abdieldevil",
+                completion: "100%",
+                attempts: "53K",
+                video: "https://www.youtube.com/watch?v=yr3V1ZHDaLQ"  
+            },
         ]
     },
 
