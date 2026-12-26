@@ -2,13 +2,13 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 3380,
+        points: 3800,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Penumbral"
+            "Subsuming Vortex, Penumbral, Andromeda"
         ],
         verifiedLevels: [
             ""
@@ -378,5 +378,26 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+    {
+        name: "VERTOP",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
 ];
