@@ -139,6 +139,26 @@ window.polishplayers = [
         country: "Poland, Wojewodztwo Mazowieckie"
     },
 
+
+    {
+        name: "Gokill",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland, Wojewodztwo Lubuskie"
+    },
+
     
      {
         name: "Withet",
