@@ -1270,6 +1270,36 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=yc3PcOfPZqo"  
             },
+             {
+                player: "xmercurylamp",
+                completion: "100%",
+                attempts: "58 499",
+                video: "https://www.youtube.com/watch?v=rq_j104P8DQ"  
+            },
+            {
+                player: "Laniakea",
+                completion: "100%",
+                attempts: "50 952",
+                video: "https://www.youtube.com/watch?v=zLJYZYBolcc"  
+            },
+             {
+                player: "ChopBlox",
+                completion: "100%",
+                attempts: "62K",
+                video: "https://www.youtube.com/watch?v=0K8O00bmv30"  
+            },
+              {
+                player: "Dovvin",
+                completion: "100%",
+                attempts: "40K",
+                video: "https://www.youtube.com/watch?v=4_U5U8XMR4c"  
+            },
+             {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=HGU-NJ_Ud3s"  
+            },
         ]
     },
 
