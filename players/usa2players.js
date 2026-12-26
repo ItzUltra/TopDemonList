@@ -99,6 +99,26 @@ window.usa2Players = [
         country: "USA, Massachusetts"
     },
 
+
+     {
+        name: "Moosoose",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Georgia"
+    },
+
      
     {
         name: "Pohgii",
