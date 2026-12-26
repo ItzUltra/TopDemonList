@@ -1390,6 +1390,12 @@ window.top30levels = [
                 attempts: "68K",
                 video: "https://www.youtube.com/watch?v=K-nmqBvqboY"  
             },
+            {
+                player: "Quilinz",
+                completion: "100%",
+                attempts: "50K",
+                video: "https://www.youtube.com/watch?v=XnlruY3XM-s"  
+            },
         ]
     },
 
