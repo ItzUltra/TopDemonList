@@ -559,6 +559,86 @@ window.euplayers = [
         country: "Romania"
     },
 
+
+    {
+        name: "Martin",
+        points: 315,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 75%"
+        ],
+        country: "Bulgaria"
+    },
+
+
+    {
+        name: "The Zok",
+        points: 302,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "Switzerland"
+    },
+
+
+    {
+        name: "Brite",
+        points: 294,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "Italy, Sicilia"
+    },
+
+
+    {
+        name: "LOL123",
+        points: 294,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "Sweden"
+    },
+
     
     {
         name: "Jacob",
@@ -658,4 +738,25 @@ window.euplayers = [
         ],
         country: "unknown"
     },
+
+
+    {
+        name: "Pyrlt",
+        points: 302,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "unknown"
+    },
+    
 ];
