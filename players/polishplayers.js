@@ -119,6 +119,26 @@ window.polishplayers = [
         country: "Poland"
     },
 
+
+    {
+        name: "Komet01",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland, Wojewodztwo Mazowieckie"
+    },
+
     
      {
         name: "Withet",
