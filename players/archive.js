@@ -17,4 +17,21 @@
         country: "Russia"
     },
 
-
+{
+        name: "ItzDexii",
+        points: 980,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex, Silent Clubstep"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine"
+    },
