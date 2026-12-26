@@ -178,5 +178,25 @@ window.polishplayers = [
         ],
         country: "Poland, Wojewodztwo Mazowieckie"
     },
+
+
+    {
+        name: "Fxpusphire",
+        points: 302,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "Poland, Wojewodztwo Mazowieckie"
+    },
     
 ];
