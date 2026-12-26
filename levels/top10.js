@@ -448,12 +448,6 @@ window.top10levels = [
                 video: "https://www.youtube.com/watch?v=V4RiH7Jwgf8"
             },
             {
-                player: "Xalval",
-                completion: "100%",
-                attempts: "78K",
-                video: "https://www.youtube.com/watch?v=ob5nvCcDOKw"
-            },
-            {
                 player: "Cookie",
                 completion: "100%",
                 attempts: "N/A",
