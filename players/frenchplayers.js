@@ -41,6 +41,26 @@ window.frenchplayers = [
 
 
     {
+        name: "zThunder",
+        points: 784,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Silent Clubstep 76%"
+        ],
+        country: "France, Hauts-de France"
+    },
+
+
+    {
         name: "Osmo",
         points: 631,
         hardest: "",
@@ -77,26 +97,6 @@ window.frenchplayers = [
             ""
         ],
         country: "France, Occitaine"
-    },
-
-
-     {
-        name: "zThunder",
-        points: 364,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Silent Clubstep 76%"
-        ],
-        country: "France, Hauts-de France"
     },
 
 
