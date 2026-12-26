@@ -98,5 +98,25 @@ window.finishplayers = [
         ],
         country: "Finland, Pirkanmaa"
     },
+
+
+     {
+        name: "Jerpa",
+        points: 440,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Pirkanmaa"
+    },
     
 ];
