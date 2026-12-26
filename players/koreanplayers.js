@@ -39,6 +39,26 @@ window.koreanplayers = [
         country: "South Korea"
     },
 
+
+    {
+        name: "Rediio",
+        points: 900,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeongsangbuk-do"
+    },
+
     
     {
         name: "Yunhr",
@@ -219,27 +239,7 @@ window.koreanplayers = [
         country: "South Korea"
     },
 
-
-     {
-        name: "Rediio",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "South Korea, Gyeongsangbuk-do"
-    },
-
-
+    
     {
         name: "DNM121",
         points: 440,
