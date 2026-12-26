@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 10860,
+        points: 11280,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA, Antarctic Lights"
         ],
         extendedList: [
-            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep"
+            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep, Andromeda"
         ],
         verifiedLevels: [
             "Society, Amethyst"
@@ -240,6 +240,26 @@ window.usa1Players = [
         country: "USA, Texas"
     },
 
+
+    {
+        name: "Hqmy",
+        points: 1000,
+        hardest: "Every End",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Every End, Andromeda"
+        ],
+        verifiedLevels: [
+            "Every End"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
     
     {
         name: "Sharkified",
@@ -438,26 +458,6 @@ window.usa1Players = [
             "Nullscapes 79%"
         ],
         country: "USA, Maryland"
-    },
-
-
-    {
-        name: "Hqmy",
-        points: 580,
-        hardest: "Every End",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Every End"
-        ],
-        verifiedLevels: [
-            "Every End"
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, California"
     },
 
 
