@@ -1300,6 +1300,36 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=HGU-NJ_Ud3s"  
             },
+             {
+                player: "Pizi",
+                completion: "100%",
+                attempts: "55-60K?",
+                video: "https://www.youtube.com/watch?v=sKsxxHpjeXg"  
+            },
+            {
+                player: "Zeroxy",
+                completion: "100%",
+                attempts: "71K",
+                video: "https://www.youtube.com/watch?v=CFb4NAfgOIU"  
+            },
+            {
+                player: "Cudby",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=tsIaeFGtt2I"  
+            },
+            {
+                player: "Slaughter",
+                completion: "100%",
+                attempts: "44 911",
+                video: "https://www.youtube.com/watch?v=LTd7zNrqXLA"  
+            },
+             {
+                player: "zRain",
+                completion: "100%",
+                attempts: "131 729",
+                video: "https://www.youtube.com/watch?v=y4sffpcDOII"  
+            },
         ]
     },
 
