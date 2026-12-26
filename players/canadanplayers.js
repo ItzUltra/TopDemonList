@@ -1,6 +1,26 @@
 window.canadanplayers = [
 
     {
+        name: "Cudby",
+        points: 880,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, British Columbia"
+    },
+
+    
+    {
         name: "Stayawhile",
         points: 553,
         hardest: "",
@@ -79,26 +99,6 @@ window.canadanplayers = [
         country: "Canada, British Columbia"
     },
 
-
-     {
-        name: "Cudby",
-        points: 460,
-        hardest: "Penumbral",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Penumbral"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Canada, British Columbia"
-    },
-
     
     {
         name: "Brian Cheese",
@@ -120,6 +120,26 @@ window.canadanplayers = [
     },
 
 
+    {
+        name: "Slaughter",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Ontario"
+    },
+
+    
      {
         name: "Parker",
         points: 345,
