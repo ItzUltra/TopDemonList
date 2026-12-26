@@ -614,7 +614,7 @@ window.euplayers = [
             ""
         ],
         progress: [
-            "Andromeda 72%"
+            "Andromeda 70%"
         ],
         country: "Italy, Sicilia"
     },
@@ -634,7 +634,7 @@ window.euplayers = [
             ""
         ],
         progress: [
-            "Andromeda 72%"
+            "Andromeda 70%"
         ],
         country: "Sweden"
     },
