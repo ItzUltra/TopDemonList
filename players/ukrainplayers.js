@@ -79,5 +79,24 @@
         country: "Ukraine"
     },
 
+
+  {
+        name: "zRain",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Ukraine, Odesa Oblast"
+    }
   
 ];
