@@ -1417,8 +1417,32 @@ window.top30levels = [
              {
                 player: "Moosoose",
                 completion: "100%",
-                attempts: "945389548395843958430958430958425942385942385904354",
+                attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=ihPldiKuvg4"  
+            },
+             {
+                player: "zThunder",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=MtRulpOYfyE"  
+            },
+            {
+                player: "Eban Parksa",
+                completion: "100%",
+                attempts: "90 174",
+                video: "https://www.youtube.com/watch?v=mi-3zK0JT8A"  
+            },
+             {
+                player: "Gokill",
+                completion: "100%",
+                attempts: "48 489",
+                video: "https://www.youtube.com/watch?v=mes9fWXvXWU"  
+            },
+            {
+                player: "Tunax",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=qyWLURGU2mc"  
             },
         ]
     },
