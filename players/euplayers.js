@@ -438,6 +438,26 @@ window.euplayers = [
         country: "Hungary, Békés"
     },
 
+
+    {
+        name: "Zeroxy",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Norway"
+    },
+
     
     {
         name: "Chiikawa",
