@@ -1,6 +1,26 @@
 window.canadanplayers = [
 
     {
+        name: "Zephronox",
+        points: 900,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Ontario"
+    },
+
+    
+    {
         name: "Cudby",
         points: 880,
         hardest: "Penumbral",
@@ -58,27 +78,7 @@ window.canadanplayers = [
         ],
         country: "Canada"
     },
-
-
-    {
-        name: "Zephronox",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Canada, Ontario"
-    },
-
+    
 
      {
         name: "Donley",
@@ -137,6 +137,26 @@ window.canadanplayers = [
             ""
         ],
         country: "Canada, Ontario"
+    },
+
+
+    {
+        name: "Rain",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Quebec"
     },
 
     
