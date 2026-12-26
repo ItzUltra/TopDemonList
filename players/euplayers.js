@@ -2,13 +2,13 @@ window.euplayers = [
 
     {
         name: "Axinity",
-        points: 1800,
+        points: 2220,
         hardest: "Antarctic Lights",
         mainList: [
             "Antarctic Lights"
         ],
         extendedList: [
-            "Ashley Wave Trials, Ultra Paracosm"
+            "Ashley Wave Trials, Ultra Paracosm, Andromeda"
         ],
         verifiedLevels: [
             "Antarctic Lights"
@@ -78,6 +78,27 @@ window.euplayers = [
         ],
         country: "Austria"
     },
+
+
+     {
+        name: "Serpentical",
+        points: 880,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Hungary, Békés"
+    },
+
     
     {
         name: "Paliermu",
@@ -419,26 +440,6 @@ window.euplayers = [
     },
 
 
-     {
-        name: "Serpentical",
-        points: 460,
-        hardest: "Penumbral",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Penumbral"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Hungary, Békés"
-    },
-
-
     {
         name: "Zeroxy",
         points: 420,
@@ -456,6 +457,26 @@ window.euplayers = [
             ""
         ],
         country: "Norway"
+    },
+
+
+    {
+        name: "Pluntix",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Czechia"
     },
 
     
