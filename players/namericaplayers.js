@@ -318,5 +318,25 @@ window.namericaplayers = [
         ],
         country: "Brasil, Paraná"
     },
+
+
+     {
+        name: "Abdieldevil",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Peru"
+    }
      
 ];
