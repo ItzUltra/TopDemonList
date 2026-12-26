@@ -158,5 +158,25 @@ window.spanishplayers = [
         ],
         country: "Spain, Galicia"
     },
+
+
+     {
+        name: "XaviiiFG",
+        points: 302,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Andromeda 72%"
+        ],
+        country: "Spain, Cataluna"
+    },
      
 ];
