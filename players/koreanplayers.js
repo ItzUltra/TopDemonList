@@ -258,5 +258,25 @@ window.koreanplayers = [
         ],
         country: "South Korea, Seoul"
     },
+
+
+    {
+        name: "Laniakea",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Seoul"
+    },
     
 ];
