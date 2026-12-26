@@ -120,6 +120,26 @@ window.usa1Players = [
         country: "USA, Nevada"
     },
 
+
+     {
+        name: "Sharkified",
+        points: 1320,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral, Ultra Paracosm, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Minnesota"
+    },
+
     
     {
         name: "PlusrMinus",
@@ -258,26 +278,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, California"
-    },
-
-    
-    {
-        name: "Sharkified",
-        points: 900,
-        hardest: "Penumbral",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Penumbral, Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Minnesota"
     },
 
     
