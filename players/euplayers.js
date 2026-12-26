@@ -479,6 +479,26 @@ window.euplayers = [
         country: "Czechia"
     },
 
+
+    {
+        name: "Tunax",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Norway"
+    },
+
     
     {
         name: "Chiikawa",
@@ -600,6 +620,26 @@ window.euplayers = [
     },
 
 
+     {
+        name: "Eban Parksa",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "unknown"
+    },
+
+    
     {
         name: "Plepbep60",
         points: 411,
