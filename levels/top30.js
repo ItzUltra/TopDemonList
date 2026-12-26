@@ -439,12 +439,6 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=BQcxSX8CthM"
             },
-                       {
-                player: "ItzDexii",
-                completion: "100%",
-                attempts: "18K",
-                video: "https://www.youtube.com/watch?v=Yp0DgQ9zt44"
-            },
                          {
                 player: "Beto",
                 completion: "100%",
@@ -602,12 +596,6 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=I3zDyNtjMl0"
-            },
-            {
-                player: "ItzDexii",
-                completion: "100%",
-                attempts: "44K",
-                video: "https://www.youtube.com/watch?v=q64tORoky2I"
             },
             {
                 player: "XBelugaX",
@@ -856,12 +844,6 @@ window.top30levels = [
                 video: "https://www.youtube.com/watch?v=ORV4_4kIxHw"
             },
              {
-                player: "Xalval",
-                completion: "100%",
-                attempts: "21K",
-                video: "https://www.youtube.com/watch?v=33sv6cHiZow"
-            },
-             {
                 player: "Kiwi",
                 completion: "100%",
                 attempts: "294 896",
@@ -1024,12 +1006,6 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "20 791",
                 video: "https://www.youtube.com/watch?v=4Wyfx180o3k"
-            },
-            {
-                player: "Xalval",
-                completion: "100%",
-                attempts: "30K",
-                video: "https://www.youtube.com/watch?v=JospJf-AGsk"
             },
              {
                 player: "Serpentical",
