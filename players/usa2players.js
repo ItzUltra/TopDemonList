@@ -80,6 +80,26 @@ window.usa2Players = [
     },
 
 
+     {
+        name: "CHOOONK",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Massachusetts"
+    },
+
+     
     {
         name: "Pohgii",
         points: 391,
