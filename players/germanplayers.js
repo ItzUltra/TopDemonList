@@ -78,5 +78,25 @@ window.germanplayers = [
         ],
         country: "Germany, Bayern"
     },
+
+
+    {
+        name: "Nebular",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Bayern"
+    },
     
 ];
