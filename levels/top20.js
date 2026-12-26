@@ -35,6 +35,12 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "26K",
                 video: "https://www.youtube.com/watch?v=iqfz7cvaFv0"
+            },
+              {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=80TYaKZJwsQ"
             }
         ]
     },
