@@ -298,5 +298,25 @@ window.namericaplayers = [
         ],
         country: "Brasil, Paraná"
     },
+
+
+     {
+        name: "xmercurylamp",
+        points: 420,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Brasil, Paraná"
+    },
      
 ];
