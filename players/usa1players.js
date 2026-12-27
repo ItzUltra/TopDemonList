@@ -280,6 +280,26 @@ window.usa1Players = [
         country: "USA, California"
     },
 
+
+    {
+        name: "Albert",
+        points: 880,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Pennsylvania"
+    },
+
     
     {
         name: "Icanplayz",
@@ -719,26 +739,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Maine"
-    },
-
-    
-    {
-        name: "Albert",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Pennsylvania"
     },
 
 
