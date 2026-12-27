@@ -278,5 +278,25 @@ window.koreanplayers = [
         ],
         country: "South Korea, Seoul"
     },
+
+
+    {
+        name: "PoCle",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
     
 ];
