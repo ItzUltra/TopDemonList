@@ -2,13 +2,13 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 3800,
+        points: 4200,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Penumbral, Andromeda"
+            "Subsuming Vortex, Penumbral, Andromeda, Anathema"
         ],
         verifiedLevels: [
             ""
