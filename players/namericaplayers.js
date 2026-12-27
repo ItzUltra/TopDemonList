@@ -337,6 +337,26 @@ window.namericaplayers = [
             ""
         ],
         country: "Peru"
+    },
+
+
+     {
+        name: "Monodynamics",
+        points: 324,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Anathema, 81%"
+        ],
+        country: "Brasil, Rio Grande de Norte"
     }
      
 ];
