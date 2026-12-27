@@ -62,13 +62,13 @@ window.russianplayers = [
     
     {
         name: "Vorten",
-        points: 2600,
+        points: 3000,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
-            "Penumbral"
+            "Penumbral, Anathema"
         ],
         verifiedLevels: [
             ""
