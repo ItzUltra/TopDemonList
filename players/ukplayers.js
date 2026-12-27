@@ -157,5 +157,25 @@ window.ukplayers = [
         ],
         country: "UK, Scotland"
     },
+
+
+     {
+        name: "Midgatal",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK"
+    },
     
 ];
