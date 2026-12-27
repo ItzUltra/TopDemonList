@@ -22,13 +22,13 @@
 
    {
         name: "Whfyre",
-        points: 1260,
+        points: 1840,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
         ],
         extendedList: [
-            "Silent Clubstep"
+            "Silent Clubstep, Every End"
         ],
         verifiedLevels: [
             ""
