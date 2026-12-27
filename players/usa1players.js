@@ -3,13 +3,13 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 15920,
+        points: 16320,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda"
+            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema"
         ],
         verifiedLevels: [
             "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials"
