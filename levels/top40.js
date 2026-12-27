@@ -27,7 +27,7 @@ window.top40levels = [
             {
                 player: "Zoink",
                 completion: "100%",
-                attempts: "9K (WR)",
+                attempts: "9K",
                 video: "https://www.youtube.com/watch?v=HqoF9zgCAlI"
             },
              {
@@ -71,6 +71,42 @@ window.top40levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=U-iJannzStg"
+            },
+             {
+                player: "Arshadow",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=U-iJannzStg"
+            },
+            {
+                player: "ROZE",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Ih8BaOXc1QE"
+            },
+            {
+                player: "Trick",
+                completion: "100%",
+                attempts: "8.7K (WR)",
+                video: "https://www.youtube.com/watch?v=vU1B2fA_B9I"
+            },
+             {
+                player: "Gokill",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=fF8CZ-R1xwk"
+            },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "13 482",
+                video: "https://www.youtube.com/watch?v=kVBz9ogtL6g"
+            },
+             {
+                player: "Jif",
+                completion: "100%",
+                attempts: "140 291",
+                video: "https://www.youtube.com/watch?v=WB9nMLKC330"
             },
         ]
     },
