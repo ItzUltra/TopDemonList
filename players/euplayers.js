@@ -499,6 +499,26 @@ window.euplayers = [
         country: "Norway"
     },
 
+
+    {
+        name: "Goanga",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Romania"
+    },
+
     
     {
         name: "Chiikawa",
