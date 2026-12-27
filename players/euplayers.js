@@ -61,6 +61,26 @@ window.euplayers = [
 
 
      {
+        name: "Serpentical",
+        points: 1280,
+        hardest: "Penumbral",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Penumbral, Andromeda, Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Hungary, Békés"
+    },
+
+    
+     {
         name: "Hover",
         points: 1260,
         hardest: "Nullscapes",
@@ -78,27 +98,7 @@ window.euplayers = [
         ],
         country: "Austria"
     },
-
-
-     {
-        name: "Serpentical",
-        points: 880,
-        hardest: "Penumbral",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Penumbral, Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Hungary, Békés"
-    },
-
+    
     
     {
         name: "Paliermu",
