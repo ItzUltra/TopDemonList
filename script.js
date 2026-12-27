@@ -1,7 +1,8 @@
 const allLevels = [
     ...(window.top10levels || []),
     ...(window.top20levels || []),
-     ...(window.top30levels || [])
+     ...(window.top30levels || []),
+     ...(window.top40levels || [])
         
 ];
 
