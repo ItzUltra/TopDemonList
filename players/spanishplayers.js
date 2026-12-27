@@ -40,6 +40,26 @@ window.spanishplayers = [
     },
 
 
+     {
+        name: "Eastshark",
+        points: 1140,
+        hardest: "BOOBAWAMBA",
+        mainList: [
+            "BOOBAWAMBA"
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            "BOOBAWAMBA"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain"
+    },
+
+     
       {
         name: "DeividG",
         points: 1115,
@@ -117,26 +137,6 @@ window.spanishplayers = [
             "Subsuming Vortex 73%"
         ],
         country: "Spain, Anadlucia"
-    },
-
-     
-     {
-        name: "Eastshark",
-        points: 740,
-        hardest: "BOOBAWAMBA",
-        mainList: [
-            "BOOBAWAMBA"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            "BOOBAWAMBA"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Spain"
     },
   
 
