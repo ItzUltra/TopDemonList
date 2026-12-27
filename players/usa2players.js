@@ -221,6 +221,26 @@ window.usa2Players = [
 
 
      {
+        name: "Bladed",
+        points: 384,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Anathema 96%"
+        ],
+        country: "USA, Kentucky"
+    },
+
+     
+     {
         name: "Unwill",
         points: 372,
         hardest: "",
