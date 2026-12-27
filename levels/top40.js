@@ -1,4 +1,4 @@
-window.top10levels = [
+window.top40levels = [
     
     {
         name: "Anathema",
