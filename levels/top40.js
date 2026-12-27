@@ -18,24 +18,29 @@ window.top10levels = [
         completions: [
 
              {
-                player: "wPopoff",
+                player: "A6",
                 completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5SV7VnDdUTk"
+                attempts: "33 429",
+                video: "https://www.youtube.com/watch?v=BL7h6xAjq-E"
                
             },
             {
                 player: "Zoink",
                 completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=u9VhabpSs44"
+                attempts: "9K (WR)",
+                video: "https://www.youtube.com/watch?v=HqoF9zgCAlI"
             },
              {
-                player: "Slaylarius",
-                completion: "29-100%",
+                player: "Teraaa",
+                completion: "100%",
+                attempts: "65 318",
+                video: "https://www.youtube.com/watch?v=NgK4mj5G-ng"
+            },
+             {
+                player: "SerVax",
+                completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
-               
+                video: ""
             }
         ]
     },
