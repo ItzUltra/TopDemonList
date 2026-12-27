@@ -59,6 +59,26 @@ window.polishplayers = [
         country: "Poland"
     },
 
+
+    {
+        name: "Gokill",
+        points: 820,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Poland, Wojewodztwo Lubuskie"
+    },
+
     
 {
          name: "Seregiusz",
@@ -137,26 +157,6 @@ window.polishplayers = [
             ""
         ],
         country: "Poland, Wojewodztwo Mazowieckie"
-    },
-
-
-    {
-        name: "Gokill",
-        points: 420,
-        hardest: "Andromeda",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Poland, Wojewodztwo Lubuskie"
     },
 
     
