@@ -159,6 +159,26 @@ window.usa2Players = [
         country: "USA, California"
     },
 
+
+      {
+        name: "Ronrjkw",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Massachussetts"
+    },
+
      
     {
         name: "Pohgii",
