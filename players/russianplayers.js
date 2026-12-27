@@ -139,6 +139,26 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+     {
+        name: "Eksdulgation",
+        points: 880,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
     {
         name: "Adeus",
@@ -321,26 +341,6 @@ window.russianplayers = [
 
 
     {
-        name: "Eksdulgation",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
-
-    {
         name: "Ffzer",
         points: 440,
         hardest: "Ultra Paracosm",
@@ -397,6 +397,46 @@ window.russianplayers = [
             ""
         ],
         country: "Russia"
+    },
+
+
+     {
+        name: "ItzGeron",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "Takma",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia, Moscow Oblast"
     },
     
 ];
