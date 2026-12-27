@@ -54,12 +54,6 @@ window.top10levels = [
                 attempts: "15K",
                 video: "https://www.youtube.com/watch?v=0M_1AaX7dms"
             },
-             {
-                player: "Netermind",
-                completion: "100%",
-                attempts: "15K",
-                video: "https://www.youtube.com/watch?v=0M_1AaX7dms"
-            },
             {
                 player: "Werty",
                 completion: "100%",
@@ -71,6 +65,12 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "24 390",
                 video: "https://www.youtube.com/watch?v=r5Vvato8uNU"
+            },
+             {
+                player: "Arshadow",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=U-iJannzStg"
             },
         ]
     },
