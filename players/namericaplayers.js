@@ -20,6 +20,26 @@ window.namericaplayers = [
     },
 
 
+      {
+        name: "Pizi",
+        points: 120,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm, Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Anathema 85%"
+        ],
+        country: "Germany, Region Metropolitana de Santiago"
+    },
+
+     
      {
         name: "Aless",
         points: 972,
@@ -37,26 +57,6 @@ window.namericaplayers = [
             "Every End 82%"
         ],
         country: "Venezuela"
-    },
-
-
-     {
-        name: "Pizi",
-        points: 860,
-        hardest: "Ultra Paracosm",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ultra Paracosm, Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Germany, Region Metropolitana de Santiago"
     },
 
      
