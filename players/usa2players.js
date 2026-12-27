@@ -139,6 +139,26 @@ window.usa2Players = [
         country: "USA"
     },
 
+
+     {
+        name: "Nocturina",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
+
      
     {
         name: "Pohgii",
