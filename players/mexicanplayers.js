@@ -19,5 +19,24 @@ window.mexicanPlayers = [
         country: "Mexico"
     },
   
+
+    {
+        name: "Yuuwi",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Mexico, Michoacán"
+    },
     
 ];
