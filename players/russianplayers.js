@@ -82,13 +82,13 @@ window.russianplayers = [
     
      {
         name: "ROZE",
-        points: 1180,
+        points: 1580,
         hardest: "USKC",
         mainList: [
             "USKC"
         ],
         extendedList: [
-            "Silent Clubstep"
+            "Silent Clubstep, Anathema"
         ],
         verifiedLevels: [
             ""
