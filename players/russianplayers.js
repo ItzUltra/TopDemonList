@@ -22,13 +22,13 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 3140,
+        points: 3540,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
         ],
         extendedList: [
-            "Every End, Penumbral, Andromeda"
+            "Every End, Penumbral, Andromeda, Anathema"
         ],
         verifiedLevels: [
             "Penumbral"
@@ -379,5 +379,24 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "Arshadow",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
