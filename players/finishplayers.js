@@ -2,13 +2,13 @@ window.finishplayers = [
 
     {
         name: "Kloone",
-        points: 1000,
+        points: 1400,
         hardest: "KILLSTEALER",
         mainList: [
             ""
         ],
         extendedList: [
-            "KILLSTEALER, Silent Clubstep"
+            "KILLSTEALER, Silent Clubstep, Anathema"
         ],
         verifiedLevels: [
             "KILLSTEALER"
