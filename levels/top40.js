@@ -41,7 +41,37 @@ window.top10levels = [
                 completion: "100%",
                 attempts: "N/A",
                 video: ""
-            }
+            },
+             {
+                player: "PoCle",
+                completion: "100%",
+                attempts: "27 338",
+                video: "https://www.youtube.com/watch?v=h01WnSNfky0"
+            },
+            {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "15K",
+                video: "https://www.youtube.com/watch?v=0M_1AaX7dms"
+            },
+             {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "15K",
+                video: "https://www.youtube.com/watch?v=0M_1AaX7dms"
+            },
+            {
+                player: "Werty",
+                completion: "100%",
+                attempts: "19 184",
+                video: "https://www.youtube.com/watch?v=CZJokuuRGdQ&t=9s"
+            },
+            {
+                player: "Serpentical",
+                completion: "100%",
+                attempts: "24 390",
+                video: "https://www.youtube.com/watch?v=r5Vvato8uNU"
+            },
         ]
     },
 
