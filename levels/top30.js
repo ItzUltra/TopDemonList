@@ -190,6 +190,12 @@ window.top30levels = [
                 attempts: "94K",
                 video: "https://www.youtube.com/watch?v=T6u6iFQ1iEQ"
             },
+              {
+                player: "Whfyre",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=T_UrIkNBJx4"
+            },
             {
                 player: "Moldonia",
                 completion: "99%",
