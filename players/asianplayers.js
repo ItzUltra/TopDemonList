@@ -219,5 +219,25 @@ window.asianplayers = [
         ],
         country: "Kazakhstan"
     },
+
+
+    {
+        name: "ItzDovi",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Kazakhstan"
+    },
     
 ];
