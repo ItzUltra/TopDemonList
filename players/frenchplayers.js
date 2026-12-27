@@ -100,6 +100,26 @@ window.frenchplayers = [
     },
 
 
+    {
+        name: "Coubitic",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "France, Ile de France"
+    },
+
+    
      {
         name: "Ioi890",
         points: 340,
