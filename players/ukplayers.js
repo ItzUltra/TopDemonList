@@ -137,5 +137,25 @@ window.ukplayers = [
         ],
         country: "UK, England"
     },
+
+
+    {
+        name: "Whizkid",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            "Anathema"
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK, Scotland"
+    },
     
 ];
