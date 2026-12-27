@@ -280,7 +280,7 @@ window.top30levels = [
             {
                 player: "Dovvin",
                 completion: "100%",
-                attempts: "13 766",
+                attempts: "13 766 (WR)",
                 video: "https://www.youtube.com/watch?v=5YY1GgT-jVM"
             },
              {
@@ -295,11 +295,17 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=iTfpe003724"
             },
+             {
+                player: "Weyolll",
+                completion: "100%",
+                attempts: "21 068",
+                video: "https://www.youtube.com/watch?v=HxsB9mbnWEg"
+            },
             {
                 player: "zLevii",
-                completion: "90%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=lr1mKNpGx_k"
+                completion: "100%",
+                attempts: "16 213",
+                video: "https://www.youtube.com/watch?v=oJEKO77_2KY"
             },
             {
                 player: "Kaza",
