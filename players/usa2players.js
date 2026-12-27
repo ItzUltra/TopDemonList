@@ -119,6 +119,26 @@ window.usa2Players = [
         country: "USA, Georgia"
     },
 
+
+     {
+        name: "Jif",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA"
+    },
+
      
     {
         name: "Pohgii",
