@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 11280,
+        points: 11680,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA, Antarctic Lights"
         ],
         extendedList: [
-            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep, Andromeda"
+            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep, Andromeda, Anathema"
         ],
         verifiedLevels: [
             "Society, Amethyst"
@@ -41,6 +41,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "Trick",
+        points: 4140,
+        hardest: "Thinking Space II",
+        mainList: [
+            "Thinking Space II, Flamewall, Tidal Wave"
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Silent Clubstep, Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New Jersey"
+    },
+
+    
     {
         name: "Netermind",
         points: 3996,
@@ -58,26 +78,6 @@ window.usa1Players = [
             "Thinking Space II 89%"
         ],
         country: "USA, Louisiana"
-    },
-
-    
-    {
-        name: "Trick",
-        points: 3740,
-        hardest: "Thinking Space II",
-        mainList: [
-            "Thinking Space II, Flamewall, Tidal Wave"
-        ],
-        extendedList: [
-            "Ashley Wave Trials, Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, New Jersey"
     },
 
     
