@@ -199,5 +199,25 @@ window.asianplayers = [
         ],
         country: "Philippines"
     },
+
+
+     {
+        name: "Teraaa",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Kazakhstan"
+    },
     
 ];
