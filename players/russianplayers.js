@@ -438,5 +438,25 @@ window.russianplayers = [
         ],
         country: "Russia, Moscow Oblast"
     },
+
+
+    {
+        name: "Oginn",
+        points: 400,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
