@@ -228,6 +228,24 @@ window.top40levels = [
                 attempts: "35K",
                 video: "https://www.youtube.com/watch?v=b1EOLp0bXgs"
             },
+            {
+                player: "Bladed",
+                completion: "96%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=54MFvoJCYgk"
+            },
+            {
+                player: "Pizi",
+                completion: "85%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=YQQu--aafPs"
+            },
+             {
+                player: "Monodynamics",
+                completion: "81%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=aygOtlnnA_s"
+            }
         ]
     },
 
