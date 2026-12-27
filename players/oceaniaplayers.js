@@ -2,13 +2,13 @@ window.oceaniaplayers = [
 
     {
         name: "zLevii",
-        points: 2676,
+        points: 3076,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, The Bloop"
         ],
         extendedList: [
-            "KILLSTEALER"
+            "KILLSTEALER, Anathema"
         ],
         verifiedLevels: [
             ""
