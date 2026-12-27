@@ -21,6 +21,26 @@ window.koreanplayers = [
 
 
     {
+        name: "Yunhr",
+        points: 1260,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Anathema"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeonggi"
+    },
+
+    
+    {
         name: "Seturan",
         points: 1080,
         hardest: "Every End",
@@ -57,26 +77,6 @@ window.koreanplayers = [
             ""
         ],
         country: "South Korea, Gyeongsangbuk-do"
-    },
-
-    
-    {
-        name: "Yunhr",
-        points: 860,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "South Korea, Gyeonggi"
     },
   
 
