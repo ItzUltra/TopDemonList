@@ -289,5 +289,24 @@ window.top40levels = [
             }
         ]
     },
+
+
+    {
+        name: "Silentman Adventures",
+        image: "images/silentman.jpg",
+         imageCreator: "Dragonette_22",
+        creators: "Phantom7Ks,Idiocy",
+        points: 360,
+        verifier: "Nickname",
+        id: "147442928",
+        length: "1m 26s",
+        objects: "",
+        song: "Waterflame-Electroman Adventures",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=NE89R0tA8fU",
+        showcase: "https://www.youtube.com/watch?v=kJeKcky7qEE&list=RDkJeKcky7qEE&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: []
+    },
     
 ];
