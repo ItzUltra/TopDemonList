@@ -252,7 +252,7 @@ window.top40levels = [
 
     {
         name: "Azure Flare",
-        image: "images/aureflare.jpg",
+        image: "images/azureflare.jpg",
          imageCreator: "blue",
         creators: "Endlevel,ItsHybrid",
         points: 380,
