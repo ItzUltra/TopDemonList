@@ -268,23 +268,23 @@ window.top40levels = [
         completions: [
 
              {
-                player: "wPopoff",
-                completion: "100%",
-                attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5SV7VnDdUTk"
-               
-            },
-            {
                 player: "Zoink",
                 completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=u9VhabpSs44"
+                video: "https://www.youtube.com/watch?v=afVfAq_Gd4c"
+               
+            },
+            {
+                player: "Ellie",
+                completion: "100%",
+                attempts: "42K",
+                video: "https://www.youtube.com/watch?v=wROCLA-YrwI"
             },
              {
-                player: "Slaylarius",
-                completion: "29-100%",
+                player: "Oginn",
+                completion: "100%",
                 attempts: "N/A",
-                video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
+                video: "https://www.youtube.com/watch?v=8Fc7OliB0PM"
                
             }
         ]
