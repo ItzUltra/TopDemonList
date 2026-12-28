@@ -239,6 +239,26 @@ window.usa2Players = [
         country: "USA, Kentucky"
     },
 
+
+     {
+        name: "Ellie",
+        points: 380,
+        hardest: "Azure Flare",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Azure Flare"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Rhode Island"
+    },
+
      
      {
         name: "Unwill",
