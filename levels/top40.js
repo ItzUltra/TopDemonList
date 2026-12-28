@@ -249,5 +249,45 @@ window.top40levels = [
         ]
     },
 
+
+    {
+        name: "Azure Flare",
+        image: "images/aureflare.jpg",
+         imageCreator: "blue",
+        creators: "Endlevel,ItsHybrid",
+        points: 380,
+        verifier: "Diamond",
+        id: "149290595",
+        length: "1m 05s",
+        objects: "70272",
+        song: "NK-Hailfire (sryn remix) by Yuyuy44443",
+        minimumFPS: "80",
+        verification: "https://www.youtube.com/watch?v=r6hQ5Se2i8U",
+        showcase: "https://www.youtube.com/watch?v=meRvr8PiRsM&list=RDmeRvr8PiRsM&start_radio=1",
+        minimumAcceptance: "67%",
+        completions: [
+
+             {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=5SV7VnDdUTk"
+               
+            },
+            {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=u9VhabpSs44"
+            },
+             {
+                player: "Slaylarius",
+                completion: "29-100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=5tmj89ZvrX0"
+               
+            }
+        ]
+    },
     
 ];
