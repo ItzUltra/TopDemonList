@@ -159,6 +159,26 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "Oginn",
+        points: 780,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema, Azure Flare"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
     {
         name: "Adeus",
@@ -437,26 +457,6 @@ window.russianplayers = [
             ""
         ],
         country: "Russia, Moscow Oblast"
-    },
-
-
-    {
-        name: "Oginn",
-        points: 400,
-        hardest: "Anathema",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Anathema"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
     },
     
 ];
