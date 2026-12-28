@@ -120,6 +120,26 @@ window.euplayers = [
     },
 
 
+    {
+        name: "Diamond",
+        points: 860,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Azure Flare"
+        ],
+        verifiedLevels: [
+            "Azure Flare"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Albania"
+    },
+
+    
      {
         name: "Waltty",
         points: 720,
@@ -357,26 +377,6 @@ window.euplayers = [
             ""
         ],
         country: "Serbia"
-    },
-
-    
-    {
-        name: "Diamond",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Albania"
     },
 
 
