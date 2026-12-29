@@ -299,5 +299,24 @@ window.usa2Players = [
         country: "USA, Pennsylvania"
     },
   
-    
+
+     {
+        name: "Seels",
+        points: 340,
+        hardest: "Aquamarine",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Aquamarine"
+        ],
+        verifiedLevels: [
+            "Aquamarine"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Pennsylvania"
+    },
+     
 ];
