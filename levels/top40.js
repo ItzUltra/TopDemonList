@@ -340,5 +340,24 @@ window.top40levels = [
             },
         ]
     },
+
+
+     {
+        name: "Bonfire",
+        image: "images/bonfire.jpg",
+         imageCreator: "tartaraski",
+        creators: "Jakalope",
+        points: 320,
+        verifier: "Vvay",
+        id: "77331805",
+        length: "1m 06s",
+        objects: "",
+        song: "Knife Party-Bonfire",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=7ZFoCGqCq3Y",
+        showcase: "https://www.youtube.com/watch?v=tcNkg3-TyF0&list=RDtcNkg3-TyF0&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: []
+    },
     
 ];
