@@ -359,5 +359,23 @@ window.top40levels = [
         minimumAcceptance: "69%",
         completions: []
     },
-    
+
+
+     {
+        name: "Subconscious",
+        image: "images/subconscious.jpg",
+         imageCreator: "aetehs",
+        creators: "Lunarria",
+        points: 300,
+        verifier: "Apu",
+        id: "142110758",
+        length: "1m 12s",
+        objects: "",
+        song: "",
+        minimumFPS: "80",
+        verification: "https://www.youtube.com/watch?v=lBXO2CTEMfs",
+        showcase: "https://www.youtube.com/watch?v=GU6BR2f7hXg&list=RDGU6BR2f7hXg&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: []
+    },
 ];
