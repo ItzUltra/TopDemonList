@@ -22,7 +22,7 @@ window.namericaplayers = [
 
       {
         name: "Pizi",
-        points: 120,
+        points: 1120,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
