@@ -1183,6 +1183,12 @@ window.top30levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=Zcn2XS9ViG0"
             },
+            {
+                player: "xmercurylamp",
+                completion: "100%",
+                attempts: "31 994",
+                video: "https://www.youtube.com/watch?v=TkR2zT6pVqg"
+            },
         ]
     },
 
