@@ -59,6 +59,26 @@ window.namericaplayers = [
         country: "Venezuela"
     },
 
+
+     {
+        name: "xmercurylamp",
+        points: 860,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Brasil, Paraná"
+    },
+
      
     {
         name: "Paltadash",
@@ -289,26 +309,6 @@ window.namericaplayers = [
         ],
         extendedList: [
             "Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Brasil, Paraná"
-    },
-
-
-     {
-        name: "xmercurylamp",
-        points: 420,
-        hardest: "Andromeda",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda"
         ],
         verifiedLevels: [
             ""
