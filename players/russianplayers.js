@@ -458,5 +458,25 @@ window.russianplayers = [
         ],
         country: "Russia, Moscow Oblast"
     },
+
+
+    {
+        name: "Vvay",
+        points: 320,
+        hardest: "Bonfire",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Bonfire"
+        ],
+        verifiedLevels: [
+            "Bonfire"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
     
 ];
