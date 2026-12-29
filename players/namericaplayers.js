@@ -357,6 +357,25 @@ window.namericaplayers = [
             "Anathema, 81%"
         ],
         country: "Brasil, Rio Grande de Norte"
+    },
+
+
+     {
+        name: "Apu",
+        points: 300,
+        hardest: "Subconscious",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subconscious"
+        ],
+        verifiedLevels: [
+            "Subconscious"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Argentina, Provencia de Tierra del Fuego"
     }
-     
 ];
