@@ -325,7 +325,20 @@ window.top40levels = [
         verification: "https://www.youtube.com/watch?v=Q__EnRojGt4",
         showcase: "https://www.youtube.com/watch?v=Auj2CEw3swQ&list=RDAuj2CEw3swQ&start_radio=1",
         minimumAcceptance: "60%",
-        completions: []
+        completions: [
+            {
+                player: "ROZE",
+                completion: "100%",
+                attempts: "60K",
+                video: "https://www.youtube.com/watch?v=41JrFdenKEk"
+            },
+            {
+                player: "Bacon",
+                completion: "100%",
+                attempts: "16K (WR)",
+                video: "https://www.youtube.com/watch?v=GmiHF5KSHp4"
+            },
+        ]
     },
     
 ];
