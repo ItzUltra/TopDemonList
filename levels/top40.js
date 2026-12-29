@@ -308,5 +308,24 @@ window.top40levels = [
         minimumAcceptance: "69%",
         completions: []
     },
+
+
+    {
+        name: "Aquamarine",
+        image: "images/aquamarine.jpg",
+         imageCreator: "seels?",
+        creators: "Sincos,Renn241",
+        points: 340,
+        verifier: "Seels",
+        id: "77331805",
+        length: "1m 06s",
+        objects: "68070",
+        song: "cYsmix-Eden",
+        minimumFPS: "80",
+        verification: "https://www.youtube.com/watch?v=Q__EnRojGt4",
+        showcase: "https://www.youtube.com/watch?v=Auj2CEw3swQ&list=RDAuj2CEw3swQ&start_radio=1",
+        minimumAcceptance: "60%",
+        completions: []
+    },
     
 ];
