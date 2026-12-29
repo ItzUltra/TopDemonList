@@ -378,4 +378,24 @@ window.top40levels = [
         minimumAcceptance: "69%",
         completions: []
     },
+
+
+     {
+        name: "Defeated Circles",
+        image: "images/defeatadcircles.jpg",
+         imageCreator: "Clare",
+        creators: "Slijee,muriday,Fluxit,pootys,SlendStone,GXQ,notcyanide,lupodzn,silence",
+        points: 280,
+        verifier: "Zoink",
+        id: "120012581",
+        length: "1m 01s",
+        objects: "84292",
+        song: "SlendStone-It Passed You By",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=nU5AQPzd2YA",
+        showcase: "https://www.youtube.com/watch?v=Rczsf2Tg1wU&list=RDRczsf2Tg1wU&start_radio=1",
+        minimumAcceptance: "57%",
+        completions: []
+    },
+    
 ];
