@@ -1,6 +1,26 @@
 window.koreanplayers = [
 
     {
+        name: "Yunhr",
+        points: 1540,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave"
+        ],
+        extendedList: [
+            "Anathema, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeonggi"
+    },
+
+    
+    {
         name: "Karkito",
         points: 1416,
         hardest: "Quanteuse Processing",
@@ -17,26 +37,6 @@ window.koreanplayers = [
             "Tidal Wave 81%"
         ],
         country: "South Korea, ChungCheongnam-do"
-    },
-
-
-    {
-        name: "Yunhr",
-        points: 1260,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave"
-        ],
-        extendedList: [
-            "Anathema"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "South Korea, Gyeonggi"
     },
 
     
