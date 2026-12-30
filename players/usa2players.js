@@ -338,5 +338,25 @@ window.usa2Players = [
         ],
         country: "USA, California"
     },
+
+
+     {
+        name: "Striker",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Arkansas"
+    },
      
 ];
