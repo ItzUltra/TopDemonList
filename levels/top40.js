@@ -450,6 +450,36 @@ window.top40levels = [
                 attempts: "63 278",
                 video: "https://www.youtube.com/watch?v=Y14QfsX2YcY"
             },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "8291 (WR)",
+                video: "https://www.youtube.com/watch?v=S5NuCTPuOLk"
+            },
+            {
+                player: "A6",
+                completion: "100%",
+                attempts: "9852",
+                video: "https://www.youtube.com/watch?v=XBryEc8B_c8"
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "N/A",
+                video: ""
+            },
+            {
+                player: "Vorten",
+                completion: "100%",
+                attempts: "57 479",
+                video: "https://www.youtube.com/watch?v=S7azvS0TQts"
+            },
+            {
+                player: "zStucc",
+                completion: "100%",
+                attempts: "60K",
+                video: "https://www.youtube.com/watch?v=V9eTp4IlCrg"
+            },
         ]
     },
     
