@@ -103,13 +103,13 @@ window.usa1Players = [
 
     {
         name: "Cookie",
-        points: 1900,
+        points: 2180,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
         ],
         extendedList: [
-            "Ashley Wave Trials, Silent Clubstep"
+            "Ashley Wave Trials, Silent Clubstep, Defeated Circles"
         ],
         verifiedLevels: [
             ""
@@ -123,13 +123,13 @@ window.usa1Players = [
 
      {
         name: "Sharkified",
-        points: 1320,
+        points: 1600,
         hardest: "Penumbral",
         mainList: [
             ""
         ],
         extendedList: [
-            "Penumbral, Ultra Paracosm, Andromeda"
+            "Penumbral, Ultra Paracosm, Andromeda, Defeated Circles"
         ],
         verifiedLevels: [
             ""
@@ -138,6 +138,26 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Minnesota"
+    },
+
+
+        {
+        name: "ProudGriraffe",
+        points: 1280,
+        hardest: "Ashley Wave Trials",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Ultra Paracosm, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Texas"
     },
 
     
@@ -238,26 +258,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, California"
-    },
-
-
-    {
-        name: "ProudGriraffe",
-        points: 1000,
-        hardest: "Ashley Wave Trials",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ashley Wave Trials, Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Texas"
     },
 
 
