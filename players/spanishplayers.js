@@ -2,13 +2,13 @@ window.spanishplayers = [
 
      {
         name: "Weyolll",
-        points: 3880,
+        points: 4160,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Antarctic Lights, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Ultra Paracosm, Ashley Wave Trials"
+            "Subsuming Vortex, Ultra Paracosm, Ashley Wave Trials, Defeated Circles"
         ],
         verifiedLevels: [
             ""
