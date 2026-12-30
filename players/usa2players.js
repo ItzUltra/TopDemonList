@@ -318,5 +318,25 @@ window.usa2Players = [
         ],
         country: "USA, Pennsylvania"
     },
+
+
+     {
+        name: "Nqlol",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, California"
+    },
      
 ];
