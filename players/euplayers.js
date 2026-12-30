@@ -139,6 +139,26 @@ window.euplayers = [
         country: "Albania"
     },
 
+
+    {
+        name: "zStucc",
+        points: 760,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Italy"
+    },
+
     
      {
         name: "Waltty",
@@ -317,26 +337,6 @@ window.euplayers = [
             ""
         ],
         country: "Greece"
-    },
-
-
-    {
-        name: "zStucc",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Italy"
     },
 
 
