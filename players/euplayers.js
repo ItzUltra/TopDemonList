@@ -659,6 +659,26 @@ window.euplayers = [
         country: "Sweden"
     },
 
+
+    {
+        name: "Loliklee",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Moldova"
+    },
+
     
     {
         name: "Jacob",
