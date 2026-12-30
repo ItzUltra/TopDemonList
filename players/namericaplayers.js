@@ -1,6 +1,26 @@
 window.namericaplayers = [
 
      {
+        name: "Pizi",
+        points: 1400,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm, Andromeda, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Anathema 85%"
+        ],
+        country: "Germany, Region Metropolitana de Santiago"
+    },
+
+     
+     {
         name: "Samot",
         points: 1250,
         hardest: "Every End",
@@ -17,26 +37,6 @@ window.namericaplayers = [
             "Nullscapes 86%"
         ],
         country: "Argentina, Provincia de Buenos Aires"
-    },
-
-
-      {
-        name: "Pizi",
-        points: 1120,
-        hardest: "Ultra Paracosm",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ultra Paracosm, Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Anathema 85%"
-        ],
-        country: "Germany, Region Metropolitana de Santiago"
     },
 
      
@@ -160,6 +160,26 @@ window.namericaplayers = [
     },
 
 
+     {
+        name: "Monodynamics",
+        points: 504,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Anathema, 81%"
+        ],
+        country: "Brasil, Rio Grande de Norte"
+    },
+
+     
       {
         name: "Rodmentor",
         points: 500,
@@ -341,26 +361,6 @@ window.namericaplayers = [
 
 
      {
-        name: "Monodynamics",
-        points: 324,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Anathema, 81%"
-        ],
-        country: "Brasil, Rio Grande de Norte"
-    },
-
-
-     {
         name: "Apu",
         points: 300,
         hardest: "Subconscious",
@@ -377,5 +377,26 @@ window.namericaplayers = [
             ""
         ],
         country: "Argentina, Provencia de Tierra del Fuego"
+    },
+
+
+     {
+        name: "Mateo04",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Columbia, Departamento del Atlantico"
     }
+
 ];
