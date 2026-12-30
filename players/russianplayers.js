@@ -2,13 +2,13 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 4200,
+        points: 4480,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Penumbral, Andromeda, Anathema"
+            "Subsuming Vortex, Penumbral, Andromeda, Anathema, Defeated Circles"
         ],
         verifiedLevels: [
             ""
@@ -62,13 +62,13 @@ window.russianplayers = [
     
     {
         name: "Vorten",
-        points: 3000,
+        points: 3280,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
-            "Penumbral, Anathema"
+            "Penumbral, Anathema, Defeated Circles"
         ],
         verifiedLevels: [
             ""
