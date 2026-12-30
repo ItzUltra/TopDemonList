@@ -679,6 +679,26 @@ window.euplayers = [
         country: "Moldova"
     },
 
+
+    {
+        name: "Silpet",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Slovakia"
+    },
+
     
     {
         name: "Jacob",
