@@ -82,13 +82,13 @@ window.russianplayers = [
     
      {
         name: "ROZE",
-        points: 1920,
+        points: 2200,
         hardest: "USKC",
         mainList: [
             "USKC"
         ],
         extendedList: [
-            "Silent Clubstep, Anathema, Aquamarine"
+            "Silent Clubstep, Anathema, Aquamarine, Defeated Circles"
         ],
         verifiedLevels: [
             ""
@@ -472,6 +472,26 @@ window.russianplayers = [
         ],
         verifiedLevels: [
             "Bonfire"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+     {
+        name: "Tazik",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
         ],
         progress: [
             ""
