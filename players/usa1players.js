@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 16700,
+        points: 16980,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare"
+            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare, Defeated Circles"
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials, Defeated Circles"
         ],
         progress: [
             ""
@@ -42,6 +42,26 @@ window.usa1Players = [
 
 
     {
+        name: "Netermind",
+        points: 4276,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave, Antarctic Lights"
+        ],
+        extendedList: [
+            "Silent Clubstep, Penumbral, Andromeda, Anathema, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 89%"
+        ],
+        country: "USA, Louisiana"
+    },
+
+    
+    {
         name: "Trick",
         points: 4140,
         hardest: "Thinking Space II",
@@ -58,26 +78,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New Jersey"
-    },
-
-    
-    {
-        name: "Netermind",
-        points: 3996,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave, Antarctic Lights"
-        ],
-        extendedList: [
-            "Silent Clubstep, Penumbral, Andromeda, Anathema"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 89%"
-        ],
-        country: "USA, Louisiana"
     },
 
     
