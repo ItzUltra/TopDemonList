@@ -382,7 +382,7 @@ window.top40levels = [
 
      {
         name: "Defeated Circles",
-        image: "images/defeatadcircles.jpg",
+        image: "images/defeatedcircles.jpg",
          imageCreator: "Clare",
         creators: "Slijee,muriday,Fluxit,pootys,SlendStone,GXQ,notcyanide,lupodzn,silence",
         points: 280,
@@ -395,7 +395,32 @@ window.top40levels = [
         verification: "https://www.youtube.com/watch?v=nU5AQPzd2YA",
         showcase: "https://www.youtube.com/watch?v=Rczsf2Tg1wU&list=RDRczsf2Tg1wU&start_radio=1",
         minimumAcceptance: "57%",
-        completions: []
+        completions: [
+{
+                player: "Tazik",
+                completion: "100%",
+                attempts: "75K",
+                video: "https://www.youtube.com/watch?v=OVFNWuLYKbQ"
+            },
+            {
+                player: "ROZE",
+                completion: "100%",
+                attempts: "21K",
+                video: "https://www.youtube.com/watch?v=tSzLbbDE0EU"
+            },
+            {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=4HZnramyHW8"
+            },
+            {
+                player: "zThunder",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=Dd0ZsxUcuMQ"
+            },
+        ]
     },
     
 ];
