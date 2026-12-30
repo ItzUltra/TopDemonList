@@ -198,5 +198,25 @@ window.canadanplayers = [
         ],
         country: "Canada, Quebec"
     },
+
+
+    {
+        name: "Editorial",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Saskatchewan"
+    },
     
 ];
