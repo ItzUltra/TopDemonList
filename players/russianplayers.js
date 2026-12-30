@@ -498,5 +498,25 @@ window.russianplayers = [
         ],
         country: "Russia"
     },
+
+
+     {
+        name: "Florned",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia, Moscow"
+    },
     
 ];
