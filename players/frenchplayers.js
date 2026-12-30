@@ -42,13 +42,13 @@ window.frenchplayers = [
 
     {
         name: "zThunder",
-        points: 784,
+        points: 1064,
         hardest: "Andromeda",
         mainList: [
             ""
         ],
         extendedList: [
-            "Andromeda"
+            "Andromeda, Defeated Circles"
         ],
         verifiedLevels: [
             ""
