@@ -22,13 +22,13 @@ window.germanplayers = [
 
     {
         name: "Mizukii",
-        points: 1070,
+        points: 1330,
         hardest: "Anathema",
         mainList: [
             ""
         ],
         extendedList: [
-            "Anathema"
+            "Anathema, Avernus"
         ],
         verifiedLevels: [
             ""
