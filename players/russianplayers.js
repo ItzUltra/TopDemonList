@@ -42,13 +42,13 @@ window.russianplayers = [
 
     {
         name: "Nickname",
-        points: 3580,
+        points: 3840,
         hardest: "Green Bullet",
         mainList: [
             "Green Bullet, The Bloop"
         ],
         extendedList: [
-            "Asley Wave Trials, Penumbral, Andromeda, Silentman Adventures, Defeated Circles"
+            "Asley Wave Trials, Penumbral, Andromeda, Silentman Adventures, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             "Green Bullet, Silentman Adventures"
