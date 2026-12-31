@@ -62,13 +62,13 @@ window.russianplayers = [
     
     {
         name: "Vorten",
-        points: 3280,
+        points: 3540,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes, BOOBAWAMBA, The Bloop"
         ],
         extendedList: [
-            "Penumbral, Anathema, Defeated Circles"
+            "Penumbral, Anathema, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
@@ -169,6 +169,26 @@ window.russianplayers = [
         ],
         extendedList: [
             "Anathema, Azure Flare"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "GreenZz",
+        points: 780,
+        hardest: "Subsuming Vortex",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Subsuming Vortex, Avernus"
         ],
         verifiedLevels: [
             ""
@@ -335,26 +355,6 @@ window.russianplayers = [
         ],
         progress: [
             "OG Sary Never Clear 80%"
-        ],
-        country: "Russia"
-    },
-
-
-    {
-        name: "GreenZz",
-        points: 500,
-        hardest: "Subsuming Vortex",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Subsuming Vortex"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
         ],
         country: "Russia"
     },
