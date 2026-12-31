@@ -388,6 +388,12 @@ window.top30levels = [
                 completion: "100%",
                 attempts: "31 589",
                 video: "https://www.youtube.com/watch?v=qHz9qkT6ABw"
+            },
+            {
+                player: "Rediio",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=sXL63cW2WVs"
             }
         ]
     },
