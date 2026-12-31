@@ -558,5 +558,44 @@ window.russianplayers = [
         ],
         country: "Russia, Sakha"
     },
-    
+
+
+    {
+        name: "Yumira",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia, Samar Oblast"
+    },
+
+
+    {
+        name: "Foxyan",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia, Sakha"
+    },
 ];
