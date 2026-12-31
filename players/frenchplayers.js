@@ -138,5 +138,25 @@ window.frenchplayers = [
         ],
         country: "France, Ile-de France"
     },
+
+
+     {
+        name: "Wavyy",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "France"
+    },
     
 ];
