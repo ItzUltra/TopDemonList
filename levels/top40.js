@@ -668,6 +668,36 @@ window.top40levels = [
                 attempts: "N/A",
                 video: "https://www.youtube.com/watch?v=nSSr_W9CUFs"
             },
+            {
+                player: "Mizukii",
+                completion: "100%",
+                attempts: "2300 (lied)",
+                video: "https://www.youtube.com/watch?v=3l4akJem96w"
+            },
+            {
+                player: "Netermind",
+                completion: "100%",
+                attempts: "28-29K",
+                video: "https://www.youtube.com/watch?v=csTgoj00VQI"
+            },
+             {
+                player: "ROZE",
+                completion: "100%",
+                attempts: "35K",
+                video: "https://www.youtube.com/watch?v=5qAiQ_v-SC4"
+            },
+             {
+                player: "Werty",
+                completion: "100%",
+                attempts: "39 294",
+                video: "https://www.youtube.com/watch?v=SAgyELodik8"
+            },
+             {
+                player: "Klimk",
+                completion: "100%",
+                attempts: "76 074",
+                video: "https://www.youtube.com/watch?v=ZaLI0h84EzI"
+            },
         ]
     },
     
