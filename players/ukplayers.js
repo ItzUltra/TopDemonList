@@ -177,5 +177,25 @@ window.ukplayers = [
         ],
         country: "UK"
     },
+
+
+     {
+        name: "Aidanh",
+        points: 240,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Defeated Circles 86%"
+        ],
+        country: "UK, England"
+    },
     
 ];
