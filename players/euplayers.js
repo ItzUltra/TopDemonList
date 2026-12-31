@@ -62,13 +62,13 @@ window.euplayers = [
 
      {
         name: "Serpentical",
-        points: 1280,
+        points: 1540,
         hardest: "Penumbral",
         mainList: [
             ""
         ],
         extendedList: [
-            "Penumbral, Andromeda, Anathema"
+            "Penumbral, Andromeda, Anathema, Avernus"
         ],
         verifiedLevels: [
             ""
