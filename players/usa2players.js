@@ -358,5 +358,45 @@ window.usa2Players = [
         ],
         country: "USA, Arkansas"
     },
+
+
+     {
+        name: "Goobs",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Florida"
+    },
+
+
+     {
+        name: "NecroLord",
+        points: 243,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Defeated Circles 87%"
+        ],
+        country: "USA, Texas"
+    },
      
 ];
