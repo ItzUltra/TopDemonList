@@ -2,13 +2,13 @@ window.russianplayers = [
     
     {
         name: "A6",
-        points: 4480,
+        points: 4740,
         hardest: "Thinking Space II",
         mainList: [
             "Thinking Space II, Tidal Wave, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Penumbral, Andromeda, Anathema, Defeated Circles"
+            "Subsuming Vortex, Penumbral, Andromeda, Anathema, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
@@ -200,6 +200,26 @@ window.russianplayers = [
     },
 
 
+     {
+        name: "Arshadow",
+        points: 660,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
     {
         name: "BONN",
         points: 600,
@@ -389,26 +409,6 @@ window.russianplayers = [
         ],
         extendedList: [
             "Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
-
-    {
-        name: "Arshadow",
-        points: 400,
-        hardest: "Anathema",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Anathema"
         ],
         verifiedLevels: [
             ""
