@@ -83,13 +83,13 @@ window.usa1Players = [
     
     {
         name: "Doggie",
-        points: 2807,
+        points: 3067,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, i n j u r y"
         ],
         extendedList: [
-            "Silent Clubstep"
+            "Silent Clubstep, Avernus"
         ],
         verifiedLevels: [
             "GRIEF, i n j u r y"
