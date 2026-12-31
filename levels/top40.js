@@ -540,6 +540,36 @@ window.top40levels = [
                 attempts: "50 994",
                 video: "https://www.youtube.com/watch?v=m84ctWvUP7s"
             },
+             {
+                player: "xmercurylamp",
+                completion: "100%",
+                attempts: "47 071",
+                video: "https://www.youtube.com/watch?v=mFch2qJtoNg"
+            },
+             {
+                player: "Brian_Cheese",
+                completion: "100%",
+                attempts: "84 642",
+                video: "https://www.youtube.com/watch?v=SL9LBTXOOz4"
+            },
+            {
+                player: "Franzy",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=7nsadsvgQUw"
+            },
+            {
+                player: "Muno",
+                completion: "100%",
+                attempts: "71 867",
+                video: "https://www.youtube.com/watch?v=9CApNwP61pQ"
+            },
+            {
+                player: "ChopBlox",
+                completion: "100%",
+                attempts: "14 198",
+                video: "https://www.youtube.com/watch?v=PDkMaSkNTBA"
+            },
         ]
     },
     
