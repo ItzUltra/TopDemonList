@@ -2,13 +2,13 @@ window.asianplayers = [
 
     {
         name: "Bacon",
-        points: 5140,
+        points: 5400,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Quanteuse Processing, BOOBAWAMBA, USKC, Lesopowal, i n j u r y"
         ],
         extendedList: [
-            "Penumbral, Aquamarine"
+            "Penumbral, Aquamarine, Avernus"
         ],
         verifiedLevels: [
             "Lesopowal"
