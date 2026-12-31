@@ -3,16 +3,16 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 16980,
+        points: 17240,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare, Defeated Circles"
+            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
-            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials, Defeated Circles"
+            "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials, Defeated Circles, Avernus"
         ],
         progress: [
             ""
@@ -23,13 +23,13 @@ window.usa1Players = [
     
     {
         name: "wPopoff",
-        points: 11980,
+        points: 12240,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave, Quanteuse Processing, BOOBAWAMBA, Antarctic Lights"
         ],
         extendedList: [
-            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep, Andromeda, Anathema, Defeated Circles"
+            "Every End, Ashley Wave Trials, Subsuming Vortex, Silent Clubstep, Andromeda, Anathema, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             "Society, Amethyst"
@@ -41,6 +41,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "Trick",
+        points: 4400,
+        hardest: "Thinking Space II",
+        mainList: [
+            "Thinking Space II, Flamewall, Tidal Wave"
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Silent Clubstep, Anathema, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, New Jersey"
+    },
+
+    
     {
         name: "Netermind",
         points: 4276,
@@ -58,26 +78,6 @@ window.usa1Players = [
             "Thinking Space II 89%"
         ],
         country: "USA, Louisiana"
-    },
-
-    
-    {
-        name: "Trick",
-        points: 4140,
-        hardest: "Thinking Space II",
-        mainList: [
-            "Thinking Space II, Flamewall, Tidal Wave"
-        ],
-        extendedList: [
-            "Ashley Wave Trials, Silent Clubstep, Anathema"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, New Jersey"
     },
 
     
