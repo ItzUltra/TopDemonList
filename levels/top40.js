@@ -615,10 +615,28 @@ window.top40levels = [
         minimumAcceptance: "69%",
         completions: [
             {
-                player: "Goobs",
+                player: "Diamond",
                 completion: "100%",
-                attempts: "37 571",
-                video: "https://www.youtube.com/watch?v=JobNUh3PmH8"
+                attempts: "233 986",
+                video: "https://www.youtube.com/watch?v=oEFB-ZrhMmM"
+            },
+            {
+                player: "Trick",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=aWyNtYYpjy8"
+            },
+            {
+                player: "wPopoff",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=-ynbIhRflw8"
+            },
+            {
+                player: "SerVax",
+                completion: "100%",
+                attempts: "N/A",
+                video: ""
             },
         ]
     },
