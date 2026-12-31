@@ -2,13 +2,13 @@ window.germanplayers = [
 
     {
         name: "ChopBlox",
-        points: 1581,
+        points: 1861,
         hardest: "Silent Clubstep",
         mainList: [
             ""
         ],
         extendedList: [
-            "Silent Clubstep, Andromeda"
+            "Silent Clubstep, Andromeda, Defeated Circles"
         ],
         verifiedLevels: [
             ""
