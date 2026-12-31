@@ -99,6 +99,26 @@ window.euplayers = [
         country: "Austria"
     },
     
+
+    {
+        name: "Diamond",
+        points: 1120,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Azure Flare, Avernus"
+        ],
+        verifiedLevels: [
+            "Azure Flare"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Albania"
+    },
+
     
     {
         name: "Paliermu",
@@ -117,26 +137,6 @@ window.euplayers = [
             ""
         ],
         country: "Italy, Lazio"
-    },
-
-
-    {
-        name: "Diamond",
-        points: 860,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep, Azure Flare"
-        ],
-        verifiedLevels: [
-            "Azure Flare"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Albania"
     },
 
 
