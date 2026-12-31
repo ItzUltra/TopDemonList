@@ -570,6 +570,30 @@ window.top40levels = [
                 attempts: "14 198",
                 video: "https://www.youtube.com/watch?v=PDkMaSkNTBA"
             },
+            {
+                player: "Goobs",
+                completion: "100%",
+                attempts: "37 571",
+                video: "https://www.youtube.com/watch?v=JobNUh3PmH8"
+            },
+            {
+                player: "NecroLord",
+                completion: "87%",
+                attempts: "73 936",
+                video: "https://www.youtube.com/watch?v=PGRV2bL0oXU"
+            },
+            {
+                player: "Aidanh",
+                completion: "86%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=R84XNo-dUbc"
+            },
+            {
+                player: "Sade",
+                completion: "79%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=HUEp3Xt2eHo"
+            },
         ]
     },
     
