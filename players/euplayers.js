@@ -22,13 +22,13 @@ window.euplayers = [
 
      {
         name: "Taiago",
-        points: 1781,
+        points: 2041,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
         ],
         extendedList: [
-            "Andromeda"
+            "Andromeda, Avernus"
         ],
         verifiedLevels: [
             "Andromeda"
