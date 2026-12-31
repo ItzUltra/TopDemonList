@@ -39,6 +39,26 @@ window.canadanplayers = [
         country: "Canada, British Columbia"
     },
 
+
+    {
+        name: "Brian Cheese",
+        points: 632,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Ashley Wave Trials 78%"
+        ],
+        country: "Canada, Alberta"
+    },
+
     
     {
         name: "Stayawhile",
@@ -97,26 +117,6 @@ window.canadanplayers = [
             ""
         ],
         country: "Canada, British Columbia"
-    },
-
-    
-    {
-        name: "Brian Cheese",
-        points: 452,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Ashley Wave Trials 78%"
-        ],
-        country: "Canada, Alberta"
     },
 
 
