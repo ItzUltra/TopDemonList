@@ -39,6 +39,26 @@ window.namericaplayers = [
         country: "Argentina, Provincia de Buenos Aires"
     },
 
+
+     {
+        name: "xmercurylamp",
+        points: 1140,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, Ultra Paracosm, Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Brasil, Paraná"
+    },
+
      
      {
         name: "Aless",
@@ -57,26 +77,6 @@ window.namericaplayers = [
             "Every End 82%"
         ],
         country: "Venezuela"
-    },
-
-
-     {
-        name: "xmercurylamp",
-        points: 860,
-        hardest: "Ultra Paracosm",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda, Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Brasil, Paraná"
     },
 
      
