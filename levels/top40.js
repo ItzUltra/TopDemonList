@@ -596,5 +596,31 @@ window.top40levels = [
             },
         ]
     },
+
+
+    {
+        name: "Avernus",
+        image: "images/avernus.jpg",
+         imageCreator: "Denni",
+        creators: "SyQual,Zenn,Zipixbox,rWoomy,TriplasH,Realvet,Deadlox,BoBoBoBoBoBoBo,El3ctr0,Kyhros,deactive,Nidro,Iris,Loolycat",
+        points: 260,
+        verifier: "Zoink",
+        id: "89496627",
+        length: "1m 22s",
+        objects: "163 917",
+        song: "F-777-Dark Dragon Fire",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=16Zh8jssanc",
+        showcase: "https://www.youtube.com/watch?v=JL30R7f-iBE&list=RDJL30R7f-iBE&start_radio=1",
+        minimumAcceptance: "69%",
+        completions: [
+            {
+                player: "Goobs",
+                completion: "100%",
+                attempts: "37 571",
+                video: "https://www.youtube.com/watch?v=JobNUh3PmH8"
+            },
+        ]
+    },
     
 ];
