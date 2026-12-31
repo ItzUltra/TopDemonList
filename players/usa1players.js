@@ -42,6 +42,26 @@ window.usa1Players = [
 
 
     {
+        name: "Netermind",
+        points: 4536,
+        hardest: "Tidal Wave",
+        mainList: [
+            "Tidal Wave, Antarctic Lights"
+        ],
+        extendedList: [
+            "Silent Clubstep, Penumbral, Andromeda, Anathema, Defeated Circles, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 89%"
+        ],
+        country: "USA, Louisiana"
+    },
+
+
+    {
         name: "Trick",
         points: 4400,
         hardest: "Thinking Space II",
@@ -58,26 +78,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, New Jersey"
-    },
-
-    
-    {
-        name: "Netermind",
-        points: 4276,
-        hardest: "Tidal Wave",
-        mainList: [
-            "Tidal Wave, Antarctic Lights"
-        ],
-        extendedList: [
-            "Silent Clubstep, Penumbral, Andromeda, Anathema, Defeated Circles"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 89%"
-        ],
-        country: "USA, Louisiana"
     },
 
     
