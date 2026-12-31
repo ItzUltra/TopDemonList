@@ -222,7 +222,7 @@ window.top10levels = [
                
             },
              {
-                player: "Seravax",
+                player: "SerVax",
                 completion: "19-100%",
                 attempts: "100K",
                 video: "https://www.youtube.com/watch?v=4FfR3G7stYs"
