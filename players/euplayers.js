@@ -281,6 +281,26 @@ window.euplayers = [
 
 
     {
+        name: "Loliklee",
+        points: 540,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Moldova"
+    },
+
+    
+    {
         name: "Freksolereal",
         points: 480,
         hardest: "Silent Clubstep",
@@ -657,26 +677,6 @@ window.euplayers = [
             "Andromeda 70%"
         ],
         country: "Sweden"
-    },
-
-
-    {
-        name: "Loliklee",
-        points: 280,
-        hardest: "Defeated Circles",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Defeated Circles"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Moldova"
     },
 
 
