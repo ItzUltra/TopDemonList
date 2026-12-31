@@ -22,13 +22,13 @@ window.russianplayers = [
 
     {
         name: "Werty",
-        points: 3540,
+        points: 3900,
         hardest: "Flamewall",
         mainList: [
             "Flamewall, Nullscapes"
         ],
         extendedList: [
-            "Every End, Penumbral, Andromeda, Anathema"
+            "Every End, Penumbral, Andromeda, Anathema, Avernus"
         ],
         verifiedLevels: [
             "Penumbral"
@@ -82,13 +82,13 @@ window.russianplayers = [
     
      {
         name: "ROZE",
-        points: 2200,
+        points: 2460,
         hardest: "USKC",
         mainList: [
             "USKC"
         ],
         extendedList: [
-            "Silent Clubstep, Anathema, Aquamarine, Defeated Circles"
+            "Silent Clubstep, Anathema, Aquamarine, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
@@ -517,6 +517,26 @@ window.russianplayers = [
             ""
         ],
         country: "Russia, Moscow"
+    },
+
+
+    {
+        name: "Klimk",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
     },
     
 ];
