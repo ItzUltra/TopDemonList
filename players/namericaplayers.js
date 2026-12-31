@@ -397,6 +397,26 @@ window.namericaplayers = [
             ""
         ],
         country: "Columbia, Departamento del Atlantico"
-    }
+    },
 
+
+     {
+        name: "Franzy",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Argentina"
+    },
+     
 ];
