@@ -118,5 +118,25 @@ window.finishplayers = [
         ],
         country: "Finland, Pirkanmaa"
     },
+
+
+     {
+        name: "Sade",
+        points: 221,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Defeated Circles 79%"
+        ],
+        country: "Finland, Kanta Hame"
+    },
     
 ];
