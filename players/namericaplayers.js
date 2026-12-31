@@ -79,6 +79,26 @@ window.namericaplayers = [
         country: "Venezuela"
     },
 
+
+      {
+        name: "Abdieldevil",
+        points: 880,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Peru"
+    },
+
      
     {
         name: "Paltadash",
@@ -337,26 +357,6 @@ window.namericaplayers = [
             ""
         ],
         country: "Brasil, Paraná"
-    },
-
-
-     {
-        name: "Abdieldevil",
-        points: 420,
-        hardest: "Andromeda",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Peru"
     },
 
 
