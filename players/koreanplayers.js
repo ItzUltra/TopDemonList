@@ -298,5 +298,25 @@ window.koreanplayers = [
         ],
         country: "South Korea"
     },
+
+
+    {
+        name: "Muno",
+        points: 280,
+        hardest: "Defeated Circles",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Defeated Circles"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea"
+    },
     
 ];
