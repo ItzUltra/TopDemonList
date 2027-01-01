@@ -199,6 +199,26 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "UNCLEBOGDAN",
+        points: 740,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
     {
         name: "Adeus",
@@ -375,26 +395,6 @@ window.russianplayers = [
         ],
         progress: [
             "OG Sary Never Clear 80%"
-        ],
-        country: "Russia"
-    },
-
-
-    {
-        name: "UNCLEBOGDAN",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
         ],
         country: "Russia"
     },
