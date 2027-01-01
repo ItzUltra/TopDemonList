@@ -339,6 +339,26 @@ window.russianplayers = [
         country: "Russia"
     },
 
+
+    {
+        name: "Vvay",
+        points: 580,
+        hardest: "Bonfire",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Bonfire, Avernus"
+        ],
+        verifiedLevels: [
+            "Bonfire"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
     
     {
         name: "Nevermind",
@@ -460,26 +480,6 @@ window.russianplayers = [
     },
 
 
-    {
-        name: "Vvay",
-        points: 320,
-        hardest: "Bonfire",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Bonfire"
-        ],
-        verifiedLevels: [
-            "Bonfire"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Russia"
-    },
-
-
      {
         name: "Tazik",
         points: 280,
@@ -598,4 +598,45 @@ window.russianplayers = [
         ],
         country: "Russia, Sakha"
     },
+
+
+    {
+        name: "WhiteCaten",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+
+    {
+        name: "TimsTeam",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia, Saint Petersburg"
+    },
+    
 ];
