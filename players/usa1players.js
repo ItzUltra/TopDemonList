@@ -282,6 +282,26 @@ window.usa1Players = [
 
 
     {
+        name: "Craig0",
+        points: 959,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 85%"
+        ],
+        country: "USA, Arkansas"
+    },
+
+    
+    {
         name: "Albert",
         points: 880,
         hardest: "Silent Clubstep",
@@ -338,26 +358,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Virgina"
-    },
-
-    
-    {
-        name: "Craig0",
-        points: 799,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 85%"
-        ],
-        country: "USA, Arkansas"
     },
 
 
