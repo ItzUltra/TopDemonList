@@ -946,5 +946,24 @@ window.top40levels = [
             },
         ]
     },
+
+
+    {
+        name: "SANGUINE",
+        image: "images/sanguine.jpg",
+         imageCreator: "Geo",
+        creators: "Geo",
+        points: 240,
+        verifier: "Spookkd",
+        id: "146538900",
+        length: "1m 20s",
+        objects: "",
+        song: "Waterflame-Radioactive",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=cBVlGzobmsA",
+        showcase: "https://www.youtube.com/watch?v=lBzRlz7Te7Q",
+        minimumAcceptance: "69%",
+        completions: []
+    },
     
 ];
