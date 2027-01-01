@@ -22,13 +22,13 @@ window.oceaniaplayers = [
 
      {
         name: "LAMINGTON",
-        points: 940,
+        points: 1200,
         hardest: "Subsuming Vortex",
         mainList: [
             ""
         ],
         extendedList: [
-            "Subsuming Vortex, Ultra Paracosm"
+            "Subsuming Vortex, Ultra Paracosm, Avernus"
         ],
         verifiedLevels: [
             ""
