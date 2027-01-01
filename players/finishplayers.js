@@ -120,6 +120,26 @@ window.finishplayers = [
     },
 
 
+    {
+        name: "Korppu",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Keski-Suomi"
+    },
+
+    
      {
         name: "Sade",
         points: 221,
