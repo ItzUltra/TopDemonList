@@ -178,5 +178,25 @@ window.spanishplayers = [
         ],
         country: "Spain, Cataluna"
     },
+
+
+{
+        name: "Miguel6456",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain, Andalucia"
+    },
      
 ];
