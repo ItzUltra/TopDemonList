@@ -638,5 +638,44 @@ window.russianplayers = [
         ],
         country: "Russia, Saint Petersburg"
     },
-    
+
+
+    {
+        name: "Light",
+        points: 254,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Avernus 98%"
+        ],
+        country: "Russia, Saratov Oblast"
+    },
+
+
+    {
+        name: "Imbeemed",
+        points: 182,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Avernus 70%"
+        ],
+        country: "Russia, Saratov Oblast"
+    },
 ];
