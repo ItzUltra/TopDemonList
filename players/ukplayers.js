@@ -179,6 +179,26 @@ window.ukplayers = [
     },
 
 
+    {
+        name: "GodGamer2442",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "UK, England"
+    },
+
+    
      {
         name: "Aidanh",
         points: 240,
