@@ -341,26 +341,6 @@ window.namericaplayers = [
 
 
      {
-        name: "Whiteoff",
-        points: 440,
-        hardest: "Ultra Paracosm",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ultra Paracosm"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Brasil, Paraná"
-    },
-
-
-     {
         name: "Apu",
         points: 300,
         hardest: "Subconscious",
