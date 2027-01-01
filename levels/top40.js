@@ -848,6 +848,36 @@ window.top40levels = [
                 attempts: "63K",
                 video: "https://www.youtube.com/watch?v=2gbyaD8f96Q"
             },
+            {
+                player: "Kropka",
+                completion: "100%",
+                attempts: "63 205",
+                video: "https://www.youtube.com/watch?v=Lhfu_qaiIp0"
+            },
+            {
+                player: "Sharkified",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=MvFMSx88dYI"
+            },
+            {
+                player: "GodGamer2442",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.twitch.tv/videos/2837388279"
+            },
+             {
+                player: "Miguel6456",
+                completion: "100%",
+                attempts: "93 128",
+                video: "https://www.youtube.com/watch?v=hJLuVSIkDO4"
+            },
+             {
+                player: "SpaceRS",
+                completion: "100%",
+                attempts: "46K",
+                video: "https://www.youtube.com/watch?v=GUusHlzDbyY"
+            },
         ]
     },
     
