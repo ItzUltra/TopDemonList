@@ -2,13 +2,13 @@ window.namericaplayers = [
 
      {
         name: "Pizi",
-        points: 1400,
+        points: 1680,
         hardest: "Ultra Paracosm",
         mainList: [
             ""
         ],
         extendedList: [
-            "Ultra Paracosm, Andromeda, Defeated Circles"
+            "Ultra Paracosm, Andromeda, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
