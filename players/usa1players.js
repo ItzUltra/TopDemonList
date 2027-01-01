@@ -103,13 +103,13 @@ window.usa1Players = [
 
     {
         name: "Cookie",
-        points: 2180,
+        points: 2440,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave"
         ],
         extendedList: [
-            "Ashley Wave Trials, Silent Clubstep, Defeated Circles"
+            "Ashley Wave Trials, Silent Clubstep, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
