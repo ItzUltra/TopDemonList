@@ -61,6 +61,26 @@ window.polishplayers = [
 
 
     {
+        name: "Kropka",
+        points: 899,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 68%"
+        ],
+        country: "Poland, Wojewodztwo Lodzkie"
+    },
+
+    
+    {
         name: "Gokill",
         points: 820,
         hardest: "Andromeda",
@@ -97,26 +117,6 @@ window.polishplayers = [
             ""
         ],
         country: "Poland"
-    },
-
-
-   {
-        name: "Kropka",
-        points: 639,
-        hardest: "",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 68%"
-        ],
-        country: "Poland, Wojewodztwo Lodzkie"
     },
 
 
