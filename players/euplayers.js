@@ -699,6 +699,26 @@ window.euplayers = [
         country: "Slovakia"
     },
 
+
+    {
+        name: "Kole",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Serbia"
+    },
+
     
     {
         name: "Jacob",
