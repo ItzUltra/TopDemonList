@@ -218,5 +218,25 @@ window.canadanplayers = [
         ],
         country: "Canada, Saskatchewan"
     },
+
+
+     {
+        name: "Scoff",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Canada, Newfoundland and Labrador"
+    },
     
 ];
