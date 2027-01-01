@@ -35,3 +35,22 @@
         ],
         country: "Ukraine"
     },
+
+{
+        name: "Whiteoff",
+        points: 440,
+        hardest: "Ultra Paracosm",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ultra Paracosm"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Brasil, Paraná"
+    },
