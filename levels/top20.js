@@ -551,7 +551,7 @@ window.top20levels = [
              {
                 player: "zLevii",
                 completion: "100%",
-                attempts: "19 979",
+                attempts: "19 979 (WR)",
                 video: "https://www.youtube.com/watch?v=D6me0bTK3LA" 
             },
             {
@@ -565,6 +565,12 @@ window.top20levels = [
                 completion: "100%",
                 attempts: "25 778",
                 video: "https://www.youtube.com/watch?v=yTPwPS6lEpc" 
+            },
+              {
+                player: "DeividG",
+                completion: "100%",
+                attempts: "46 711",
+                video: "https://www.youtube.com/watch?v=CTRAmWeeH3g" 
             },
             {
                 player: "Laban",
