@@ -262,6 +262,26 @@ window.usa1Players = [
 
 
     {
+        name: "Spookkd",
+        points: 1020,
+        hardest: "Nullscapes",
+        mainList: [
+            "Nullscapes"
+        ],
+        extendedList: [
+            "SANGUINE"
+        ],
+        verifiedLevels: [
+            "SANGUINE"
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Illinois"
+    },
+
+    
+    {
         name: "Hqmy",
         points: 1000,
         hardest: "Every End",
@@ -358,26 +378,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Virgina"
-    },
-
-
-     {
-        name: "Spookkd",
-        points: 780,
-        hardest: "Nullscapes",
-        mainList: [
-            "Nullscapes"
-        ],
-        extendedList: [
-            ""
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Illinois"
     },
 
 
