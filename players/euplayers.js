@@ -42,13 +42,13 @@ window.euplayers = [
 
     {
         name: "SpaceRS",
-        points: 1569,
+        points: 1829,
         hardest: "Nullscapes",
         mainList: [
             "Nullscapes"
         ],
         extendedList: [
-            ""
+            "Avernus"
         ],
         verifiedLevels: [
             ""
