@@ -1177,12 +1177,6 @@ window.top30levels = [
                 attempts: "47 724",
                 video: "https://www.youtube.com/watch?v=nogaOKyKqXc"
             },
-            {
-                player: "Whiteoff",
-                completion: "100%",
-                attempts: "22K",
-                video: "https://www.youtube.com/watch?v=Q7auM9Bsqd4"
-            },
              {
                 player: "Niwox",
                 completion: "100%",
