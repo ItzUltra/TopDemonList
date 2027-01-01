@@ -381,6 +381,26 @@ window.usa2Players = [
 
 
      {
+        name: "Johnlikediamond",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Texas"
+    },
+
+     
+     {
         name: "NecroLord",
         points: 243,
         hardest: "",
