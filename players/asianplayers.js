@@ -19,6 +19,46 @@ window.asianplayers = [
         country: "Kazakhstan"
     },
 
+
+    {
+        name: "Eternalluna",
+        points: 740,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "China"
+    },
+
+
+     {
+        name: "Teraaa",
+        points: 680,
+        hardest: "Anathema",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Anathema, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Kazakhstan"
+    },
+
     
     {
         name: "Glow",
@@ -122,26 +162,6 @@ window.asianplayers = [
 
 
     {
-        name: "Eternalluna",
-        points: 480,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "China"
-    },
-
-
-    {
         name: "Kirce",
         points: 460,
         hardest: "Penumbral",
@@ -198,26 +218,6 @@ window.asianplayers = [
             "Every End 74%"
         ],
         country: "Philippines"
-    },
-
-
-     {
-        name: "Teraaa",
-        points: 400,
-        hardest: "Anathema",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Anathema"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Kazakhstan"
     },
 
 
