@@ -21,6 +21,26 @@ window.spanishplayers = [
 
 
      {
+        name: "DeividG",
+        points: 1735,
+        hardest: "The Bloop",
+        mainList: [
+            "The Bloop"
+        ],
+        extendedList: [
+            "Andromeda"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Thinking Space II 74%"
+        ],
+        country: "Spain, Cataluna"
+    },
+
+     
+     {
         name: "Eastshark",
         points: 1400,
         hardest: "BOOBAWAMBA",
@@ -57,26 +77,6 @@ window.spanishplayers = [
             "Tidal Wave 77%"
         ],
         country: "Spain, Andalucia"
-    },
-     
-     
-      {
-        name: "DeividG",
-        points: 1115,
-        hardest: "Andromeda",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Thinking Space II 74%"
-        ],
-        country: "Spain, Cataluna"
     },
 
      
