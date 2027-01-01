@@ -123,13 +123,13 @@ window.usa1Players = [
 
      {
         name: "Sharkified",
-        points: 1600,
+        points: 1880,
         hardest: "Penumbral",
         mainList: [
             ""
         ],
         extendedList: [
-            "Penumbral, Ultra Paracosm, Andromeda, Defeated Circles"
+            "Penumbral, Ultra Paracosm, Andromeda, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
