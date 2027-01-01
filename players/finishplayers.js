@@ -41,6 +41,26 @@ window.finishplayers = [
 
 
     {
+        name: "Jerpa",
+        points: 700,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Finland, Pirkanmaa"
+    },
+
+    
+    {
         name: "Ninde",
         points: 686,
         hardest: "",
@@ -89,26 +109,6 @@ window.finishplayers = [
         ],
         extendedList: [
             "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Finland, Pirkanmaa"
-    },
-
-
-     {
-        name: "Jerpa",
-        points: 440,
-        hardest: "Andromeda",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Andromeda"
         ],
         verifiedLevels: [
             ""
