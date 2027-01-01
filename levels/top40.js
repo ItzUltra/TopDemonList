@@ -602,7 +602,7 @@ window.top40levels = [
         name: "Avernus",
         image: "images/avernus.jpg",
          imageCreator: "Denni",
-        creators: "SyQual,Zenn,Zipixbox,rWoomy,TriplasH,Realvet,Deadlox,BoBoBoBoBoBoBo,El3ctr0,Kyhros,deactive,Nidro,Iris,Loolycat",
+        creators: "PokeWindfish and more",
         points: 260,
         verifier: "Zoink",
         id: "89496627",
