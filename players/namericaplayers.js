@@ -398,5 +398,25 @@ window.namericaplayers = [
         ],
         country: "Argentina"
     },
+
+
+     {
+        name: "Vicente",
+        points: 226,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Avernus 87%"
+        ],
+        country: "Brasil, Distrito Federal"
+    },
      
 ];
