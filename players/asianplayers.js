@@ -239,5 +239,25 @@ window.asianplayers = [
         ],
         country: "Kazakhstan"
     },
+
+
+    {
+        name: "Syrcx",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Israel"
+    },
     
 ];
