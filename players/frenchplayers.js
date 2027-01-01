@@ -158,5 +158,25 @@ window.frenchplayers = [
         ],
         country: "France"
     },
+
+
+    {
+        name: "Kirious",
+        points: 195,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Avernus 75%"
+        ],
+        country: "France, Grand Est"
+    },
     
 ];
