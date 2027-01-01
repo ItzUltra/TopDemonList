@@ -318,5 +318,25 @@ window.koreanplayers = [
         ],
         country: "South Korea"
     },
+
+
+    {
+        name: "SunKen",
+        points: 260,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Jeju-Do"
+    },
     
 ];
