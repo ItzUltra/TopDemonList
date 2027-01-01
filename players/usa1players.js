@@ -141,6 +141,26 @@ window.usa1Players = [
     },
 
 
+    {
+        name: "Turtle",
+        points: 1376,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Avernus"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "Tidal Wave 74%"
+        ],
+        country: "USA, Washington"
+    },
+
+    
         {
         name: "ProudGriraffe",
         points: 1280,
@@ -198,26 +218,6 @@ window.usa1Players = [
             ""
         ],
         country: "USA, Virgina"
-    },
-
-    
-    {
-        name: "Turtle",
-        points: 1116,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            "Tidal Wave 74%"
-        ],
-        country: "USA, Washington"
     },
 
 
