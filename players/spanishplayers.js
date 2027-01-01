@@ -2,13 +2,13 @@ window.spanishplayers = [
 
      {
         name: "Weyolll",
-        points: 4160,
+        points: 4420,
         hardest: "Tidal Wave",
         mainList: [
             "Tidal Wave, Antarctic Lights, The Bloop"
         ],
         extendedList: [
-            "Subsuming Vortex, Ultra Paracosm, Ashley Wave Trials, Defeated Circles"
+            "Subsuming Vortex, Ultra Paracosm, Ashley Wave Trials, Defeated Circles, Avernus"
         ],
         verifiedLevels: [
             ""
@@ -20,6 +20,26 @@ window.spanishplayers = [
     },
 
 
+     {
+        name: "Eastshark",
+        points: 1400,
+        hardest: "BOOBAWAMBA",
+        mainList: [
+            "BOOBAWAMBA"
+        ],
+        extendedList: [
+            "Anathema, Avernus"
+        ],
+        verifiedLevels: [
+            "BOOBAWAMBA"
+        ],
+        progress: [
+            ""
+        ],
+        country: "Spain"
+    },
+
+     
      {
         name: "XBelugaX",
         points: 1142,
@@ -38,27 +58,7 @@ window.spanishplayers = [
         ],
         country: "Spain, Andalucia"
     },
-
-
-     {
-        name: "Eastshark",
-        points: 1140,
-        hardest: "BOOBAWAMBA",
-        mainList: [
-            "BOOBAWAMBA"
-        ],
-        extendedList: [
-            "Anathema"
-        ],
-        verifiedLevels: [
-            "BOOBAWAMBA"
-        ],
-        progress: [
-            ""
-        ],
-        country: "Spain"
-    },
-
+     
      
       {
         name: "DeividG",
