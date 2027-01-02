@@ -162,6 +162,26 @@ window.asianplayers = [
 
 
     {
+        name: "Syrcx",
+        points: 480,
+        hardest: "Avernus",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Avernus, FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Israel"
+    },
+
+    
+    {
         name: "Kirce",
         points: 460,
         hardest: "Penumbral",
@@ -238,26 +258,6 @@ window.asianplayers = [
             ""
         ],
         country: "Kazakhstan"
-    },
-
-
-    {
-        name: "Syrcx",
-        points: 260,
-        hardest: "Avernus",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Avernus"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "Israel"
     },
     
 ];
