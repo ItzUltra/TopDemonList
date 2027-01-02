@@ -660,6 +660,26 @@ window.russianplayers = [
     },
 
 
+     {
+        name: "Microforest",
+        points: 220,
+        hardest: "FOREST OF SPIKES",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Russia"
+    },
+
+    
     {
         name: "Imbeemed",
         points: 182,
