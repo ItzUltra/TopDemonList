@@ -98,5 +98,25 @@ window.germanplayers = [
         ],
         country: "Germany, Bayern"
     },
+
+
+    {
+        name: "Bennu",
+        points: 220,
+        hardest: "FOREST OF SPIKES",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "Germany, Nordrhein-Westfalen"
+    },
     
 ];
