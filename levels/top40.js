@@ -1007,6 +1007,42 @@ window.top40levels = [
                 attempts: "25k",
                 video: "https://www.youtube.com/watch?v=ctTIylXl0ro"
             },
+            {
+                player: "CHOOONK",
+                completion: "100%",
+                attempts: "48 226",
+                video: "https://www.youtube.com/watch?v=991dJrOKRSc"
+            },
+            {
+                player: "Zephronox",
+                completion: "100%",
+                attempts: "42 454",
+                video: "https://www.youtube.com/watch?v=Q8vCmi2tTs4"
+            },
+            {
+                player: "Bennu",
+                completion: "100%",
+                attempts: "291 757",
+                video: "https://www.youtube.com/watch?v=vq1qwa5P6fM"
+            },
+            {
+                player: "Thnnder",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=fY0K7EWuimI"
+            },
+            {
+                player: "Microforest",
+                completion: "100%",
+                attempts: "35 422",
+                video: "https://www.youtube.com/watch?v=Bx5Hedwx81Y"
+            },
+            {
+                player: "Cewz",
+                completion: "72%",
+                attempts: "50.3K",
+                video: "https://www.youtube.com/watch?v=D2xVfxnbntU"
+            },
         ]
     },
     
