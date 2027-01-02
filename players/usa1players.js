@@ -141,6 +141,26 @@ window.usa1Players = [
     },
 
 
+     {
+        name: "ProudGriraffe",
+        points: 1500,
+        hardest: "Ashley Wave Trials",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Ashley Wave Trials, Ultra Paracosm, Defeated Circles, FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Texas"
+    },
+
+    
     {
         name: "Turtle",
         points: 1376,
@@ -158,26 +178,6 @@ window.usa1Players = [
             "Tidal Wave 74%"
         ],
         country: "USA, Washington"
-    },
-
-    
-        {
-        name: "ProudGriraffe",
-        points: 1500,
-        hardest: "Ashley Wave Trials",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Ashley Wave Trials, Ultra Paracosm, Defeated Circles, FOREST OF SPIKES"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "USA, Texas"
     },
 
     
