@@ -3,13 +3,13 @@ window.usa1Players = [
 
     {
         name: "Zoink",
-        points: 17240,
+        points: 17460,
         hardest: "GRIEF",
         mainList: [
             "GRIEF, Artemis 13, Society, Thinking Space II, Amethyst, Flamewall, Green Bullet, Tidal Wave. ORBIT, Antarctic Lights, Nullscapes, Quanteuse Processing, BOOBAWAMBA, The Bloop,"
         ],
         extendedList: [
-            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare, Defeated Circles, Avernus"
+            "Every End, Asley Wave Trials, Subsuming Vortex, Silent Clubstep, Old Orochi, Penumbral, Ultra Paracosm, Andromeda, Anathema, Azure Flare, Defeated Circles, Avernus, FOREST OF SPIKES"
         ],
         verifiedLevels: [
             "Artemis 13, Thinking Space II, Tidal Wave, ORBIT, Nullscapes, Quanteuse Processing, The Bloop, Ashely Wave Trials, Defeated Circles, Avernus"
@@ -163,13 +163,13 @@ window.usa1Players = [
     
         {
         name: "ProudGriraffe",
-        points: 1280,
+        points: 1500,
         hardest: "Ashley Wave Trials",
         mainList: [
             ""
         ],
         extendedList: [
-            "Ashley Wave Trials, Ultra Paracosm, Defeated Circles"
+            "Ashley Wave Trials, Ultra Paracosm, Defeated Circles, FOREST OF SPIKES"
         ],
         verifiedLevels: [
             ""
