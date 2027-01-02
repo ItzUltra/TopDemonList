@@ -462,6 +462,26 @@ window.usa1Players = [
 
 
     {
+        name: "CHOOONK",
+        points: 640,
+        hardest: "Andromeda",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Andromeda, FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "USA, Massachusetts"
+    },
+
+    
+    {
         name: "Borde",
         points: 616,
         hardest: "",
