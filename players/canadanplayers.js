@@ -2,13 +2,13 @@ window.canadanplayers = [
 
     {
         name: "Zephronox",
-        points: 900,
+        points: 1120,
         hardest: "Silent Clubstep",
         mainList: [
             ""
         ],
         extendedList: [
-            "Silent Clubstep, Andromeda"
+            "Silent Clubstep, Andromeda, FOREST OF SPIKES"
         ],
         verifiedLevels: [
             ""
@@ -237,6 +237,26 @@ window.canadanplayers = [
             ""
         ],
         country: "Canada, Newfoundland and Labrador"
+    },
+
+
+    {
+        name: "Cewz",
+        points: 158,
+        hardest: "",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            ""
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            "FOREST OF SPIKES 72%"
+        ],
+        country: "Canada, British Columbia"
     },
     
 ];
