@@ -982,7 +982,32 @@ window.top40levels = [
         verification: "https://www.youtube.com/watch?v=WJYh3dW8Bfo",
         showcase: "https://www.youtube.com/watch?v=szCliCZQItg",
         minimumAcceptance: "63%",
-        completions: []
+        completions: [
+            {
+                player: "Rediio",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/watch?v=ksfvr4_1I3A"
+            },
+            {
+                player: "Syrcx",
+                completion: "100%",
+                attempts: "21 553",
+                video: "https://www.youtube.com/watch?v=wSnjj-lw6bU"
+            },
+             {
+                player: "Zoink",
+                completion: "100%",
+                attempts: "N/A",
+                video: "https://www.youtube.com/live/f48PoY2LqyI"
+            },
+            {
+                player: "ProudGiraffe",
+                completion: "100%",
+                attempts: "25k",
+                video: "https://www.youtube.com/watch?v=ctTIylXl0ro"
+            },
+        ]
     },
     
 ];
