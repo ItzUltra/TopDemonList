@@ -1,6 +1,26 @@
 window.koreanplayers = [
 
     {
+        name: "Rediio",
+        points: 1640,
+        hardest: "Silent Clubstep",
+        mainList: [
+            ""
+        ],
+        extendedList: [
+            "Silent Clubstep, Andromeda, KILLSTEALER, FOREST OF SPIKES"
+        ],
+        verifiedLevels: [
+            ""
+        ],
+        progress: [
+            ""
+        ],
+        country: "South Korea, Gyeongsangbuk-do"
+    },
+
+    
+    {
         name: "Yunhr",
         points: 1540,
         hardest: "Tidal Wave",
@@ -17,26 +37,6 @@ window.koreanplayers = [
             ""
         ],
         country: "South Korea, Gyeonggi"
-    },
-
-
-    {
-        name: "Rediio",
-        points: 1420,
-        hardest: "Silent Clubstep",
-        mainList: [
-            ""
-        ],
-        extendedList: [
-            "Silent Clubstep, Andromeda, KILLSTEALER"
-        ],
-        verifiedLevels: [
-            ""
-        ],
-        progress: [
-            ""
-        ],
-        country: "South Korea, Gyeongsangbuk-do"
     },
 
     
