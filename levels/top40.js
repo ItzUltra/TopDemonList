@@ -965,5 +965,24 @@ window.top40levels = [
         minimumAcceptance: "69%",
         completions: []
     },
+
+
+    {
+        name: "FOREST OF SPIKES",
+        image: "images/forestofspikes.jpg",
+         imageCreator: "Legandir",
+        creators: "Bims",
+        points: 220,
+        verifier: "Brian_Cheese",
+        id: "145709435",
+        length: "1m 49s",
+        objects: "83473",
+        song: "Waterflame-Nightmare Forest",
+        minimumFPS: "120",
+        verification: "https://www.youtube.com/watch?v=WJYh3dW8Bfo",
+        showcase: "https://www.youtube.com/watch?v=szCliCZQItg",
+        minimumAcceptance: "63%",
+        completions: []
+    },
     
 ];
