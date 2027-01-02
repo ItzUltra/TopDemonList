@@ -42,16 +42,16 @@ window.canadanplayers = [
 
     {
         name: "Brian Cheese",
-        points: 632,
+        points: 852,
         hardest: "Defeated Circles",
         mainList: [
             ""
         ],
         extendedList: [
-            "Defeated Circles"
+            "Defeated Circles, FOREST OF SPIKES"
         ],
         verifiedLevels: [
-            ""
+            "FOREST OF SPIKES"
         ],
         progress: [
             "Ashley Wave Trials 78%"
